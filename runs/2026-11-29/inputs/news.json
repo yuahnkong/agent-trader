@@ -1,0 +1,532 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 132706947,
+   "created_at": "2026-11-29T02:01:35Z",
+   "headline": "Adobe Analytics Reports Record $13.1 Billion in Black Friday Online Spending",
+   "summary": "Adobe Analytics released data showing that online spending on Black Friday reached $13.1 billion, exceeding the company's initial forecast of $12.9 billion.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1006063348/adobe-for-upcoming-weekend-adobe-forecasts-consumers-will-spend-6"
+  },
+  {
+   "id": 132526653,
+   "created_at": "2026-11-28T14:03:46Z",
+   "headline": "Theralase Technologies Inc. Releases Q3 2026 Financial Results",
+   "summary": "Theralase Technologies Inc. reported its unaudited condensed interim consolidated financial statements for the nine-month period ended September 30, 2026, highlighting its cash position and clinical development progress.",
+   "symbols": [
+    "TLT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newsfilecorp.com/release/326264/TheralaseR-Releases-Q32026-Financial-Statements"
+  },
+  {
+   "id": 132526391,
+   "created_at": "2026-11-28T14:02:07Z",
+   "headline": "Domino's Pizza China Receives Sixth Seven-Star Award for Food Safety and Quality",
+   "summary": "Domino's Pizza China, operated by DPC Dash, has been honored with its sixth 'Seven-Star Award' for food safety and quality, highlighting its operational standards during a period of rapid expansion.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/tmt-newswire/pr-newswire"
+  },
+  {
+   "id": 132526171,
+   "created_at": "2026-11-28T14:01:27Z",
+   "headline": "Adobe Digital Insights Reports Record Black Friday Online Spending",
+   "summary": "Adobe Digital Insights reported that Black Friday 2026 set a record for online spending in the UK, reaching \u00a31.3 billion, a 9.1% year-over-year increase.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://retailtechinnovationhub.com/home/2026/11/28/mri-software-and-adobe-present-a-tale-of-two-black-fridays-for-uk-online-retail-and-high-street-stores"
+  },
+  {
+   "id": 132526167,
+   "created_at": "2026-11-28T14:01:23Z",
+   "headline": "Walmart Executive Chris Nicholas to Visit India Amid Flipkart Leadership Transition",
+   "summary": "Walmart executive Chris Nicholas is scheduled to visit India on November 30, coinciding with a leadership transition at the company's subsidiary, Flipkart.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ucapital.com/en/news/breaking/17854387"
+  },
+  {
+   "id": 132526166,
+   "created_at": "2026-11-28T14:01:18Z",
+   "headline": "Chile's Antitrust Authority Seeks Fine Against Apple",
+   "summary": "Chile's National Economic Prosecutor's Office (FNE) has initiated legal action seeking a fine exceeding $80 million against Apple for alleged anti-competitive practices in the iOS market.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/chiles-fne-seeks-over-$80-mln-fine-against-apple-for-ios-abuse-1036806751"
+  },
+  {
+   "id": 132463238,
+   "created_at": "2026-11-28T07:02:51Z",
+   "headline": "Exel Composites Plc: Notification of Major Shareholding by Lazard Freres Gestion SAS",
+   "summary": "Exel Composites Plc has received a notification regarding a change in major shareholding from Lazard Freres Gestion SAS (Lazard Investissement Microcaps).",
+   "symbols": [
+    "EXEL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fhushallen-haller-hardare-i-planboken-kan-bromsa-aterhamtningen-2026-11-27"
+  },
+  {
+   "id": 132448931,
+   "created_at": "2026-11-28T01:01:25Z",
+   "headline": "Reports Suggest Apple Exploring Ceramic Components for 2027 iPhone",
+   "summary": "Leaks indicate that Apple may be considering the use of ceramic components for its upcoming 20th-anniversary iPhone model.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/apple-may-consider-ceramic-design-for-20th-anniversary-iphone-1036806444"
+  },
+  {
+   "id": 132387708,
+   "created_at": "2026-11-27T23:01:31Z",
+   "headline": "MSCI Requests Indonesia's OJK to Criminalize Stock Manipulation",
+   "summary": "MSCI has reportedly requested that Indonesia's Financial Services Authority (OJK) take stronger action by criminalizing perpetrators of stock manipulation.",
+   "symbols": [
+    "MSCI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/msci-inc.htm"
+  },
+  {
+   "id": 132299992,
+   "created_at": "2026-11-27T21:31:26Z",
+   "headline": "Moody's Upgrades Vietnam's Sovereign Rating to Ba1",
+   "summary": "Moody's Ratings has upgraded Vietnam's sovereign credit rating to Ba1 from Ba2, citing improvements in governance and economic diversification.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202611272026/moodys-upgrades-vietnams-sovereign-rating-to-ba1"
+  },
+  {
+   "id": 132299991,
+   "created_at": "2026-11-27T21:31:20Z",
+   "headline": "OpenAI Files Counterclaims Against Apple in Trade Secret Dispute",
+   "summary": "OpenAI has filed counterclaims in California federal court accusing Apple of misappropriating trade secrets and interfering with its access to hardware suppliers.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/openai-countersues-apple-for-stealing-trade-secrets-0d87ce11b27055aa8258a54eec95e532"
+  },
+  {
+   "id": 132215193,
+   "created_at": "2026-11-27T20:02:02Z",
+   "headline": "Apple Officer Discloses Sale of 55,000 Shares",
+   "summary": "An SEC filing indicates that an officer of Apple Inc. intends to sell 55,000 shares of common stock.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AAPL-US?chain_id=Name1K9-3FXPhg.1lgjh90&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fchris-strazzeri-151367145%22%7D"
+  },
+  {
+   "id": 132215192,
+   "created_at": "2026-11-27T20:02:02Z",
+   "headline": "Apple Increases US Smartphone Market Share to 57% in Q3 2026",
+   "summary": "Counterpoint Research reports that Apple's share of the US smartphone market rose to 57% in the third quarter of 2026, making it the only major OEM to avoid a shipment decline.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://telcomagazine.com/news/apple-hits-57-share-as-q3-us-smartphone-shipments-fall-9"
+  },
+  {
+   "id": 132158483,
+   "created_at": "2026-11-27T19:02:45Z",
+   "headline": "ExlService Holdings Insider Discloses Stock Sale",
+   "summary": "An insider at ExlService Holdings, Inc. sold shares of company stock valued at approximately $597,457, according to a recent SEC filing.",
+   "symbols": [
+    "EXLS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/exlservice-holdings-insider-sold-shares-worth-597-457-according-to-a-recent-sec-filing-ce7851d9d188f423"
+  },
+  {
+   "id": 132158479,
+   "created_at": "2026-11-27T19:02:33Z",
+   "headline": "Adobe Digital Insights Reports US Online Spending Exceeded $7 Billion on Thanksgiving Day",
+   "summary": "Adobe released data indicating that US consumer online spending surpassed $7 billion on Thanksgiving Day 2026.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/us-consumers-online-spending-exceeded-7-billion-on-thanksgiving-day-adobe-digital-insights-says-ce7851d9de8fff21"
+  },
+  {
+   "id": 131931747,
+   "created_at": "2026-11-27T14:32:00Z",
+   "headline": "UBS Adjusts Kroger Price Target to $72 From $66, Maintains Neutral Rating",
+   "summary": "UBS has updated its price target for The Kroger Co. to $72 from $66 while keeping a Neutral rating on the stock.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ubs-adjusts-kroger-price-target-to-72-from-66-maintains-neutral-rating-ce7851d9df8ef225"
+  },
+  {
+   "id": 131866211,
+   "created_at": "2026-11-27T12:31:48Z",
+   "headline": "Best Buy Observes Consumer Shift Toward Value and Premium Upgrades",
+   "summary": "Best Buy reports that shoppers are balancing a focus on value with a willingness to upgrade to premium price points during the holiday season.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://newsfilter.io/articles/inflation-has-shoppers-hunting-for-value-that-bodes-well-for-black-friday-6f76218415ef561a9512842a4d06e577"
+  },
+  {
+   "id": 131842951,
+   "created_at": "2026-11-27T11:32:24Z",
+   "headline": "Daiwa Adjusts Price Target on Walmart to $140 From $113",
+   "summary": "Daiwa Securities has updated its price target for Walmart Inc. shares, increasing the target from $113 to $140.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/daiwa-adjusts-price-target-on-walmart-to-140-from-113-ce7851d9dc8af520"
+  },
+  {
+   "id": 131842544,
+   "created_at": "2026-11-27T11:31:30Z",
+   "headline": "Moody's Upgrades Vietnam's Sovereign Credit Rating to Ba1",
+   "summary": "Moody's Ratings has upgraded Vietnam's sovereign credit rating from Ba2 to Ba1, citing improvements in governance and economic diversification.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/dow-jones/202611272026/moodys-upgrades-vietnams-sovereign-rating-to-ba1"
+  },
+  {
+   "id": 131703143,
+   "created_at": "2026-11-26T23:02:25Z",
+   "headline": "Wedbush Initiates Coverage of ExlService Holdings, Inc. with Outperform Rating",
+   "summary": "Wedbush has initiated coverage on ExlService Holdings, Inc. with an 'Outperform' rating and a price target of $50.",
+   "symbols": [
+    "EXLS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/options/EXLS261120P45000-US/news?a0v5la7bquf89=0845b309d1e65c2a2gosix00m46phuhz&uy3ubftvh0u6o8=b9ec8c3ddfb4afd81a22b577bc89eec9&xnfrr0ncac=&cc4d76fdaf5="
+  },
+  {
+   "id": 131509669,
+   "created_at": "2026-11-26T19:02:13Z",
+   "headline": "Garmin Hosts 2026 Wearable Technology Exhibition",
+   "summary": "Garmin held an exhibition in 2026 focused on showcasing its wearable technology through interactive sports experiences.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "http://broadcastmagz.com/pr-newswire-english/?rkey=20261126AE06189&filter=18821"
+  },
+  {
+   "id": 131386370,
+   "created_at": "2026-11-26T16:01:45Z",
+   "headline": "Moody's Maintains NVIDIA's Aa1 Rating and Stable Outlook",
+   "summary": "Moody's confirmed that NVIDIA's Aa1 credit rating and stable outlook remain unchanged, distinguishing its assessment from recent concerns raised by other agencies regarding corporate governance.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/nvidia-aktie-unter-beobachtung-s&p-zweifelt-am-verwaltungsrat-moodys-halt-still-1036802240"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 60
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2026-12-09",
+   "days_to_earnings": 10
+  },
+  "ADSK": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-11-25",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000071/adsk-20261031.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-11-24",
+     "items": "2.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/adsk-20261124.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 88
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 39
+  },
+  "BBY": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-11-24",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000045/bby-20261124.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 93
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 87
+  },
+  "BLBD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 66
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 59
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 81
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 74
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 65
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 72
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 81
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 60
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 87
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 85
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 43
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 86
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 51
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 88
+  },
+  "GLD": {
+   "filings_7d": [
+    {
+     "form": "10-K",
+     "filed": "2026-11-24",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 66
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 86
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 44
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 80
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 74
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 64
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 72
+  },
+  "KR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2026-12-03",
+   "days_to_earnings": 4
+  },
+  "LNG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 88
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 58
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 58
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 80
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 65
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 59
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 38
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 65
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 66
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 88
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 67
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 52
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 86
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 71
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 67
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 59
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 67
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 81
+  },
+  "UNFI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2026-12-01",
+   "days_to_earnings": 2
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 67
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 39
+  },
+  "WINA": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 80
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 81
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
