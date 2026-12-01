@@ -1,0 +1,34 @@
+{
+  "summary": "The three buys ($72, about 11.7% of equity) take the account from 46.1% to about 57.9% invested (cash 53.9% to about 42.1%). No position nears the 15% cap, there is no ETF overlap, crypto stays at 0%, and there are no wash-sale or tax issues. By the packet's per-$100 figures the 10% market-drop loss goes from -$4.20 to about -$5.02. That figure flatters the book: KR's artifact negative beta alone offsets about $2.02 of it, and the new names are low-beta single stocks whose risk is mostly idiosyncratic. Learning check: no active lesson names the Implicator, and graded_calls has no Implicator entries. I applied L3's bucket-versus-business check to WDFC and NYT because this check covers the same ground.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "UGI $25 = about 4.1% of $613.24 equity, under the 15% cap and inside its $91.99 buy cap. It opens a Utilities bucket at about 4.1% (exposure shows no Utilities held). Stocks go from about 38.0% to about 49.8% of equity across all three buys; bond ETF (TLT) stays 8.1%; equity ETFs 0%; crypto 0% of its 5% cap. Largest positions after: TLT 8.1%, DPZ 7.8%.",
+      "overlap": "No sector overlap by bucket or business. Theme overlap: a regulated gas utility is rate-sensitive, like TLT (8.1%), the only bond holding. Going into the 12-09 FOMC, a hawkish move could hit both together, and neither the beta (0.014) nor the beta-based stress test shows it. News memory: Jefferies cut UGI to Hold on 11-24 ($38 PT), and the 11-17 8-K 1.01/2.03 aged out unread (read as a financing by inference).",
+      "tax": "Buy only; no lots sold. The new lot would be short-term until about 2027-12-02.",
+      "wash_sale": "none (UGI not in recent_realized or buy_blocked)",
+      "summary": "Fine at 4.1%; adds a new bucket. The one portfolio-level point is rate risk shared with TLT, which the stress test does not show."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "NYT $25 = about 4.1% of equity, under the 15% cap and inside its $73.45 buy cap. The Communication bucket goes from 5.04% (CARG) to about 9.1%, which would be the largest bucket after the trades, ahead of Bonds 8.1% and Consumer Staples 8.0% by bucket.",
+      "overlap": "Same bucket as CARG. The businesses differ (news subscriptions vs car-listings marketplace), so the overlap is a label stack more than a shared driver, as the Proposer says. Communication is not on the Market Analyst's favored list, so the bucket's 9.1% rests on quality and low beta (0.144) rather than a tilt. No ETF holds it in this book.",
+      "tax": "Buy only; no lots sold. The new lot would be short-term until about 2027-12-02.",
+      "wash_sale": "none (NYT not in recent_realized or buy_blocked)",
+      "summary": "Acceptable. It makes Communication the largest bucket at about 9.1% with CARG, a label overlap more than a business one."
+    },
+    {
+      "proposal_id": "P3",
+      "concentration": "WDFC $22 = about 3.6% of equity, under the 15% cap and inside its $74.48 buy cap. By screen_label it would show as Materials, a new bucket at about 3.6%. By business (household and maintenance products) it joins KR (5.68%) and SAM (2.35%), which takes Staples from 8.0% to about 11.6%. After the trades that would be the largest exposure by business.",
+      "overlap": "L3 check (bucket against business): the packet's Materials label understates the overlap; I count it with the Staples factor bet, as the Proposer does. WD-40 also sells partly into industrial/MRO demand, so it is not a pure Staples name. Shared clause: WDFC's invalidation uses the same 'XLP 21-day return below SPY's' test as SAM. One Market Analyst reading would trip about 5.9% of equity at once (SAM 2.35% + WDFC 3.59%). The Proposer did not state that combined figure.",
+      "tax": "Buy only; no lots sold. The new lot would be short-term until about 2027-12-02.",
+      "wash_sale": "none (WDFC not in recent_realized or buy_blocked)",
+      "summary": "Highest overlap of the three: Staples by business goes to about 11.6%, and the XLP clause it shares with SAM would trip about 5.9% of equity together. The smaller size is justified."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -4.2,
+    "after_usd": -5.02,
+    "detail": "Per-$100 figures x dollars: UGI 25 x -0.14 = -0.035; NYT 25 x -1.44 = -0.36; WDFC 22 x -1.95 = -0.429; total -0.824. Caveat: the before figure includes +$2.02 from KR (beta -0.581, which its own thesis calls an artifact) and +$0.15 from SAM (beta -0.104, also called an artifact). Leaving those two out, the loss would be about -$6.37 before and -$7.20 after. The beta method also does not show TLT's and UGI's rate risk or the idiosyncratic risk of 11 single stocks (vols 0.25 to 0.41)."
+  }
+}
