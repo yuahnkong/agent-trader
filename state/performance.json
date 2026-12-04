@@ -567,9 +567,9 @@
   "agent_return": 0.02865,
   "shadow_return": 0.02855,
   "spy_return": -0.03603,
-  "agent_invested_return": 0.040409,
+  "agent_invested_return": 0.040249,
   "shadow_invested_return": 0.028782,
-  "agent_invested_pct": 0.5438,
+  "agent_invested_pct": 0.5437,
   "shadow_invested_pct": 0.9931,
   "version": "6"
  },
@@ -581,9 +581,23 @@
   "agent_return": 0.02868,
   "shadow_return": 0.0244,
   "spy_return": -0.03562,
-  "agent_invested_return": 0.041305,
-  "shadow_invested_return": 0.025137,
-  "agent_invested_pct": 0.6058,
+  "agent_invested_return": 0.041145,
+  "shadow_invested_return": 0.025583,
+  "agent_invested_pct": 0.6057,
+  "shadow_invested_pct": 0.994,
+  "version": "6"
+ },
+ {
+  "date": "2026-12-04",
+  "agent_equity": 622.0,
+  "shadow_value": 612.62,
+  "spy_value": 569.94,
+  "agent_return": 0.03667,
+  "shadow_return": 0.02104,
+  "spy_return": -0.0501,
+  "agent_invested_return": 0.052906,
+  "shadow_invested_return": 0.021755,
+  "agent_invested_pct": 0.681,
   "shadow_invested_pct": 0.9936,
   "version": "6"
  }
