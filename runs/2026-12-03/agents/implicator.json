@@ -1,0 +1,30 @@
+{
+  "summary": "The three buys ($75, about 12.2% of equity) take the account from about 54.3% to about 66.5% invested, all in single stocks. They raise the beta-based 10% market-drop loss from -$7.74 to about -$13.83 (+79%), because the new money carries about $8.12 of loss per $100 against about $2.32 per $100 for the current invested book. After them, about 23.6% of equity (FAST, TPR and TTEK from 12-02 plus these three, about 35% of the invested book) rests on the same 12-02 risk-on call, with SPY 0.95% above its 200-day. One XLI 21-day relative clause would trip FAST, TTEK and HWM together, about 12.6% of equity. No position or crypto cap is breached and there are no tax or wash-sale issues. No learning.json lesson names the Implicator and no graded calls exist for it, so no lesson shaped these checks. News memory (11-24, 11-25) confirms no events for MTCH and HWM and says FTDR's 11-12 8-K 5.02 aged out unread.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "MTCH $28 is about 4.55% of $615.35 equity, well under the 15% cap and the $70.81 buy cap. The account's largest name is still DPZ at 7.85%. If the packet buckets MTCH as Communication by business (as it does CARG, which has the same Technology SIC label), Communication goes from 9.10% to about 13.65% and becomes the largest bucket. If the packet keeps MTCH's Technology screen_label, Technology goes from 6.43% (VRSN alone) to about 10.98%. That is the bucket the Market Analyst avoids, so the PM should check which bucket the packet uses after the fill (L3 caveat on bucket misfiles). Asset mix stays 100% single stocks: no ETFs, bonds, gold or crypto are held.",
+      "overlap": "MTCH joins CARG (5.05%) and NYT (4.06%) in Communication. CARG and MTCH are both consumer internet platforms with Technology SIC labels, which is closer overlap than NYT's. Their betas differ (MTCH 0.78, CARG 0.46, NYT 0.14), so MTCH brings most of the sleeve's market risk. MTCH is the only holding whose stored clause tests XLC against SPY. It is also one of six names (FAST, TPR, TTEK from 12-02; MTCH, FTDR, HWM today) that rest on the 12-02 risk-on call, about 23.6% of equity together after the trades.",
+      "tax": "Buy only, no lots sold. The new lot is short-term until about 2027-12-04.",
+      "wash_sale": "none: MTCH is not in recent_realized or buy_blocked.",
+      "summary": "Sized within its caps. It lifts Communication to about 13.7% (or Technology to about 11.0% if the packet uses the SIC label). Its stress cost is -$2.19, about 36% of the day's added loss."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "FTDR $25 is about 4.06% of equity, under the 15% cap and the $58.03 buy cap. The packet has no bucket for FTDR yet because it is not held. On its Industrials screen_label, Industrials goes from 8.99% to about 13.05% before HWM and about 16.63% with HWM. That would make Industrials the largest bucket, ahead of Consumer Discretionary at 10.25%. The limits set no sector cap, but this is the biggest sector stack in the book. If the packet files FTDR under Consumer Discretionary instead, that bucket goes to about 14.31%, with DPZ and TPR.",
+      "overlap": "By business FTDR (home-service warranties) shares no driver with FAST (MRO distribution), TTEK (engineering), DPZ (pizza) or TPR (handbags). It does carry housing-turnover and consumer-spending exposure that the book does not otherwise hold. Its clause (both XLI and XLY 21-day returns below SPY's) overlaps the Industrials clauses on FAST, TTEK and HWM and TPR's XLY clause. At vol 0.419, close to the 0.450 screen cutoff, it is the most volatile of the three buys.",
+      "tax": "Buy only, no lots sold. The new lot is short-term until about 2027-12-04.",
+      "wash_sale": "none: FTDR is not in recent_realized or buy_blocked.",
+      "summary": "Acceptable size, but it makes Industrials (or Consumer Discretionary) the largest bucket. Its stress cost is -$1.51. News memory says to read the 11-12 8-K 5.02 before any FTDR buy, and it was never read."
+    },
+    {
+      "proposal_id": "P3",
+      "concentration": "HWM $22 is about 3.58% of equity, under the 15% cap and the $63.36 buy cap. On its Industrials business reading, the Industrials bucket goes from 8.99% to about 12.57%, or about 16.63% with FTDR. If the packet keeps HWM's Materials screen_label, it opens a new Materials bucket at about 3.58%. Materials is avoided by the Market Analyst, so the PM should check which bucket the packet uses after the fill.",
+      "overlap": "Same Industrials sleeve as FAST (4.00%) and TTEK (4.99%). FAST, TTEK and HWM all store the clause 'XLI's 21-day return below SPY's', so one Market Analyst figure would trip all three, about 12.57% of equity. That works as a shared exit condition, the kind of exposure L9 asks to size as one position. HWM's beta of 1.09 is the highest of any holding after the trades; the next highest are TPR at 0.69 and IDXX at 0.69. HWM is not overlapped by any ETF, because no VOO, VTI or QQQ is held.",
+      "tax": "Buy only, no lots sold. The new lot is short-term until about 2027-12-04.",
+      "wash_sale": "none: HWM is not in recent_realized or buy_blocked.",
+      "summary": "It is the smallest ticket but adds the most stress (-$2.39, more than MTCH's $28 adds), and with FAST and TTEK it puts about 12.6% of equity on one XLI clause."
+    }
+  ],
+  "stress_10pct_drop": {"before_usd": -7.74, "after_usd": -13.83}
+}

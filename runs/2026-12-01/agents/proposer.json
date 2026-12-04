@@ -1,0 +1,39 @@
+{
+  "summary": "Held book (L7): no stop_alerts and every position's stop is ok. No stored clause is met. SAM: XLP 21d +3.44% vs SPY 21d -4.74%, so XLP is not below SPY, and there is no guidance-cut 8-K and SAM is still on the menu. TLT: SPY's 5d return is positive (+6.25%), so the relative clause does not apply, and TLT is 1.25% under its 200-day, inside 4%. KR: the cyber incident is unconfirmed and the guidance clause is untested until the confirmed 12-03 print. DPZ is on the 12-01 menu with CFO above net income and no confirmed cut (JPM PT raise). CARG, IDXX, INCY, MSCI and VRSN have no guidance cut or negative 8-K (the MSCI index item is unverified and touches no clause). So I propose no sales. SAM was named the first equity sell candidate (L8) and is a hold for a reason its thesis states: the Staples lead it rests on still holds by the relative test, not its artifact beta. With the regime filter on, cash is 53.9% against the owner's 80-90% goal. The Market Analyst is risk-off at 0.4 confidence, wants new equity risk kept small and low-beta, and SPY is only 0.23% above its 200-day. So I am taking a first step rather than a full deployment: three buys of about 4% each, each with its own stop (L9), totaling $72 and leaving about 42% cash. VOO/VTI/VNQ/BND/IEF are wash-sale blocked; QQQ, VXUS, VWO, GLD and crypto are on the Market Analyst's avoid or prefer-not lists; TLT is at its 8% target. None of the buys reverses a Market Analyst preference (L4). Earnings dates come from the News Analyst's per-symbol check (L2). If SPY holds its 200-day, more can follow at later runs toward similar 4% weights in non-stacked names.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "UGI",
+      "side": "buy",
+      "notional_usd": 25.0,
+      "fraction": null,
+      "thesis": "Quality utility on the 12-01 menu: F7 (fails roa_improved and asset_turnover_improved), gp_sector_pct 1.0 within Utilities, CFO $1.135B against net income $692M, no added leverage or dilution. The fiscal year is fresh (FY ended 2026-09-30, 10-K known 11-19). Its 252-day beta is about 0.01 and its vol 0.25, so it adds little market risk, which fits the Market Analyst's call to keep new equity risk small in a risk-off tape. XLU is not on his avoid list and has led SPY (21d +0.97% vs -4.74%, 63d +3.91% vs -4.21%), though it is 0.79% under its 200-day. Utilities is a bucket the account does not hold (exposure shows none), so there is no overlap (L3). Target weight about 4% of equity, reached with this one buy (L4). News Analyst: no new item or filing; the 11-19 results filings have left the window; next earnings 2027-02-04.",
+      "invalidation": "UGI closes at or below $31.00 (about 8.2% under the $33.78 reference close; restate from the actual fill at the next run), or the Market Analyst's figures show XLU's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops UGI from the menu.",
+      "stop_price": 31.0,
+      "sources": ["fundamentals-analyst", "market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P2",
+      "symbol": "NYT",
+      "side": "buy",
+      "notional_usd": 25.0,
+      "fraction": null,
+      "thesis": "A clean F9 of 9 on the 12-01 menu, gp_sector_pct 0.833 within Communication, CFO $584M against net income $344M, no added leverage or dilution, vol 0.33 and a 252-day beta of about 0.14. A subscription publisher with low market sensitivity suits the Market Analyst's request for small, low-beta new equity risk. Communication is not on his favored list but not on his avoid list (Technology, Industrials, Energy), so this reverses none of his preferences (L4). The case rests on quality and low beta, not a sector tilt. Overlap (L3): it joins CARG in the Communication bucket (5.0%), bringing it to about 9%; the businesses differ (news publishing vs a car-listings marketplace). Target weight about 4% of equity, reached with this one buy. News Analyst: no news or filings; next earnings 2027-02-03.",
+      "invalidation": "NYT closes at or below $65.25 (about 8.9% under the $71.65 reference close; restate from the actual fill at the next run), or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops NYT from the menu.",
+      "stop_price": 65.25,
+      "sources": ["fundamentals-analyst", "market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P3",
+      "symbol": "WDFC",
+      "side": "buy",
+      "notional_usd": 22.0,
+      "fraction": null,
+      "thesis": "WD-40 is a household-maintenance products maker. It is on the 12-01 menu at F7 (fails roa_improved and current_ratio_improved), gp_sector_pct 1.0 within its Materials SIC label, CFO $105M against net income $82M, no added leverage or dilution, and a recent fiscal year (FY ended 2026-08-31, known 10-26). Beta about 0.2 and vol 0.33. By business it is a consumer-staples product, which is the Market Analyst's first favored sector: XLP is 8.08% above its 200-day and leads SPY on 21 days (+3.44% vs -4.74%) and 63 days. Overlap (L3): the packet will likely bucket it as Materials from its SIC label, but by business it joins KR and SAM in the Staples factor bet, taking that to about 11.6% of equity. That is why it is the smallest of the three buys and why its invalidation uses the same XLP-vs-SPY test as SAM. Target weight about 3.5% of equity, reached with this one buy (L4). News Analyst: no news or filings; next earnings 2027-01-07 (file estimate).",
+      "invalidation": "WDFC closes at or below $210.00 (about 8.9% under the $230.42 reference close; restate from the actual fill at the next run), or the Market Analyst's figures show XLP's 21-day return below SPY's, or an 8-K reports a guidance cut, or the fundamentals screen drops WDFC from the menu.",
+      "stop_price": 210.0,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}
