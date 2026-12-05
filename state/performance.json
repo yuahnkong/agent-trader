@@ -595,10 +595,24 @@
   "agent_return": 0.03667,
   "shadow_return": 0.02104,
   "spy_return": -0.0501,
-  "agent_invested_return": 0.052906,
-  "shadow_invested_return": 0.021755,
+  "agent_invested_return": 0.052903,
+  "shadow_invested_return": 0.019179,
   "agent_invested_pct": 0.681,
-  "shadow_invested_pct": 0.9936,
+  "shadow_invested_pct": 0.991,
+  "version": "6"
+ },
+ {
+  "date": "2026-12-05",
+  "agent_equity": 621.89,
+  "shadow_value": 609.91,
+  "spy_value": 569.94,
+  "agent_return": 0.03648,
+  "shadow_return": 0.01652,
+  "spy_return": -0.0501,
+  "agent_invested_return": 0.052903,
+  "shadow_invested_return": 0.019179,
+  "agent_invested_pct": 0.6811,
+  "shadow_invested_pct": 0.9954,
   "version": "6"
  }
 ]
