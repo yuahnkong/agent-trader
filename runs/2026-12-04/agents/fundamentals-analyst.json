@@ -1,0 +1,166 @@
+{
+  "summary": "The menu is dated 2026-12-01, three sessions before this run, and has 50 candidates. The best combinations of durable in-sector profitability, cash-backed earnings and full nine-test scores are VRSN (F9, gp_sector_pct 0.993), CARG (gp_sector_pct 1.0, CFO about 1.9x net income) and DPZ (gp 1.15, CFO above NI, though its 1.0 Staples rank is a SIC artifact). The main accounting concerns are ONC's amended filing, CLX's fiscal year that is about 17 months old, and DORM's CFO well below net income. CART and RRC are pending acquisitions, so their fundamentals no longer drive their prices. No lesson in learning.json applies to the fundamentals-analyst, and graded_calls has no fundamentals-analyst calls, so no lesson or track record shaped today's ranking. holdings_not_on_menu is empty, so every held stock is still on the menu.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "F-score 9 of 9 with fscore_computable 9, so every test passed and none were missing. gp_sector_pct 0.993 (gp 1.10). CFO $1,091M vs net income $826M on $1,657M revenue. vol_252d 0.282 is in the calm part of the menu.",
+      "concerns": "Already held. FY ended 2025-12-31, so the numbers are about 11 months old and the next 10-K is due early 2027 (next print about 2027-02-04, file estimate)."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 2,
+      "why": "gp_sector_pct 1.0 (gp 1.27), F8 of 9 computable. CFO $295M is about 1.9x net income of $156M, the strongest cash backing among the top-ranked names. Leverage did not rise and there was no dilution.",
+      "concerns": "Already held. The current ratio did not improve. vol_252d 0.412 is near the 0.450 cutoff. FY 2025-12-31 data is about 11 months old."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 3,
+      "why": "gp 1.15 is high in absolute terms, F8 of 9 computable, and CFO of $792M exceeds net income of $602M. vol_252d 0.317.",
+      "concerns": "Its gp_sector_pct of 1.0 comes from a 'Wholesale-Groceries' SIC label on a pizza franchisor, so the in-sector rank overstates it; argue from absolute gp, not the rank. leverage_not_up failed. Already held. FY 2025-12-28 data is about 11 months old."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 4,
+      "why": "F-score 9 of 9 with all tests computable. gp_sector_pct 0.954. CFO $416M vs net income $255M (about 1.6x).",
+      "concerns": "vol_252d 0.419 is near the cutoff. The 11-12 8-K 5.02 (officer or director change) aged out unread, per news_memory; read it before any proposal. FY 2025-12-31 data is about 11 months old."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 5,
+      "why": "gp_sector_pct 0.958, F8 of 9 computable. CFO $270M is about 2.5x net income of $108M.",
+      "concerns": "Already held. The current ratio did not improve. Net income is thin against $1.96B of revenue. The founder-CEO handover took effect 11-23, and its 8-K 5.02 was never read (news_memory). Its Staples bucket overlaps KR."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 6,
+      "why": "gp_sector_pct 0.942, F8 of 9 computable. CFO $1,182M vs net income $1,059M. Leverage did not rise and there was no dilution.",
+      "concerns": "Already held. CFO covers earnings only modestly. The current ratio did not improve. FY 2025-12-31 data is about 11 months old."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 7,
+      "why": "gp_sector_pct 0.943, F8 of 9 computable. CFO $1,979M vs net income $1,528M. Its fiscal year (ended 2026-06-27) is one of the freshest on the menu.",
+      "concerns": "vol_252d 0.414 is near the cutoff. The current ratio did not improve."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 8,
+      "why": "F-score 9 of 9 with all tests computable. Its fiscal year (ended 2026-09-26, known since 11-03) is among the freshest. CFO $145.1B vs net income $132.2B. vol_252d 0.250 is the second-lowest on the menu, just above FAST's 0.249.",
+      "concerns": "gp_sector_pct 0.892 is lower than the names above it. CFO covers earnings only modestly."
+    },
+    {
+      "symbol": "WDFC",
+      "rank": 9,
+      "why": "gp_sector_pct 1.0 (gp 0.77). Its fiscal year ended 2026-08-31, so the data is fresh. CFO $105M vs net income $82M. Leverage did not rise and there was no dilution.",
+      "concerns": "F7 only: roa_improved and current_ratio_improved both failed. Dollar volume of $23.8M is close to the $20M floor."
+    },
+    {
+      "symbol": "INCY",
+      "rank": 10,
+      "why": "gp_sector_pct 0.905, F8 of 9 computable. CFO $1,413M vs net income $1,287M. Leverage did not rise and there was no dilution.",
+      "concerns": "Already held, and its Health Care bucket overlaps IDXX. asset_turnover_improved failed. FY 2025-12-31 data is about 11 months old. Near misses for this slot were NYT (F9, gp_sector_pct 0.833, CFO $584M vs net income $344M) and TTEK (gp_sector_pct 0.995 and a fresh FY, but F7 with leverage up)."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "ONC",
+      "flag": "Pre-computed flag: an amended 10-K or 10-Q was filed in the last two years (possible restatement). It also failed no_dilution and leverage_not_up. CFO of $1,128M vs net income of $287M is cash-backed, but those numbers may be the ones that were restated.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "Stale fiscal year: fy_end 2025-06-30, known since 2025-08-08. A June fiscal year means the FY2026 10-K should have been filed around August 2026, so either the data missed it or the filing is late. The F7 and gp_sector_pct 0.817 rest on numbers about 17 months old. It also failed leverage_not_up.",
+      "severity": "high"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO of $114M is only about 56% of net income of $204M (cfo_exceeds_net_income failed). This is the largest gap between earnings and cash on the menu.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "BLBD",
+      "flag": "Aging fiscal year: fy_end 2025-09-27, known since 2025-11-24. FY2026 ended in late September 2026, and the company-confirmed 12-02 print has passed, so these numbers are about to be superseded. Re-check the screen once the new 10-K is in.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CART",
+      "flag": "Pending acquisition by DoorDash at $65 (8-K 1.01, per news_memory). At $57.02 the price trades on the deal spread and DOJ timing, not on fundamentals. The Industrials / Business Services label also fits a grocery-delivery marketplace poorly.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "Pending all-stock acquisition by EQT (8-K 1.01 of 10-26, per news_memory), so the price tracks EQT, not RRC's own F7. It also failed leverage_not_up and gross_margin_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "Aging fiscal year: fy_end 2025-11-28. FY2026 has just ended, a print is estimated around 12-09, and the new 10-K will replace these numbers. It also failed leverage_not_up.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable is 8 because no_dilution is null, so its F7 rests on 8 tests. The Staples label (a pharmacy-services business) looks wrong. news_memory has an S&P SmallCap 600 add with the stock at an all-time high.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO of $755M is slightly below net income of $765M (cfo_exceeds_net_income failed).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO of $1,633M is slightly below net income of $1,664M (cfo_exceeds_net_income failed). The Industrials label fits a consumer and aviation electronics maker only partly.",
+      "severity": "low"
+    },
+    {
+      "symbol": "WINA",
+      "flag": "gp of 3.33 comes from a $24.9M asset base on $86M revenue, so the ratio overstates scale. no_dilution failed. Dollar volume of $20.4M barely clears the $20M floor.",
+      "severity": "low"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Thin earnings: net income of $84M on $31.2B revenue, with CFO at $540M. no_dilution failed. It is also food distribution, which adds to the Staples stack.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Net income of $1.77B on $402B revenue is thin, though CFO is $10.6B. no_dilution and roa_improved failed. The Staples label is wrong for a health-care business that runs drug stores, insurance and a PBM.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "The Industrials / Business Services label is a SIC artifact for a financial-data business. leverage_not_up failed; MCO has the same failure. Already held.",
+      "severity": "low"
+    },
+    {
+      "symbol": "HWM",
+      "flag": "The Materials label (nonferrous rolling) fits an aerospace components maker poorly, so its gp_sector_pct of 0.855 is ranked against the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "The Technology label fits a lighting and building-equipment maker poorly, so its gp_sector_pct of 0.830 is ranked against the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "The Consumer Discretionary label (hardware retail) fits an industrial MRO distributor poorly. FAST and MSM are one industrial distribution business; MSM carries the same label.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "(none)",
+      "note": "holdings_not_on_menu is empty. My inputs do not include the holdings list. From news_memory (as of 11-25) the held stocks appear to be DPZ, KR, SAM, CARG, VRSN, MSCI, IDXX and INCY (TLT is an ETF, outside the screen), and all eight are on today's menu. No held stock fell off the screen."
+    },
+    {
+      "symbol": "KR",
+      "note": "Held, and still on the menu: F7, gp_sector_pct 0.887. It is the weakest-scoring held stock, with roa_improved and current_ratio_improved both failed. Earnings are thin but cash-backed: CFO of $7.3B vs net income of $1.0B on $147.6B revenue. The FY 2026-01-31 data predates the 12-03 Q3 call, so the screen does not reflect it."
+    },
+    {
+      "symbol": "MSCI",
+      "note": "Held, and still on the menu: F8, gp_sector_pct 0.908. leverage_not_up failed, and the Industrials label is a SIC artifact. Outside my top 10, but nothing in the menu data argues against holding it."
+    }
+  ]
+}

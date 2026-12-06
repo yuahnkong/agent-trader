@@ -1,0 +1,153 @@
+{
+  "summary": "The menu (dated 2026-12-01, 46 names) is led by VRSN (F9 of 9, gp_sector_pct 0.993, CFO $1.09B vs NI $826M), CARG (gp_sector_pct 1.0, CFO nearly 1.9x NI) and DPZ (absolute gross profitability 1.15, CFO $792M vs NI $602M; its Staples top rank is a SIC artifact). The main accounting flags are ONC's amended filing, DORM's CFO at about half of NI, and stale fiscal years at CLX and BLBD. RRC and CART are pending acquisition targets, so their screen ranks say little about how they will trade. No lesson in learning.json names the Fundamentals Analyst, and graded_calls has no fundamentals-analyst entries, so no lesson shaped a call; I keep L3's label caveats (DPZ, MSCI, MCO) as background.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "The only name with a clean F9 on all nine computable tests and a gp_sector_pct of 0.993 (gross profitability 1.10). CFO of $1.09B backs NI of $826M, NI is about half of $1.66B revenue, and vol_252d is a calm 0.28. FY ended 2025-12-31 and is on file.",
+      "concerns": "Already held. Total assets of $1.33B are small next to the earnings, so the ratios depend on a thin asset base. Its stored invalidation refers to a guidance raise the thesis no longer states (open from the 11-25 review)."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 2,
+      "why": "gp_sector_pct 1.0 (gross profitability 1.27), F8 of 9 computable, and the strongest cash backing in the top group: CFO $295M against NI $156M. Leverage did not rise and there was no dilution.",
+      "concerns": "Already held. vol_252d of 0.41 is near the 0.45 cutoff. The current ratio did not improve. The Technology label fits a car-listings marketplace only loosely."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 3,
+      "why": "Gross profitability of 1.15 on $1.72B assets, F8 of 9, and CFO of $792M above NI of $602M. ROA, margin and turnover all improved.",
+      "concerns": "Already held and the largest single name (about 12% of equity per the 11-25 run). gp_sector_pct 1.0 is a wholesale-groceries SIC artifact, since this is a restaurant franchisor, so rank it on the absolute numbers. leverage_not_up failed. Sentiment items on 11-23 and 11-24 (EVP sale, BNP Underperform) are not accounting events."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 4,
+      "why": "F8 of 9, gp_sector_pct 0.942, NI of $1.06B on $4.30B revenue, and CFO of $1.18B above NI. Leverage did not rise and there was no dilution.",
+      "concerns": "Already held (trimmed 11-23). The current ratio did not improve."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 5,
+      "why": "gp_sector_pct 0.958 and F8 of 9. CFO of $270M is about 2.5x NI of $108M, the widest cash-over-earnings gap among the top names. Leverage did not rise.",
+      "concerns": "Already held and named the first equity sell candidate on 11-25. That reason is overlap with KR, not the accounts. The founder-CEO handover took effect 11-23 and the 8-K 5.02 aged out unread. NI margin is thin, about 5.5% of revenue."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 6,
+      "why": "F8 of 9, gp_sector_pct 0.943, NI of $1.53B on $8.00B revenue, and CFO of $1.98B above it. The fiscal year is recent (FY ended 2026-06-27).",
+      "concerns": "vol_252d of 0.41 is near the cutoff. The current ratio did not improve."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 7,
+      "why": "A full F9, gp_sector_pct 0.954, and CFO of $416M against NI of $255M.",
+      "concerns": "vol_252d is 0.42. The 11-12 8-K 5.02 aged out unread (news memory); read it before any proposal."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 8,
+      "why": "F9 of 9, gp_sector_pct 0.892, CFO of $145B above NI of $132B, the calmest vol on the list (0.25), and the freshest 10-K (FY ended 2026-09-26, known 11-03).",
+      "concerns": "Lower in-sector profitability rank than the names above. Cash backing is modest, about 1.1x NI."
+    },
+    {
+      "symbol": "MSCI",
+      "rank": 9,
+      "why": "F8 of 9, gp_sector_pct 0.908, NI of $1.20B on $3.13B revenue, and CFO of $1.59B above it.",
+      "concerns": "Already held. leverage_not_up failed. The Industrials label is a SIC artifact for a financial-data business, so its sector rank is measured against the wrong peers."
+    },
+    {
+      "symbol": "INCY",
+      "rank": 10,
+      "why": "F8 of 9, gp_sector_pct 0.905, NI of $1.29B on $5.14B revenue, and CFO of $1.41B above NI. Leverage did not rise and there was no dilution.",
+      "concerns": "Already held. Asset turnover did not improve. The research-services SIC label hides a drug maker's pipeline risk, which these numbers do not capture."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "ONC",
+      "flag": "Pre-computed flag: amended 10-K/10-Q filed in the last two years (possible restatement). It also failed no_dilution and leverage_not_up, and NI of $287M is thin on $5.34B revenue.",
+      "severity": "high"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO of $114M is only about half of NI of $204M (cfo_exceeds_net_income false), the weakest earnings-to-cash link on the menu.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "Stale fiscal year: fy_end 2025-06-30, known since 2025-08-08. The FY2026 10-K (year ended 2026-06-30) is not reflected, so the F-score rests on data about 17 months old. leverage_not_up also failed.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "BLBD",
+      "flag": "Stale fiscal year: fy_end 2025-09-27, known since 2025-11-24. The FY2026 10-K is not yet in the menu, and the company-confirmed print is 12-02 (news memory).",
+      "severity": "medium"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "Pending EQT all-stock acquisition (8-K 1.01, 10-26). Price tracks the deal terms, not these fundamentals, so its gp_sector_pct of 1.0 should not drive a ranking.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CART",
+      "flag": "Pending DoorDash acquisition at $65 (close $57.02) under DOJ review. Same point as RRC: deal risk, not fundamentals. The Industrials SIC label also misfiles an online grocery marketplace.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "Fiscal year getting old: fy_end 2025-11-28. FY2026 has just ended and its 10-K is not in yet (print estimated 12-09). leverage_not_up failed.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO of $755M slightly below NI of $765M (cfo_exceeds_net_income false).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO of $1.63B slightly below NI of $1.66B (cfo_exceeds_net_income false).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable is 8 (the no_dilution test has no data), so the F7 leans on a missing test. The Staples label misfiles a pharmacy-services business.",
+      "severity": "low"
+    },
+    {
+      "symbol": "WINA",
+      "flag": "Gross profitability of 3.33 comes from a tiny $24.9M asset base, which inflates the ratio. It also failed no_dilution, and CFO of $44.9M only just covers NI of $41.7M.",
+      "severity": "low"
+    },
+    {
+      "symbol": "DPZ",
+      "flag": "Sector label: 'Wholesale-Groceries' puts a restaurant franchisor in Consumer Staples, so its gp_sector_pct of 1.0 is a SIC artifact.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Sector label: Industrials for a financial-data business (MCO has the same artifact). Both failed leverage_not_up.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Sector label: Consumer Discretionary for an industrial MRO distributor (MSM has the same issue). They are one business, Industrials by bucket.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Sector label: Staples for a health-care services and insurance business. Also roa_improved and no_dilution failed, with NI of $1.77B on $402B revenue.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Sector label: Technology for a lighting and electrical-equipment maker. Its gp_sector_pct is measured against the wrong peers.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "TLT",
+      "note": "A Treasury bond ETF. It is held but can never appear on a stock screen built from 10-K data, F-scores and gross profitability, so being off the menu says nothing about its quality and is not a reason to sell. Review it only on its stored stop and its relative and trend clauses (vs SPY's 5-day return, and more than 4% under its 200-day), which come from the Market Analyst's figures, not from this file."
+    }
+  ]
+}

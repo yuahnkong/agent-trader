@@ -1,0 +1,757 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 138002806,
+   "created_at": "2026-12-06T02:01:42Z",
+   "headline": "BofA Securities Raises Incyte Price Target to $147",
+   "summary": "BofA Securities analyst Tazeen Ahmad maintained a buy rating on Incyte Corporation while increasing the price target from $143 to $147.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006696033/bofa-securities-maintains-incyte-incyus-with-buy-rating-raises-target"
+  },
+  {
+   "id": 137639483,
+   "created_at": "2026-12-05T14:01:39Z",
+   "headline": "Moody's Assigns First-Time 'A1.xg' Issuer Rating to Berner Kantonalbank",
+   "summary": "Moody's has issued a first-time XG-issuer rating of 'A1.xg' to the Swiss financial institution Berner Kantonalbank.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/bekb-aktie-im-fokus-neues-xg-rating-von-moodys-erhalten-1036825735"
+  },
+  {
+   "id": 137517433,
+   "created_at": "2026-12-05T03:01:37Z",
+   "headline": "Cheniere Energy to Join S&P 500 Index",
+   "summary": "S&P Dow Jones Indices announced that Cheniere Energy, Inc. will be added to the S&P 500 index effective prior to the market open on December 21, 2026.",
+   "symbols": [
+    "LNG"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/cheniere-energy-and-roivant-sciences-set-to-join-sp-500-others-to-join-sp-midcap-400-and-sp-smallcap-600-302958354.html"
+  },
+  {
+   "id": 137517430,
+   "created_at": "2026-12-05T03:01:20Z",
+   "headline": "Apple Announces 400,000 Apps Optimized for iPhone Duo",
+   "summary": "Apple reported that over 400,000 applications are now optimized for its foldable iPhone Duo, doubling the count from two weeks prior.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/apple-says-over-400000-apps-are-optimized-iphone-duo"
+  },
+  {
+   "id": 137510108,
+   "created_at": "2026-12-05T01:01:56Z",
+   "headline": "Walmart Executive Vice President Sells Shares",
+   "summary": "Walmart Executive Vice President Daniel J. Bartlett sold 3,220 shares of company stock.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+  },
+  {
+   "id": 137421489,
+   "created_at": "2026-12-04T23:02:08Z",
+   "headline": "Angry Orchard Launches Holiday Collaboration with Homesick",
+   "summary": "Angry Orchard, a subsidiary of The Boston Beer Company, has partnered with lifestyle brand Homesick to release a limited-edition mystery candle collection for the holiday season.",
+   "symbols": [
+    "SAM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/960723928/angry-orchard-meets-homesick-bringing-the-orchard-home"
+  },
+  {
+   "id": 137420006,
+   "created_at": "2026-12-04T23:01:50Z",
+   "headline": "Instacart Begins Testing Advertisements Within AI Shopping Assistant 'Clementine'",
+   "summary": "Instacart has initiated a test of sponsored product advertisements within its AI-powered shopping assistant, Clementine, marking the first time the company has integrated ads into the tool.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/"
+  },
+  {
+   "id": 137300306,
+   "created_at": "2026-12-04T21:31:54Z",
+   "headline": "Autodesk Clarifies Earnings Outlook Following Misstated Headlines",
+   "summary": "Autodesk provided a clarification regarding its earnings per share expectations for the fourth quarter and the full fiscal year, correcting previously misstated figures.",
+   "symbols": [
+    "ADSK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006729984/correction-to-autodesk-headlines-on-nov-24"
+  },
+  {
+   "id": 137188044,
+   "created_at": "2026-12-04T20:02:09Z",
+   "headline": "Walmart of Mexico and Central America Reopens Stores in Nuevo Le\u00f3n",
+   "summary": "Walmart of Mexico and Central America has reopened several next-generation stores in Nuevo Le\u00f3n as part of a regional expansion and modernization strategy.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://supplychaindigital.com/logistics/articles/walmarts-growth-strategy-supply-chain-modernisation"
+  },
+  {
+   "id": 137188043,
+   "created_at": "2026-12-04T20:02:09Z",
+   "headline": "Walmart Initiates Buyback of Flipkart Employee Shares",
+   "summary": "Walmart is offering to repurchase up to 14% of eligible shares from employees of its Indian subsidiary, Flipkart, following a delay in the unit's planned initial public offering.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+  },
+  {
+   "id": 137186791,
+   "created_at": "2026-12-04T20:01:30Z",
+   "headline": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
+   "summary": "Apple is reportedly adjusting its production schedule for the upcoming iPhone 18 and iPhone 18e models, with mass production now expected to begin in January 2027.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/apple-iphone-18-18e-rumored-to-share-a20-chipset-and-9gb-ram-1036826056"
+  },
+  {
+   "id": 136836347,
+   "created_at": "2026-12-04T14:32:04Z",
+   "headline": "Tapestry Participates in $40 Million Series A Financing for Sunrise Robotics",
+   "summary": "Tapestry, Inc. joined existing backers in a $40 million Series A equity-and-debt financing round for Slovenia-based industrial robotics company Sunrise Robotics.",
+   "symbols": [
+    "TPR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ukprivatewealthmagazine.com/insights/sunrise-robotics-40-million-industrial-automation"
+  },
+  {
+   "id": 136835476,
+   "created_at": "2026-12-04T14:31:51Z",
+   "headline": "Best Buy Appoints Anne Bramman as Chief Financial Officer",
+   "summary": "Best Buy has appointed Anne Bramman, a former executive at Circana and Nordstrom, to the position of Chief Financial Officer.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://retailtechinnovationhub.com/tag/nordstrom"
+  },
+  {
+   "id": 136835449,
+   "created_at": "2026-12-04T14:31:29Z",
+   "headline": "Walmart Named Corporate Inductee for 2027 Advertising Hall of Fame",
+   "summary": "The American Advertising Federation has selected Walmart as the corporate inductee for the Advertising Hall of Fame Class of 2027.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/aaf-announces-the-advertising-hall-of-fame-class-of-2027-302957399.html"
+  },
+  {
+   "id": 136812543,
+   "created_at": "2026-12-04T14:03:30Z",
+   "headline": "Theralase Technologies Inc. Establishes C$25 Million At-the-Market Offering Program",
+   "summary": "Theralase Technologies Inc. has entered into an equity distribution agreement to sell up to C$25 million of common shares through an at-the-market (ATM) program.",
+   "symbols": [
+    "TLT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newsfilecorp.com/release/327268/TheralaseR-Establishes-AttheMarket-Offering"
+  },
+  {
+   "id": 136811721,
+   "created_at": "2026-12-04T14:02:15Z",
+   "headline": "Blue Bird Corporation Issues Fiscal 2027 Outlook and Faces Securities Investigation",
+   "summary": "Blue Bird Corporation announced a fiscal 2027 adjusted EBITDA guidance of $120 million to $140 million, prompting a securities investigation into potential misrepresentations regarding operating costs and growth risks.",
+   "symbols": [
+    "BLBD"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261203ny12216/blue-bird-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-blue-bird-corporation-blbd"
+  },
+  {
+   "id": 136766232,
+   "created_at": "2026-12-04T12:32:08Z",
+   "headline": "UL Solutions Insider Sells Shares Worth $637,207",
+   "summary": "An insider at UL Solutions Inc. sold company shares valued at $637,207, according to a recent SEC filing.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ul-solutions-insider-sold-shares-worth-637-207-according-to-a-recent-sec-filing-ce7851d2d88ef621"
+  },
+  {
+   "id": 136765857,
+   "created_at": "2026-12-04T12:31:48Z",
+   "headline": "Analysts Adjust Price Targets for The Kroger Co.",
+   "summary": "Several financial institutions, including Deutsche Bank, Morgan Stanley, and Barclays, updated their price targets for The Kroger Co. on December 4, 2026.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/deutsche-bank-raises-price-target-on-kroger-to-75-from-70-keeps-buy-rating-ce7851d2da8df523"
+  },
+  {
+   "id": 136765854,
+   "created_at": "2026-12-04T12:31:44Z",
+   "headline": "U.S. Senators Request DOJ Review of DoorDash's Proposed Acquisition of Instacart",
+   "summary": "Four U.S. senators have formally requested that the Department of Justice investigate the proposed acquisition of Instacart by DoorDash.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/tag/news/"
+  },
+  {
+   "id": 136747079,
+   "created_at": "2026-12-04T11:32:07Z",
+   "headline": "Jefferies Downgrades Fastenal to Hold From Buy",
+   "summary": "Jefferies has downgraded Fastenal Company from Buy to Hold, setting a price target of $56 per share.",
+   "symbols": [
+    "FAST"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-downgrades-fastenal-to-hold-from-buy-price-target-is-56-ce7851d2db8df621"
+  },
+  {
+   "id": 136747077,
+   "created_at": "2026-12-04T11:32:03Z",
+   "headline": "Moody's Downgrades Nike to A3",
+   "summary": "Moody's Ratings downgraded Nike's credit rating to A3 from A2, citing a prolonged turnaround and weak cash flow, while maintaining a negative outlook.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/nike-downgraded-by-moody-s-to-a3-from-a2-maintains-negative-outlook-ce7851d2db8bf324"
+  },
+  {
+   "id": 136572511,
+   "created_at": "2026-12-03T23:03:26Z",
+   "headline": "Blue Bird Corporation Issues Fiscal 2027 Outlook and Receives Analyst Price Target Adjustments",
+   "summary": "Blue Bird Corporation announced a fiscal 2027 outlook characterized as an \"investment year\" with revenue guidance that fell short of expectations, leading to a significant decline in its share price and subsequent analyst price target revisions.",
+   "symbols": [
+    "BLBD"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-blue-bird-price-target-to-67-from-82-maintains-buy-rating-ce7851dddd81fe26"
+  },
+  {
+   "id": 136570683,
+   "created_at": "2026-12-03T23:02:18Z",
+   "headline": "Guardian Pharmacy Services Opens Long-Term Care Pharmacies in Huntsville, Alabama, and Houston, Texas",
+   "summary": "Guardian Pharmacy Services, Inc. has expanded its operations by opening new long-term care pharmacies in Huntsville, Alabama, and Houston, Texas.",
+   "symbols": [
+    "GRDN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  },
+  {
+   "id": 136568839,
+   "created_at": "2026-12-03T23:01:42Z",
+   "headline": "Tetra Tech Presents PFAS Destruction Results at U.S. Department of War Workshop",
+   "summary": "Tetra Tech presented performance results for Responsible Energy Corporation's Free Radical Gasification technology at a U.S. Department of War workshop.",
+   "symbols": [
+    "TTEK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newsfilecorp.com/release/327115/Tetra-Tech-Presents-AFFF-Destruction-Results-for-Responsible-EnergyRs-FRGTM-Technology-at-DoW-Applied-Innovation-Workshop"
+  },
+  {
+   "id": 136517049,
+   "created_at": "2026-12-03T22:31:38Z",
+   "headline": "IDEXX Laboratories Announces Increase in Share Repurchase Program Authorization",
+   "summary": "IDEXX Laboratories, Inc. announced that its Board of Directors has authorized an increase in its share repurchase program, allowing for the buyback of up to 5 million additional shares of common stock.",
+   "symbols": [
+    "IDXX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health"
+  },
+  {
+   "id": 136419283,
+   "created_at": "2026-12-03T21:31:27Z",
+   "headline": "Flipkart Appoints Rohit Bhagat as Group CEO and Executive Chair",
+   "summary": "Walmart-owned e-commerce company Flipkart has appointed Rohit Bhagat as its new group CEO and executive chair.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/personnel/2026/walmarts-flipkart-names-blackrock-vet-rohit-bhagat-ceo/"
+  },
+  {
+   "id": 136184974,
+   "created_at": "2026-12-03T19:03:25Z",
+   "headline": "Centranet Deploys Calix Agent Workforce to Expand Small Business and MDU Services",
+   "summary": "Broadband provider Centranet is deploying the Calix Agent workforce solution to support its expansion into small business and multi-dwelling unit (MDU) markets.",
+   "symbols": [
+    "CALX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.fidelity.com/news/article/default/202612031307RTRSNEWSCOMBINED_FWN47E26C_1"
+  },
+  {
+   "id": 136184973,
+   "created_at": "2026-12-03T19:03:19Z",
+   "headline": "BofA Securities Adjusts Blue Bird Price Target to $67 From $82, Maintains Buy Rating",
+   "summary": "BofA Securities has revised its price target for Blue Bird Corporation, lowering it from $82 to $67 while maintaining a Buy rating on the stock.",
+   "symbols": [
+    "BLBD"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-blue-bird-price-target-to-67-from-82-maintains-buy-rating-ce7851dddd81fe26"
+  },
+  {
+   "id": 136183380,
+   "created_at": "2026-12-03T19:02:23Z",
+   "headline": "Tetra Tech Awarded $1.4 Billion NASA Blanket Purchase Agreement",
+   "summary": "Tetra Tech, Inc. has been selected by NASA for an 8-year, $1.4 billion multiple-award blanket purchase agreement to provide enterprise logistics services.",
+   "symbols": [
+    "TTEK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications"
+  },
+  {
+   "id": 136181816,
+   "created_at": "2026-12-03T19:01:53Z",
+   "headline": "Domino's Launches 'Picha Duo' Promotion in the Philippines",
+   "summary": "Domino's Pizza has introduced a new 'Picha Duo' promotion in the Philippines, allowing customers to purchase two pizzas for a set price.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.manilatimes.net/2026/12/04/entertainment-lifestyle/%20/small-wins-pizza-party-na-agad-with-dominos-new-picha-duo/2482207"
+  },
+  {
+   "id": 136181810,
+   "created_at": "2026-12-03T19:01:50Z",
+   "headline": "Match Group Announces Date of Upcoming CEO Connection Series",
+   "summary": "Match Group has announced the next installment of its CEO Connection Series, which will be hosted by CEO Spencer Rascoff.",
+   "symbols": [
+    "MTCH"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/consumer-technology-latest-news/social-media-list/"
+  },
+  {
+   "id": 136181790,
+   "created_at": "2026-12-03T19:01:44Z",
+   "headline": "Kroger Reports Third Quarter 2026 Results and Updates Guidance",
+   "summary": "The Kroger Co. reported its third-quarter 2026 financial results, raised its full-year adjusted earnings per share guidance, and announced a new $2 billion share repurchase authorization.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html"
+  },
+  {
+   "id": 136181776,
+   "created_at": "2026-12-03T19:01:38Z",
+   "headline": "Cheniere EVP Anatol Feygin Discusses LNG Market Resilience at World LNG Summit",
+   "summary": "Anatol Feygin, Executive Vice President and Chief Commercial Officer of Cheniere, addressed the global LNG industry's role in economic resilience and future market conditions at the 26th World LNG Summit & Awards.",
+   "symbols": [
+    "LNG"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/960492770/world-lng-summit-awards-unites-global-industry-leaders-in-istanbul-to-accelerate-lng-investment-and-growth"
+  },
+  {
+   "id": 136181751,
+   "created_at": "2026-12-03T19:01:08Z",
+   "headline": "Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment",
+   "summary": "Walmart Canada and the Walmart Foundation have finalized the distribution of $20 million in grants as part of a five-year commitment to support Canadian communities.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/news-releases/the-walmart-foundation-and-walmart-canada-complete-20-million-usd-opportunity-commitment-across-canada-871152696.html"
+  },
+  {
+   "id": 135937448,
+   "created_at": "2026-12-03T16:01:53Z",
+   "headline": "CVS Health and Washington Spirit Unveil Revitalized Court at Garfield Park",
+   "summary": "CVS Health, in collaboration with the Washington Spirit and the Capitol Riverfront Parks Foundation, has unveiled a revitalized public court in Washington, D.C.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1548756msn/cvs-health-and-the-washington-spirit-unveil-revitalized-court-at-garfield-park-in-washington-dc"
+  },
+  {
+   "id": 135830745,
+   "created_at": "2026-12-03T14:32:43Z",
+   "headline": "RBC Lowers Price Target on Adobe",
+   "summary": "RBC Capital Markets has reduced its price target for Adobe Inc. from $315 to $280 while maintaining an Outperform rating.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rbc-lowers-price-target-on-adobe-to-280-from-315-keeps-outperform-rating-ce7851ddda8ef320"
+  },
+  {
+   "id": 135830740,
+   "created_at": "2026-12-03T14:32:34Z",
+   "headline": "Apple Announces Winners of the 2026 App Store Awards",
+   "summary": "Apple has officially named the 17 winners of the 2026 App Store Awards, recognizing apps and games for their technical excellence, design, and impact.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.barchart.com/press-releases/9120501/apple-reveals-the-winners-of-the-2026-app-store-awards"
+  },
+  {
+   "id": 135830704,
+   "created_at": "2026-12-03T14:32:10Z",
+   "headline": "Loop Capital Issues Neutral Rating on Instacart",
+   "summary": "Loop Capital has initiated coverage on Instacart (Maplebear Inc.) with a neutral rating.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://de.marketscreener.com/boerse-nachrichten/instacart-maplebear-loop-capital-gibt-neutrale-bewertung-ab-ce7851dddd8ef621"
+  },
+  {
+   "id": 135830700,
+   "created_at": "2026-12-03T14:32:06Z",
+   "headline": "Morgan Stanley Adjusts Price Target on Moody's Corporation",
+   "summary": "Morgan Stanley has updated its price target for Moody's Corporation, raising it to $510 from $480 while maintaining an Equalweight rating.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-moody-s-to-510-from-480-maintains-equalweight-rating-ce7851dddd8cff22"
+  },
+  {
+   "id": 135829533,
+   "created_at": "2026-12-03T14:31:37Z",
+   "headline": "Incyte Announces Positive Topline Results from Phase 3 Povorcitinib Trials in Prurigo Nodularis",
+   "summary": "Incyte Corporation reported positive topline data from its Phase 3 clinical program evaluating povorcitinib for the treatment of prurigo nodularis.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 53
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2026-12-09",
+   "days_to_earnings": 3
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 81
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 32
+  },
+  "BBY": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-02",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 86
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 80
+  },
+  "BLBD": {
+   "filings_7d": [
+    {
+     "form": "10-K",
+     "filed": "2026-12-02",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000070/blbd-20261003.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-02",
+     "items": "2.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/blbd-20261202.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-01",
+     "items": "5.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000060/blbd-20261124.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 59
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 52
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 74
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 67
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 58
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 65
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 74
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 53
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 80
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 78
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 36
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 79
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 44
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 81
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 59
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 79
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 37
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 73
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 67
+  },
+  "IDXX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-03",
+     "items": "8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/idxx-20261203.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 57
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 65
+  },
+  "KR": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-03",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 88
+  },
+  "LNG": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-11-30",
+     "items": "1.01,2.03,7.01,8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491d8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 81
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 51
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 51
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 73
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 58
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 52
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 31
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 58
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 59
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 81
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 60
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 45
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 79
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 64
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 60
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 52
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 60
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 74
+  },
+  "UNFI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 93
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 60
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 32
+  },
+  "WINA": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 73
+  },
+  "WMT": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-11-30",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 74
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
