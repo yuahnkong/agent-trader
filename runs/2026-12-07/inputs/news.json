@@ -1,0 +1,515 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 138242026,
+   "created_at": "2026-12-07T13:02:26Z",
+   "headline": "JPMorgan Adjusts Price Target on Adobe to $270 From $315",
+   "summary": "JPMorgan has revised its price target for Adobe Inc. downward to $270 from the previous target of $315.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-adobe-to-270-from-315-ce7851d3db8ef121"
+  },
+  {
+   "id": 138242024,
+   "created_at": "2026-12-07T13:02:26Z",
+   "headline": "Barclays Downgrades IDEXX Laboratories to Equalweight",
+   "summary": "Barclays has downgraded IDEXX Laboratories, Inc. from Overweight to Equalweight, setting a price target of $800.",
+   "symbols": [
+    "IDXX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/barclays-downgrades-idexx-laboratories-to-equalweight-from-overweight-price-target-is-800-ce7851d3da88f623"
+  },
+  {
+   "id": 138218313,
+   "created_at": "2026-12-07T11:31:53Z",
+   "headline": "Apple Explores Potential App Store for AI Agents",
+   "summary": "Apple has reportedly held internal discussions regarding the creation of an App Store specifically for artificial intelligence agents.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27"
+  },
+  {
+   "id": 138167825,
+   "created_at": "2026-12-07T02:02:50Z",
+   "headline": "DA Davidson Maintains Buy Rating for Blue Bird Corporation",
+   "summary": "Analyst Michael Shlisky of DA Davidson maintained a 'Buy' rating on Blue Bird Corporation while lowering the price target from $91 to $64.",
+   "symbols": [
+    "BLBD"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006777376/da-davidson-maintains-blue-bird-blbdus-with-buy-rating-cuts"
+  },
+  {
+   "id": 138002806,
+   "created_at": "2026-12-06T02:01:42Z",
+   "headline": "BofA Securities Raises Incyte Price Target to $147",
+   "summary": "BofA Securities analyst Tazeen Ahmad maintained a buy rating on Incyte Corporation while increasing the price target from $143 to $147.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006696033/bofa-securities-maintains-incyte-incyus-with-buy-rating-raises-target"
+  },
+  {
+   "id": 137639483,
+   "created_at": "2026-12-05T14:01:39Z",
+   "headline": "Moody's Assigns First-Time 'A1.xg' Issuer Rating to Berner Kantonalbank",
+   "summary": "Moody's has issued a first-time XG-issuer rating of 'A1.xg' to the Swiss financial institution Berner Kantonalbank.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.ch/nachrichten/aktien/bekb-aktie-im-fokus-neues-xg-rating-von-moodys-erhalten-1036825735"
+  },
+  {
+   "id": 137517433,
+   "created_at": "2026-12-05T03:01:37Z",
+   "headline": "Cheniere Energy to Join S&P 500 Index",
+   "summary": "S&P Dow Jones Indices announced that Cheniere Energy, Inc. will be added to the S&P 500 index effective prior to the market open on December 21, 2026.",
+   "symbols": [
+    "LNG"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/cheniere-energy-and-roivant-sciences-set-to-join-sp-500-others-to-join-sp-midcap-400-and-sp-smallcap-600-302958354.html"
+  },
+  {
+   "id": 137517430,
+   "created_at": "2026-12-05T03:01:20Z",
+   "headline": "Apple Announces 400,000 Apps Optimized for iPhone Duo",
+   "summary": "Apple reported that over 400,000 applications are now optimized for its foldable iPhone Duo, doubling the count from two weeks prior.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/apple-says-over-400000-apps-are-optimized-iphone-duo"
+  },
+  {
+   "id": 137510108,
+   "created_at": "2026-12-05T01:01:56Z",
+   "headline": "Walmart Executive Vice President Sells Shares",
+   "summary": "Walmart Executive Vice President Daniel J. Bartlett sold 3,220 shares of company stock.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+  },
+  {
+   "id": 137421489,
+   "created_at": "2026-12-04T23:02:08Z",
+   "headline": "Angry Orchard Launches Holiday Collaboration with Homesick",
+   "summary": "Angry Orchard, a subsidiary of The Boston Beer Company, has partnered with lifestyle brand Homesick to release a limited-edition mystery candle collection for the holiday season.",
+   "symbols": [
+    "SAM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/960723928/angry-orchard-meets-homesick-bringing-the-orchard-home"
+  },
+  {
+   "id": 137420006,
+   "created_at": "2026-12-04T23:01:50Z",
+   "headline": "Instacart Begins Testing Advertisements Within AI Shopping Assistant 'Clementine'",
+   "summary": "Instacart has initiated a test of sponsored product advertisements within its AI-powered shopping assistant, Clementine, marking the first time the company has integrated ads into the tool.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/"
+  },
+  {
+   "id": 137300306,
+   "created_at": "2026-12-04T21:31:54Z",
+   "headline": "Autodesk Clarifies Earnings Outlook Following Misstated Headlines",
+   "summary": "Autodesk provided a clarification regarding its earnings per share expectations for the fourth quarter and the full fiscal year, correcting previously misstated figures.",
+   "symbols": [
+    "ADSK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1006729984/correction-to-autodesk-headlines-on-nov-24"
+  },
+  {
+   "id": 137188044,
+   "created_at": "2026-12-04T20:02:09Z",
+   "headline": "Walmart of Mexico and Central America Reopens Stores in Nuevo Le\u00f3n",
+   "summary": "Walmart of Mexico and Central America has reopened several next-generation stores in Nuevo Le\u00f3n as part of a regional expansion and modernization strategy.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://supplychaindigital.com/logistics/articles/walmarts-growth-strategy-supply-chain-modernisation"
+  },
+  {
+   "id": 137188043,
+   "created_at": "2026-12-04T20:02:09Z",
+   "headline": "Walmart Initiates Buyback of Flipkart Employee Shares",
+   "summary": "Walmart is offering to repurchase up to 14% of eligible shares from employees of its Indian subsidiary, Flipkart, following a delay in the unit's planned initial public offering.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/WMT-CA?chain_id=Name1K9-3FXPhg.1lfo5sg&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A64,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fmichael-mccarthy-ceo-151064678%22%7D"
+  },
+  {
+   "id": 137186791,
+   "created_at": "2026-12-04T20:01:30Z",
+   "headline": "Apple Reportedly Delays iPhone 18 Production Amid Rising Costs",
+   "summary": "Apple is reportedly adjusting its production schedule for the upcoming iPhone 18 and iPhone 18e models, with mass production now expected to begin in January 2027.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/apple-iphone-18-18e-rumored-to-share-a20-chipset-and-9gb-ram-1036826056"
+  },
+  {
+   "id": 136836347,
+   "created_at": "2026-12-04T14:32:04Z",
+   "headline": "Tapestry Participates in $40 Million Series A Financing for Sunrise Robotics",
+   "summary": "Tapestry, Inc. joined existing backers in a $40 million Series A equity-and-debt financing round for Slovenia-based industrial robotics company Sunrise Robotics.",
+   "symbols": [
+    "TPR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ukprivatewealthmagazine.com/insights/sunrise-robotics-40-million-industrial-automation"
+  },
+  {
+   "id": 136835476,
+   "created_at": "2026-12-04T14:31:51Z",
+   "headline": "Best Buy Appoints Anne Bramman as Chief Financial Officer",
+   "summary": "Best Buy has appointed Anne Bramman, a former executive at Circana and Nordstrom, to the position of Chief Financial Officer.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://retailtechinnovationhub.com/tag/nordstrom"
+  },
+  {
+   "id": 136835449,
+   "created_at": "2026-12-04T14:31:29Z",
+   "headline": "Walmart Named Corporate Inductee for 2027 Advertising Hall of Fame",
+   "summary": "The American Advertising Federation has selected Walmart as the corporate inductee for the Advertising Hall of Fame Class of 2027.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/aaf-announces-the-advertising-hall-of-fame-class-of-2027-302957399.html"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 52
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2026-12-09",
+   "days_to_earnings": 2
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 80
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 31
+  },
+  "BBY": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-02",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 85
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 79
+  },
+  "BLBD": {
+   "filings_7d": [
+    {
+     "form": "10-K",
+     "filed": "2026-12-02",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000070/blbd-20261003.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-02",
+     "items": "2.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/blbd-20261202.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-01",
+     "items": "5.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000060/blbd-20261124.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 58
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 51
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 73
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 66
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 57
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 64
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 73
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 52
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 79
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 77
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 35
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 78
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 43
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 80
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 58
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 78
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 36
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 72
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 66
+  },
+  "IDXX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-03",
+     "items": "8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/idxx-20261203.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 56
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 64
+  },
+  "KR": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-03",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 87
+  },
+  "LNG": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-11-30",
+     "items": "1.01,2.03,7.01,8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/3570/000119312526482241/d149491d8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 80
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 50
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 50
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 72
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 57
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 51
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 30
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 57
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 58
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 80
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 59
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 44
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 78
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 63
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 59
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 51
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 59
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 73
+  },
+  "UNFI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 92
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 59
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 31
+  },
+  "WINA": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 72
+  },
+  "WMT": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-11-30",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 73
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
