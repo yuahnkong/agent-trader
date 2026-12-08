@@ -1,0 +1,589 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 139094593,
+   "created_at": "2026-12-08T14:03:44Z",
+   "headline": "Theralase Technologies Completes Main Phase of GLP Toxicology Study for Rutherrin\u00ae",
+   "summary": "Theralase Technologies Inc. has successfully completed the main six-week repeat-dose in vivo GLP toxicology study for its intravenous Rutherrin\u00ae drug candidate.",
+   "symbols": [
+    "TLT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newsfilecorp.com/release/327583/TheralaseR-Provides-Update-on-RutherrinR-GLP-Toxicology-Study"
+  },
+  {
+   "id": 139054429,
+   "created_at": "2026-12-08T13:02:18Z",
+   "headline": "Adobe Serves as Creative Content Sponsor for Ad Council's Public Service Award Dinner",
+   "summary": "Adobe acted as the Creative Content Sponsor for the Ad Council's annual Public Service Award Dinner, which raised over $10 million for social impact initiatives.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://techintelpro.com/news/ad-council-dinner-raises-over-10m-for-social-impact"
+  },
+  {
+   "id": 139054398,
+   "created_at": "2026-12-08T13:02:11Z",
+   "headline": "Moody's Ratings Revises Stellantis Outlook to Negative",
+   "summary": "Moody's Ratings has revised the outlook for Stellantis from stable to negative while affirming the company's long-term Baa3 credit rating.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://it.marketscreener.com/notizie/europa-parte-in-rialzo-con-rimbalzo-tech-a-milano-0-6-giu-stellantis-ce7851d3d08ff024"
+  },
+  {
+   "id": 139053832,
+   "created_at": "2026-12-08T13:01:57Z",
+   "headline": "Garmin Introduces GSB 20 High-Power USB Charger for Aircraft",
+   "summary": "Garmin has launched the GSB 20, a compact dual USB-C charger for aircraft that provides up to 155W of total power.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261208cg14372/garmin-introduces-gsb-20-high-power-usb-charger-with-up-to-155w-total-power-output"
+  },
+  {
+   "id": 139038736,
+   "created_at": "2026-12-08T12:32:59Z",
+   "headline": "United Natural Foods, Inc. Reports First Quarter Fiscal 2027 Financial Results",
+   "summary": "United Natural Foods, Inc. (UNFI) reported its first-quarter fiscal 2027 financial results, featuring adjusted earnings per share of $0.81 and revenue of $7.78 billion.",
+   "symbols": [
+    "UNFI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/earnings-flash-unfi-united-natural-foods-inc-posts-q1-adjusted-eps-0-81-per-share-vs-factset-ce7850dad88ff325"
+  },
+  {
+   "id": 139038706,
+   "created_at": "2026-12-08T12:32:30Z",
+   "headline": "Apple Expands Operations in Germany with New Berlin Developer Center and Munich Investment",
+   "summary": "Apple is strengthening its presence in Germany by opening its first European app developer support center in Berlin and expanding its existing chip design facility in Munich.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/apple-aktie-tiefer-erstes-europaisches-entwicklerzentrum-entsteht-in-berlin-1036831129"
+  },
+  {
+   "id": 139038672,
+   "created_at": "2026-12-08T12:32:11Z",
+   "headline": "RBC Capital Markets Raises Price Target on MSCI Inc.",
+   "summary": "RBC Capital Markets has increased its price target for MSCI Inc. to $755 from $655 while maintaining an \"Outperform\" rating.",
+   "symbols": [
+    "MSCI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/rbc-boosts-price-target-on-msci-to-755-from-655-keeps-outperform-rating-ce7850dad88df323"
+  },
+  {
+   "id": 139038231,
+   "created_at": "2026-12-08T12:31:57Z",
+   "headline": "Best Buy Hosts Grand Opening Event on TikTok Shop",
+   "summary": "Best Buy hosted a grand opening event on TikTok Shop during the Black Friday and Cyber Monday (BFCM) campaign period.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/08/3416986/0/en/tiktok-shop-reports-84-year-over-year-sales-growth-for-u-s-businesses-during-black-friday-and-cyber-monday-event.html"
+  },
+  {
+   "id": 139038223,
+   "created_at": "2026-12-08T12:31:52Z",
+   "headline": "Kroger Partners with Samyang Foods to Launch Limited-Edition Buldak Heat Roll",
+   "summary": "Kroger has collaborated with Samyang Foods to introduce a limited-edition sushi roll featuring Buldak Carbonara Hot Sauce at select supermarket locations.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.koreaherald.com/article/10962996"
+  },
+  {
+   "id": 139015551,
+   "created_at": "2026-12-08T11:31:33Z",
+   "headline": "Walmart Updates AI Shopping Strategy and Membership Bundling",
+   "summary": "Walmart is expanding its AI-driven shopping initiatives through its Agent Gateway and reporting positive early results from its new Walmart+ and Sam's Club membership bundle.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/"
+  },
+  {
+   "id": 138936062,
+   "created_at": "2026-12-08T03:01:32Z",
+   "headline": "Apple Releases Release Candidate Versions for iOS 27.3 and Related Software",
+   "summary": "Apple has issued the Release Candidate (RC) versions of its upcoming software updates, including iOS 27.3, iPadOS 27.3, and macOS 27.3, to beta testers.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/07/apple-rolls-out-rc-versions-of-ios-27-3-watchos-27-3-macos-27-3-and-more/"
+  },
+  {
+   "id": 138844412,
+   "created_at": "2026-12-07T23:01:53Z",
+   "headline": "The New York Times Appoints Ethan Corey to News Research Team",
+   "summary": "The New York Times has hired Ethan Corey, a data journalist and researcher, to join its News Research department.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.editorandpublisher.com/stories/the-new-york-times-announces-new-hire-on-news-research,264840"
+  },
+  {
+   "id": 138844396,
+   "created_at": "2026-12-07T23:01:43Z",
+   "headline": "UL Solutions Serves as Sponsor for 2026 GAACC Business Awards",
+   "summary": "UL Solutions participated as a Spice Route Sponsor for the Greater Austin Asian Chamber of Commerce's 2026 Ovation awards gala.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einnews.com/pr_news/961153157/austin-s-asian-chamber-honors-local-leaders-and-businesses-at-the-2026-gaacc-business-awards"
+  },
+  {
+   "id": 138844389,
+   "created_at": "2026-12-07T23:01:37Z",
+   "headline": "Colorado Court Denies Match Group Section 230 Immunity in Lawsuit",
+   "summary": "A Colorado state court has denied Match Group, Hinge, and Tinder Section 230 immunity in a lawsuit alleging their platforms recommended a predator to users.",
+   "symbols": [
+    "MTCH"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://natlawreview.com/article/swiping-liability-dating-apps-may-be-liable-sexual-assault"
+  },
+  {
+   "id": 138805249,
+   "created_at": "2026-12-07T22:32:16Z",
+   "headline": "TD Cowen Maintains Hold Rating and $245 Price Target on Adobe",
+   "summary": "TD Cowen analyst Derrick Wood has maintained a hold rating and a $245 price target on Adobe Inc. (ADBE).",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/ADBE-US?chain_id=Name1K9-3FXPhg.1lhdt10&global_content=%7B%22promote_id%22%3A%22%22%2C%22sub_promote_id%22%3A64%2C%22subpromote_id%22%3A%22%22%2C%22f%22%3A%22www.moomoo.com%2Fcommunity%2Fprofile%2Fcow-moo-ney-102780363%22%7D"
+  },
+  {
+   "id": 138803876,
+   "created_at": "2026-12-07T22:31:35Z",
+   "headline": "CVS Health Encourages Seasonal Flu Vaccination",
+   "summary": "CVS Pharmacy and MinuteClinic are reminding consumers that it is not too late to receive a flu vaccination as the U.S. approaches peak flu season.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/cvs-pharmacy-and-minuteclinic-remind-consumers-its-not-too-late-to-get-a-flu-shot-this-season-302957369.html"
+  },
+  {
+   "id": 138729546,
+   "created_at": "2026-12-07T21:32:33Z",
+   "headline": "Morgan Stanley Adjusts Apple Price Target to $373",
+   "summary": "Morgan Stanley has updated its price target for Apple Inc. shares, raising it from $350 to $373.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-apple-to-373-from-350-ce7851d3da8af027"
+  },
+  {
+   "id": 138549243,
+   "created_at": "2026-12-07T19:02:55Z",
+   "headline": "Morgan Stanley Adjusts Price Target on Garmin to $309 From $295",
+   "summary": "Morgan Stanley has updated its price target for Garmin Ltd. (GRMN), raising it from $295 to $309.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-garmin-to-309-from-295-ce7851d3dc89fe2c"
+  },
+  {
+   "id": 138549239,
+   "created_at": "2026-12-07T19:02:43Z",
+   "headline": "Kroger Insider Sold Shares Worth $445,901",
+   "summary": "A Kroger insider has sold company shares valued at $445,901, according to a recent SEC filing.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/kroger-insider-sold-shares-worth-445-901-according-to-a-recent-sec-filing-ce7851d3dc81ff24"
+  },
+  {
+   "id": 138549213,
+   "created_at": "2026-12-07T19:02:17Z",
+   "headline": "The Boston Beer Company's LYTT Electric Coolers Launches Holiday Lights Contest",
+   "summary": "The Boston Beer Company's LYTT Electric Coolers brand has introduced a holiday-themed contest offering consumers a private party bus experience to tour local holiday lights.",
+   "symbols": [
+    "SAM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9890672/lytt-electric-coolers-is-giving-the-holiday-lights-tour-a-serious-glow-up"
+  },
+  {
+   "id": 138423331,
+   "created_at": "2026-12-07T17:01:49Z",
+   "headline": "Logitech G Unveils PRO X3 SUPERSTRIKE Gaming Mouse",
+   "summary": "Logitech G has introduced the PRO X3 SUPERSTRIKE, a new gaming mouse featuring an upgraded HERO 2 sensor and the new NxLogi chipset.",
+   "symbols": [
+    "LOGI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.cgmagonline.com/review/hardware/logitech-g-pro-x3-superstrike-mouse/"
+  },
+  {
+   "id": 138291295,
+   "created_at": "2026-12-07T14:32:23Z",
+   "headline": "Moody's to Acquire Minority Stake in Saudi Credit Rating Agency",
+   "summary": "Moody's Corporation has announced plans to secure a minority interest in a Saudi-based credit rating agency.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/moody-s-to-secure-minority-stake-in-saudi-credit-rating-agency-ce7851d3dd89f420"
+  },
+  {
+   "id": 138291294,
+   "created_at": "2026-12-07T14:32:23Z",
+   "headline": "Moody's Maintains Credit Ratings for Experian",
+   "summary": "Moody's Investors Service has affirmed the credit ratings of Experian, citing the company's strong business profile and liquidity.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://in.marketscreener.com/news/moody-s-keeps-experian-ratings-on-strong-business-profile-liquidity-ce7851d3d88ef322"
+  },
+  {
+   "id": 138291271,
+   "created_at": "2026-12-07T14:32:10Z",
+   "headline": "The New York Times Company to Acquire Letterboxd for $330 Million",
+   "summary": "The New York Times Company has entered into a definitive agreement to acquire the social film platform Letterboxd for $330 million in cash.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newsfilecorp.com/release/327432/Tiny-Announces-Agreement-to-Sell-Letterboxd-to-The-New-York-Times-for-C471-Million"
+  },
+  {
+   "id": 138242026,
+   "created_at": "2026-12-07T13:02:26Z",
+   "headline": "JPMorgan Adjusts Price Target on Adobe to $270 From $315",
+   "summary": "JPMorgan has revised its price target for Adobe Inc. downward to $270 from the previous target of $315.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-adobe-to-270-from-315-ce7851d3db8ef121"
+  },
+  {
+   "id": 138242024,
+   "created_at": "2026-12-07T13:02:26Z",
+   "headline": "Barclays Downgrades IDEXX Laboratories to Equalweight",
+   "summary": "Barclays has downgraded IDEXX Laboratories, Inc. from Overweight to Equalweight, setting a price target of $800.",
+   "symbols": [
+    "IDXX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/barclays-downgrades-idexx-laboratories-to-equalweight-from-overweight-price-target-is-800-ce7851d3da88f623"
+  },
+  {
+   "id": 138218313,
+   "created_at": "2026-12-07T11:31:53Z",
+   "headline": "Apple Explores Potential App Store for AI Agents",
+   "summary": "Apple has reportedly held internal discussions regarding the creation of an App Store specifically for artificial intelligence agents.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27"
+  },
+  {
+   "id": 138002806,
+   "created_at": "2026-12-06T02:01:42Z",
+   "headline": "BofA Securities Raises Incyte Price Target to $147",
+   "summary": "BofA Securities analyst Tazeen Ahmad maintained a buy rating on Incyte Corporation while increasing the price target from $143 to $147.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1006696033/bofa-securities-maintains-incyte-incyus-with-buy-rating-raises-target"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 51
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2026-12-09",
+   "days_to_earnings": 1
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 79
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 30
+  },
+  "BBY": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-02",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000049/bby-20261031.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 84
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 78
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 50
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 72
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 65
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 56
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 63
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 72
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 51
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 78
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 76
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 34
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 77
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 42
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 79
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 57
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 77
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 35
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 71
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 65
+  },
+  "IDXX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-03",
+     "items": "8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/idxx-20261203.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 55
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 63
+  },
+  "KR": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-03",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 86
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 49
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 49
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 71
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 56
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 50
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 29
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 56
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 57
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 79
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 58
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 43
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 77
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 62
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 58
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 50
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 58
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 72
+  },
+  "UNFI": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-08",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi-20261208.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 91
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 58
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 30
+  },
+  "WINA": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 71
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 72
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
