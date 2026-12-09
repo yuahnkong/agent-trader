@@ -1,0 +1,33 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.55,
+  "summary": "SPY is 1.16% under its 200-day (724.36 vs 732.84), so the regime filter stays off. It fell 1.99% over 5 days, 20-day realized vol is 26.4% against 15.1% over a year, and the selling is led by Technology and Discretionary while Health Care, Staples and Real Estate rose. With today's FOMC (12-09) on the calendar and hikes priced as of the last rates headlines in memory, keep new risk small and defensive. Treasuries hedged modestly this week, but gold, the dollar trend and crypto don't support adding anything beyond short duration.",
+  "reasons": [
+    "Regime: SPY 724.36 is 1.16% below its 200-day of 732.84 (as of 12-08), with 5d -1.99%, 21d -1.49% and 63d -4.75%. The trend is down on all three horizons.",
+    "Volatility is elevated and rising: SPY 20-day realized vol is 26.39% against 15.11% over 252 days, and VIXY rose 5.67% over 5 days after falling 5.99% over 21.",
+    "Leadership is breaking. XLK fell 3.62% over 5 days, is down 14.97% over 63 days and sits 7.33% under its 200-day, and QQQ is 5.12% under its 200-day (5d -3.03%). XLY fell 3.48% over 5 days and XLI 1.91%.",
+    "This week's rotation is defensive: XLV +2.38%, XLP +1.61%, XLRE +1.17% over 5 days. XLV is 14.56% and XLP 8.79% above their 200-days, with 63d returns of +11.55% and +11.48%.",
+    "Breadth is the main counterweight. RSP is still 4.16% above its 200-day with 21d +0.80% and only -0.37% over 5 days, so the damage is concentrated in mega-cap tech, not across the whole market.",
+    "Credit is soft but not breaking: HYG is flat over 5 days (-0.04%), down 0.81% over 21 and 1.07% under its 200-day. LQD rose 0.37% over 5 days.",
+    "Duration hedged a little this week (TLT 5d +0.63% and IEF +0.39% while SPY fell 1.99%) but is still down over 21 days (TLT -1.48%, IEF -0.74%) and TLT is 2.00% under its 200-day.",
+    "The dollar trend is firm (UUP 21d +2.81%, 63d +7.04%, 5.99% above its 200-day). That weighs on gold and international equity: VXUS 63d -7.99%, VWO 63d -11.34%.",
+    "Today's 12-09 FOMC falls inside the grading window. The latest rates entries in news_memory (late November) had hikes priced for December and January with the 10-year near 5.15%. That is old information, so I use it only as event risk, not as a directional call.",
+    "Track record: my graded risk-off calls went 6 for 6 and my risk-on calls 0 for 3. The 'always risk-off' baseline is 54.5% against my 59.1%. No Reviewer lesson currently names the Market Analyst, so none shaped this call. I'm choosing risk-off because of today's evidence, not that baseline, and the evidence is moderate, so confidence is 0.55."
+  ],
+  "sector_tilts": {
+    "favor": ["Health Care", "Consumer Staples", "Real Estate"],
+    "avoid": ["Technology", "Consumer Discretionary", "Industrials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Don't add broad US beta while SPY is under its 200-day (VOO -1.14%, VTI -0.92%) and 20-day vol is 26%. QQQ (-5.12% from its 200-day, 63d -9.20%) is the riskiest equity sleeve. International is no better given the strong dollar (VXUS -3.43% and VWO -6.98% from their 200-days). VNQ is the only equity sleeve above its 200-day (+2.02%, 63d +1.92%, vol 14.3%), so it is the least-bad equity exposure if the filter turns on.",
+    "bonds_gold": "Short and intermediate Treasuries are the only reasonable place for new money: IEF 0.82% and BND 0.44% under their 200-days with low vol (5.3% and 4.1%), and both up over 5 days. TLT gave a small hedge this week (+0.63%) but is 2.00% under its 200-day and down 1.48% over 21 days, and FOMC day is a two-way risk for long duration, so don't add to it. GLD's 5d +4.23% is a bounce inside a downtrend (21d -7.49%, 63d -14.56%, 13.61% under its 200-day, vol 29.9%). Don't buy it.",
+    "crypto": "Avoid. BTC is 32.84% under its 200-day (21d -27.11%, 63d -44.72%) and ETH 31.06% under (21d -21.67%, 63d -47.06%), with 48% and 61% vol. There is no sign of a base."
+  },
+  "watch": [
+    "The FOMC outcome and the reaction in TLT and IEF. A dovish surprise that lifts both bonds and SPY would weaken the risk-off case.",
+    "SPY reclaiming its 200-day (about 732.8) on a close. Moving to neutral or risk-on would need that plus XLK stabilizing.",
+    "RSP losing its 200-day cushion (now +4.16%) or turning negative over 21 days. That would mean the selling has spread beyond mega-cap tech and would raise confidence in risk-off.",
+    "HYG's 5-day return dropping clearly below -1% or LQD rolling over. Either would show credit confirming equity stress.",
+    "VIXY: continued 5-day gains would confirm the call, and a reversal below its 21-day trend would argue for neutral."
+  ]
+}
