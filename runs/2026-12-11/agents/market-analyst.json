@@ -1,0 +1,31 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.62,
+  "summary": "SPY is 4.04% under its 200-day (703.50 vs 733.13) after a -4.83% week, 20-day realized vol has jumped to 27.6% against 15.4% over a year, and high-yield credit is weakening with it, so keep equity appetite low and size small. Treasuries are now doing the hedging job (TLT +2.10% and IEF +1.25% over 5 days while SPY fell), so duration is the defensive sleeve I would lean on. Gold and crypto are not shelters: both are in steep downtrends.",
+  "reasons": [
+    "Regime is off: SPY 703.50 is 4.04% below its 200-day of 733.13, with 5d -4.83%, 21d -6.19% and 63d -7.73%; the decline is accelerating, not fading.",
+    "Volatility has nearly doubled: SPY 20-day realized vol 27.56% vs 15.40% over 252 days, and VIXY is up 20.34% over 5 days and 21.20% over 21 days.",
+    "Leadership is the problem: QQQ 5d -5.89%, 63d -11.42%, 7.66% under its 200-day; XLK 5d -7.71%, 21d -8.71%, 10.53% under its 200-day. The index's largest weights are leading the fall.",
+    "Credit confirms rather than diverges: HYG 5d -0.50%, 21d -1.08%, 1.40% under its 200-day, while LQD rose 0.76% over 5 days, a move from high-yield to quality.",
+    "The dollar is a haven bid: UUP 21d +3.84%, 63d +7.84%, 7.01% above its 200-day, while GLD fell 8.45% over 21 days and BTC 24.28%; that is liquidation and dollar demand, not risk appetite.",
+    "The one mitigant is breadth: RSP 5d -3.50% vs SPY -4.83%, 63d only -0.85%, and still 1.44% above its 200-day, so the selling is concentrated in megacap tech. That and a -4.8% week leave room for a bounce, which is why confidence is not higher.",
+    "Track record: my risk-off calls in graded_calls were right 6 of 6 (11-09, 11-12, 11-13, 11-17, 11-18 among them) and my risk-on calls wrong 3 of 3 (11-10, 11-11, 11-16), each made against a falling tape. Today's tape gives no reason to fight the trend. My 0.591 hit rate only modestly beats the always-risk-off baseline of 0.545, so the stance has to come from the evidence, and the evidence points the same way."
+  ],
+  "sector_tilts": {
+    "favor": ["Consumer Staples", "Communication", "Energy"],
+    "avoid": ["Technology", "Industrials", "Consumer Discretionary", "Materials", "Financials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Unattractive broadly. VOO (21d -6.20%, 4.02% under its 200-day) and VTI (21d -5.97%, 3.80% under) are in the regime-off zone; QQQ is the weakest (7.66% under its 200-day). International gives no relief: VXUS 21d -5.48%, 63d -10.17%, and VWO 8.90% under its 200-day against a rising dollar. VNQ (21d -2.73%, 0.39% above its 200-day) has held up best among equity sleeves, but it is not a reason to add risk. Among sectors, XLC is the only one positive over 5 and 21 days (+0.83%, +1.64%), XLP holds 6.31% above its 200-day with 63d +8.53% despite a -1.95% week, and XLE sits 3.34% above its 200-day with 21d only -0.68%. XLV is still 11.0% above its 200-day but 21d -4.89%, so I have dropped it from favor.",
+    "bonds_gold": "Treasuries are the attractive defensive sleeve now: TLT 5d +2.10%, 21d +1.23%, 63d +2.08%, back to 0.51% under its 200-day; IEF 5d +1.25% at its 200-day (-0.08%); BND 21d +0.52% with 4.2% vol. Bonds are rallying while equities fall, which is the hedge working. Gold is risky: GLD 21d -8.45%, 63d -15.20%, 14.96% under its 200-day with 30% vol, falling alongside the dollar's rise. It is not a shelter in this tape.",
+    "crypto": "Avoid. BTC 21d -24.28%, 63d -42.61%, 33.15% under its 200-day; ETH 21d -17.54%, 63d -41.44%, 29.9% under its 200-day, with 49% and 62% annualized vol. No sign of a base."
+  },
+  "watch": [
+    "SPY reclaiming its 200-day (about 733) would end the regime-off reading; a rally back above roughly 720 with VIXY falling over 5 days would move me to neutral.",
+    "HYG: a 5-day gain while SPY rises would say credit is backing a rebound; a further drop below its 21d -1.08% would harden risk-off.",
+    "TLT: if it turns down over 5 days while SPY also falls, the bond hedge has stopped working and defensive positioning should move to cash rather than duration.",
+    "Breadth: RSP closing under its 200-day (now +1.44%) would mean the selling has spread beyond megacap tech.",
+    "UUP: a reversal of the dollar's 21d +3.84% would ease pressure on international equity, gold and crypto.",
+    "Data note: learning.json runs only to 2026-11-25 (graded calls to 11-18), while market.json is as of 2026-12-10, so my record for the past two weeks, including the 12-09 FOMC period, is not in today's inputs. No lesson in learning.json lists market-analyst in applies_to, so none shaped this call."
+  ]
+}

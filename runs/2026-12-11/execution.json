@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-11",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "CVS",
+   "side": "sell",
+   "requested_usd": null,
+   "approved": true,
+   "reasons": [],
+   "notional": null,
+   "qty": "0.173435149",
+   "resized": false,
+   "order_id": "ceddba49-c23e-40f4-9fbf-46cb8189b759",
+   "client_order_id": "at-20261211True-CVS-sell",
+   "order_status": "accepted"
+  }
+ ]
+}
