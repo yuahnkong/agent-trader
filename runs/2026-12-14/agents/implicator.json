@@ -1,0 +1,18 @@
+{
+  "summary": "The one proposal, a $45 IEF buy, is clean at portfolio level. It takes IEF to about 7.3% of $615.50 equity against the 15% cap and adds a duration sleeve the book does not hold (no bond ETF held). It is 31 calendar days past the 11-13 IEF loss sale, so it is outside the wash-sale window by one day. The 10% stress loss moves from -$6.67 to about -$6.86. The main caveat: IEF and UGI are both exposed to rising long yields, and the beta-based stress test does not capture a rates-up, stocks-down day. No lesson in learning.json names the Implicator and I have no graded calls, so none shaped this check. I used L3's bucket convention for the sector figures.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "IEF would be $45 / $615.50 = about 7.3% of equity, well under the 15% cap and the $92.33 buy cap. That makes it the second-largest position after DPZ (8.27%) and ahead of VRSN (6.28%). It matches the Proposer's stated 7-8% duration-sleeve target (L4), so no adds should follow. Sector buckets are unchanged because IEF is a Treasury ETF, not an equity sector. Asset-class mix moves from stocks 56.1% / equity ETFs 0% / bond-gold ETFs 0% / crypto 0% / cash 43.9% to stocks 56.1% / bond ETFs 7.3% / cash about 36.6% ($270.47 to $225.47). Crypto stays at 0%, against a 5% cap.",
+      "overlap": "No bond or gold ETF is held, and IEF holds no stocks, so there is no stock/ETF overlap. The theme overlap is with UGI (2.75%), which its stored thesis calls 'a levered, rate-sensitive bond proxy and the only rate-sensitive holding'. IEF and UGI both lose if long yields rise, so about 10.1% of equity would sit on that factor. That is modest, but they are not independent. UGI is also the holding closest to its stop (3.39% above $31.00).",
+      "tax": "This is a buy, so no lots are sold and nothing is realized. The new lot would be short-term until about 2027-12-15. The proposal records no prior IEF lots.",
+      "wash_sale": "none. IEF was last sold on 2026-11-13 at a $0.16 loss. Today, 2026-12-14, is 31 calendar days later, so the 30-day window closed on 12-13, and IEF is not in buy_blocked. The margin is one day, so the order must not be backdated or treated as a 12-13 trade. TLT (loss sale 12-02) and BND (11-16) are still blocked. IEF tracks a different Treasury maturity range from TLT (7-10y vs 20y+) and BND (aggregate), so the substantially-identical risk is low, but it is a judgment, not a certainty. Separately, a loss sale of IEF within 30 days after this buy would not itself be a wash sale unless IEF were bought again inside the window.",
+      "summary": "Fits the caps and the stated target, wash-sale clear by one day, and adds almost nothing to beta stress. Watch the shared long-yield exposure with UGI, which the beta stress figures do not show."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -6.67,
+    "after_usd": -6.86,
+    "notes": "Before: the packet's -$6.67, which I re-derived from per-$100 x market value (-6.67). After: -6.67 + 45 x (-0.43/100) = -6.67 - 0.19 = -6.86. Caveat: KR's +$1.97 offset comes from its -0.561 beta, which KR's own thesis calls a statistical artifact, not a hedge. Without that offset the current loss would be about -$8.65 before and -$8.84 after. IEF's 0.043 beta also understates its loss on a rates-driven selloff: on 11-10 and 11-12, bonds fell with stocks."
+  }
+}

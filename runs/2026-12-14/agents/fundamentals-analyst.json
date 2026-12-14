@@ -1,0 +1,158 @@
+{
+  "summary": "The menu is dated 2026-12-08, six days before this run. It has 46 names, and every one has fscore_computable 9 except GRDN (8). My top picks are VRSN (F9, gp_sector_pct 0.993, CFO $1,091.1M vs NI $825.7M), CARG (F8, pct 1.0, CFO $295.3M is about 1.9x NI $155.9M) and DPZ (F8, pct 1.0, but its Staples rank comes from a SIC artifact). Concerns: ONC's amended-filing flag, CLX's 17-month-old fiscal year, CFO below net income at DORM, MLI and GRMN, and pending takeovers at CART and RRC, where the deal now drives the stock more than the fundamentals. No learning.json lesson names the Fundamentals Analyst and I have no graded calls yet. L3's label caveats (DPZ, MSCI, MCO, FAST/MSM) are addressed to the Proposer and PM, but I repeat them below because the menu still carries those labels.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "Passes all nine tests (F9, all computable). gp_sector_pct 0.993 with gross profitability 1.10. CFO $1,091.1M is well above NI $825.7M on revenue of $1,656.6M. Lowest vol of the top tier at 0.287. Already held.",
+      "concerns": "fy_end 2025-12-31 is about 11.5 months old; the FY2026 10-K is due around February (news memory has next earnings around 2027-02-04, a file estimate). Technology is on the Market Analyst's avoid list per the 11-23 evidence, and the stored thesis rests on quality and low beta."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 2,
+      "why": "gp_sector_pct 1.0 with the highest gross profitability among the larger names (1.27). F8, and the only failed test is current_ratio_improved. CFO $295.3M vs NI $155.9M is the strongest cash backing in the top tier. Held.",
+      "concerns": "vol_252d 0.412 is near the screen's 0.453 cutoff. fy_end 2025-12-31 is aging. The SIC label 'Computer Processing & Data Preparation' files an online auto marketplace under Technology, which is acceptable but loose."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 3,
+      "why": "F8 with all nine tests computable. Gross profitability 1.15. CFO $792.1M vs NI $601.7M. Every test passes except leverage_not_up. On absolute quality it would sit near the top of any sector.",
+      "concerns": "gp_sector_pct 1.0 inside Consumer Staples is a SIC artifact ('Wholesale-Groceries'); it is a restaurant franchisor and belongs in Consumer Discretionary. Leverage rose. Per news memory it is the largest single holding (about 12% of equity as of 11-25), with an EVP sale and a BNP Underperform from 11-23/24. Those are sentiment items, not accounting ones. fy_end 2025-12-28 is aging."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 4,
+      "why": "F9 with all nine tests computable, and the freshest large-cap fiscal year on the menu (fy_end 2026-09-26, known since 2026-11-03). CFO $145.1B vs NI $132.2B. gp_sector_pct 0.892. Lowest vol among the top names at 0.250. Not held.",
+      "concerns": "gp_sector_pct is below the top tier, and the CFO margin over NI is modest (about 10%). Technology is on the Market Analyst's avoid list per recent evidence."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 5,
+      "why": "F8, failing only current_ratio_improved. gp_sector_pct 0.938, gross profitability 0.93. CFO $1,978.5M vs NI $1,527.7M. fy_end 2026-06-27 is one of the fresher years on the menu. Not held.",
+      "concerns": "vol_252d 0.413 is close to the cutoff. Leather goods and fashion are cyclical in Consumer Discretionary."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 6,
+      "why": "F9 with all nine tests computable. gp_sector_pct 0.95. CFO $416M vs NI $255M (about 1.6x) on assets of $2,142M. Not held.",
+      "concerns": "vol 0.419 is near the cutoff. News memory says the 11-12 8-K 5.02 aged out unread and should be read before any FTDR proposal. fy_end 2025-12-31 is aging."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 7,
+      "why": "F8, failing only current_ratio_improved. gp_sector_pct 0.940. CFO $1,181.8M vs NI $1,059.5M. Held (trimmed 11-23).",
+      "concerns": "CFO is only about 12% above NI, a thinner cash backing than VRSN or CARG. fy_end 2025-12-31 is aging."
+    },
+    {
+      "symbol": "NYT",
+      "rank": 8,
+      "why": "F9 with all nine tests computable. CFO $584.5M vs NI $344.0M (about 1.7x). vol 0.331. Not held.",
+      "concerns": "gp_sector_pct 0.833 is in the lower part of the menu. The Communication sector was on the Market Analyst's avoid list per the 11-23 evidence. fy_end 2025-12-31 is aging."
+    },
+    {
+      "symbol": "UGI",
+      "rank": 9,
+      "why": "gp_sector_pct 1.0 in Utilities, with the freshest fiscal year on the menu (fy_end 2026-09-30, known since 2026-11-19). CFO $1,135M vs NI $692M. Second-lowest vol on the menu at 0.248. Fits the PM's 11-20 note to put re-entry money into Utilities or other non-stacked buckets first. Not held.",
+      "concerns": "Only F7: roa_improved and asset_turnover_improved both fail. Gross profitability 0.24 is high only relative to Utilities peers."
+    },
+    {
+      "symbol": "MSM",
+      "rank": 10,
+      "why": "F9 with all nine tests computable. Fresh fiscal year (fy_end 2026-08-29, known since 2026-10-22). CFO $306.5M vs NI $222.6M. gp_sector_pct 0.821. Not held.",
+      "concerns": "The Consumer Discretionary label is wrong: it is an industrial MRO distributor, so read it as Industrials. The 10-27 MSM buy graded wrong at 20 sessions (-2.3% vs SPY), though that grade does not count against its fundamentals. FAST, the overlapping MRO name, was sold 11-20, so the overlap no longer applies."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "ONC",
+      "flag": "Pre-computed flag: amended 10-K/10-Q filed in the last two years (possible restatement). It also fails no_dilution and leverage_not_up. CFO $1,127.6M against NI of only $286.9M is a large gap that needs explaining.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "The fiscal year is stale: fy_end 2025-06-30, known since 2025-08-08, about 17 months old. The FY2026 10-K should have been filed around August 2026 but is not in the data, so the F-score rests on numbers more than a year out of date. Leverage also rose.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO $113.6M is only about 56% of NI $204.2M (cfo_exceeds_net_income false). That is the widest earnings-over-cash gap on the menu.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CART",
+      "flag": "Pending acquisition by DoorDash at $65 (per news memory: 11-23 financing secured, DOJ review open). The price now tracks the deal spread, not fundamentals. The Industrials label ('Business Services, NEC') is also wrong for a grocery-delivery platform.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "Pending all-stock EQT acquisition (per news memory, 8-K 1.01 of 10-26). The stock now trades on EQT terms, so the F7 and gp_sector_pct 1.0 matter little. It also fails leverage_not_up and gross_margin_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO $755.4M is slightly below NI $765.2M (cfo_exceeds_net_income false). A mild accrual concern.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO $1,633.4M is slightly below NI $1,663.9M (cfo_exceeds_net_income false). The Industrials label for a consumer and aviation GPS-device maker is loose.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable 8 (no_dilution is null), so its F7 is effectively 7 of 8 tests. Per news memory it joined the S&P SmallCap 600 at an all-time high (11-25), which is a flow event. Highest vol on the menu at 0.437.",
+      "severity": "low"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "fy_end 2025-11-28 is the oldest fiscal year after CLX; the FY2026 year has closed and its 10-K is not yet reflected. It also fails leverage_not_up and current_ratio_improved.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Mislabelled: Industrials ('Business Services, NEC') for a financial-data business. Read it as Financials, the same artifact as MCO. Both fail leverage_not_up, which is a concern for the whole sleeve.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MCO",
+      "flag": "Mislabelled: Industrials for a credit-rating and financial-data business. Read it as Financials. Fails leverage_not_up.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Mislabelled: Consumer Discretionary ('Retail-Building Materials') for an industrial MRO distributor. Read it as Industrials.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Mislabelled: Technology for a lighting and building-controls manufacturer. Its gp_sector_pct 0.831 is ranked against the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "HWM",
+      "flag": "Mislabelled: Materials ('Rolling Drawing & Extruding') for an aerospace-components maker. Its sector percentile is against the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Mislabelled: Consumer Staples (drug-store SIC), although most of the business is health insurance and PBM. It also fails no_dilution and roa_improved, and NI of $1.77B on $402B revenue is a thin margin.",
+      "severity": "low"
+    },
+    {
+      "symbol": "WINA",
+      "flag": "Fails no_dilution. Gross profitability of 3.33 comes from a very small asset base ($24.9M) for a franchisor, so it overstates quality relative to peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Fails no_dilution. NI of $84M on $31.2B revenue is a razor-thin margin, so the F7 rests on a small earnings base. Food-distribution label, part of the Staples stack by label.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "(none)",
+      "note": "holdings_not_on_menu is empty: no holding has fallen off the screen. The held equities named in news memory (DPZ, CARG, VRSN, IDXX, INCY, MSCI, KR, SAM) are all still on the 12-08 menu. TLT is an ETF and is not screened. KR (F7, gp_sector_pct 0.887, roa_improved false) and SAM (F8, pct 0.958) both still pass. INCY (F8, pct 0.903, CFO $1,413.5M vs NI $1,286.7M) just missed my top 10. MSCI's F8 carries the leverage_not_up failure."
+    }
+  ]
+}
