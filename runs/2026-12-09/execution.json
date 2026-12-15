@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-09",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "FAST",
+   "side": "sell",
+   "requested_usd": null,
+   "approved": true,
+   "reasons": [],
+   "notional": null,
+   "qty": "0.467102803",
+   "resized": false,
+   "order_id": "a9a77422-4d3a-4344-842a-b5e19b36285f",
+   "client_order_id": "at-20261209True-FAST-sell",
+   "order_status": "accepted"
+  }
+ ]
+}

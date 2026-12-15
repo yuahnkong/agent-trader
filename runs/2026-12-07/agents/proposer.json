@@ -1,0 +1,28 @@
+{
+  "summary": "SPY closed 728.08 on 12-04, 0.59% under its 732.42 200-day, which fires the pre-commitments stored on 12-04: MTCH and TPR, the named first and second equity sell candidates, 'go on any SPY close below its 200-day', so I propose selling both in full (P1, P2). FAST and TTEK were owed a sale or hold verdict on that same close (L8). I give both a hold. TTEK has a 0.35 beta and the screen's top Industrials GP rank (0.995). FAST is F8 with a 0.55 beta. For both, the stored relative clause is unmet: XLI 21d +0.70% vs SPY -5.05%. No buys. The regime filter leaves only GLD buyable (BND, IEF and TLT are wash-sale blocked), and the Market Analyst calls gold 'a bounce in a downtrend, not a hedge to rely on' (13.3% under its 200-day), so a GLD buy would reverse his view (L4). The roughly 32% cash, about 37% after these sales, is idle because of the regime filter, not by choice. Held-book check (L7): no stop_alerts and every stop block is ok. Every stored relative clause is unmet against SPY 21d -5.05%: XLC +2.92% (MTCH), XLY -1.95% (TPR), XLI +0.70% (FAST, TTEK), XLU +1.83% (UGI), XLP +0.74% (WMT). Barclays' IDXX downgrade and its unread 12-03 8-K 8.01 are not a guidance cut. BofA raised its INCY target. KR's 12-03 8-K 2.02 was a beat and raise. There is no final CMS rule for CVS. VRSN, MSCI, CARG, DPZ, NYT and FTDR have no new 8-K, and all held names are still on the 12-01 menu. VRSN (Technology) and MSCI (Financials) sit in sectors the Market Analyst avoids, but their stored theses rest on quality and betas of 0.08 and 0.42, not on a sector role. For the PM (L6): WMT's $119.50 and CVS's $74.30 stops are still measured from the 12-01 menu close and need restating from the $128.13 and $86.43 fills. Caveat (L2): the News Analyst's news_memory stops at 11-25, so his note lists WMT and FAST as sold; I took their dates from his per-symbol lines and the stored theses instead.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "MTCH",
+      "side": "sell",
+      "notional_usd": null,
+      "fraction": 1.0,
+      "thesis": "This sale carries out the stored 12-04 pre-commitment: MTCH was named the first equity sell candidate (L8), to go first on any SPY close below its 200-day. SPY closed 728.08 against a 732.42 200-day on 12-04 (market-analyst), and the regime filter now reads false. Its premise is gone. It was bought on Communication being favored, the Market Analyst dropped Communication on 12-04 and does not list it today, and the packet buckets MTCH as Technology, which he avoids. At beta 0.78 and vol 0.34 it is the highest-beta single stock in the book, which is the wrong exposure under his risk-off stance with 20-day SPY vol at 27.65% and the 12-09 FOMC inside the window. The quality case (F8, CFO $1,080M vs net income $613M) is real but is not in the Fundamentals Analyst's top ten (fundamentals-analyst). L10, partial sale weighed: a half sale would leave about $9, a token position with no live premise (L4), so I rejected it. Tax: one short-term lot opened 12-03 with a gain of about $0.57, so there is no long-term timing cost. L2: next earnings 2027-02-02 per the News Analyst's filings check. Nothing is pending inside the window.",
+      "invalidation": "The sale is wrong if MTCH's return beats SPY's over the next 20 sessions, or if SPY closes back above its 200-day (about 732.4) and the Market Analyst restores Communication to his favored list within 5 sessions.",
+      "stop_price": null,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    },
+    {
+      "id": "P2",
+      "symbol": "TPR",
+      "side": "sell",
+      "notional_usd": null,
+      "fraction": 1.0,
+      "thesis": "This sale carries out the stored 12-04 pre-commitment: TPR was named the second equity sell candidate after MTCH (L8), to go on any SPY close below its 200-day, and SPY closed 0.59% under it on 12-04 (market-analyst). Its premise is gone. It was bought as half of a staged position on Consumer Discretionary being favored under a risk-on call. The Market Analyst is now risk-off and favors Utilities, Staples and Health Care, not Discretionary. The second-half conditions (SPY and HYG above their 200-days) both fail: HYG is 0.90% under. Beta 0.70 and vol 0.41 are among the highest in the book. It is the closest single stock to its stop (6.9% above $120), and XLY 21d -1.95% is weakening, though still ahead of SPY's -5.05%. Quality is real: F8, rank 7 on the Fundamentals Analyst's list, CFO $1,979M vs net income $1,528M (fundamentals-analyst). That supports a re-entry once the regime turns, not holding a high-beta name without its premise. L10, partial sale weighed: the position is only about $14.4 (2.3% of equity), so a half sale leaves a token (L4). Rejected. Tax: one short-term lot opened 12-02, a loss of about $0.57; a re-buy inside 30 days would be wash-sale blocked, which I accept. L2: next earnings 2027-02-04 per the News Analyst's filings check. The only item is the immaterial Sunrise Robotics stake.",
+      "invalidation": "The sale is wrong if TPR's return beats SPY's over the next 20 sessions, or if SPY closes back above its 200-day (about 732.4) with HYG back above its 200-day within 5 sessions, which would restore the staged plan's conditions.",
+      "stop_price": null,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}

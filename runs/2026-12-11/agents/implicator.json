@@ -1,0 +1,18 @@
+{
+  "summary": "P1 (sell all of CVS, $14.27, 2.32% of equity) is a small, clean exit. It realizes a short-term loss of about $0.72 on a lot 359 days from long-term, carries no wash-sale risk, and moves the 10% stress loss by only about $0.03 (-9.55 to -9.58), because CVS's per-$100 figure is +0.24. The concern is at the portfolio level. The book is 100% single stocks with no ETF or bond sleeve, and the stress figure leans on KR's +$2.00 'gain' in a drop from a -0.567 beta that KR's own thesis calls an artifact. Without that offset the bottom-up loss is about $8.66 rather than $6.63. No learning.json lesson applies to the Implicator, and there are no graded Implicator calls.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "CVS goes from 2.32% of equity to 0. Proceeds of about $14.27 stay in cash, so cash rises from 41.7% to about 44.0% ($256.29 to about $270.56) and invested falls from 58.3% to about 56.0%. The packet's Consumer Staples bucket falls from 12.8% to about 10.5% (KR 5.73% + WMT 4.75%), but CVS is in that bucket only because of its SIC label. By business it is Health Care, and that bucket falls from about 9.0% (IDXX 4.37%, INCY 2.34%, CVS 2.32%) to the packet's 6.71%. The largest position is still DPZ at 8.19%, so no name is near the 15% cap. Asset mix after the sale: 12 single stocks, 0% equity ETFs (us_index_etfs_pct 0.0), 0% bond or gold ETFs and 0% crypto (cap room $30.73 unused). No ETF holds CVS here, so there is no stock/ETF overlap.",
+      "overlap": "This reduces overlap. CVS shared the business-level Health Care exposure with IDXX and INCY (different drivers: diagnostics, biotech, managed care/PBM/retail). It was not part of the KR/WMT Staples factor bet, so the sale leaves that bet unchanged at about 10.5%. It adds nothing to any sector or theme.",
+      "tax": "FIFO takes the only lot: 0.173435 sh at $86.43, opened 2026-12-04, held 7 days, short-term, long_term_on 2027-12-05 (359 days away). At the $82.05 mark this realizes a short-term loss of about $0.72 (-4.8%). Waiting buys no holding-period benefit, and the loss can offset the account's short-term gains (e.g. DPZ +$2.97 on 11-27, IDXX +$4.86 on 11-23).",
+      "wash_sale": "none. No other CVS shares were bought in the 30 days before the sale, because the 12-04 lot is the whole position and is sold in full, so no replacement shares remain. CVS is not in recent_realized or buy_blocked. Once sold at a loss, CVS will be buy-blocked for 30 days (to about 2027-01-10), so any re-entry before then would disallow the loss.",
+      "summary": "Approve on portfolio grounds: small, tax-neutral to favorable (short-term loss, no lot near long-term), no wash-sale risk, trims business-level Health Care to 6.7% and the stated Staples bucket to about 10.5%, and changes the 10% stress loss by only about +$0.03 because CVS's beta is near zero."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -9.55,
+    "after_usd": -9.58,
+    "method_note": "before_usd is the packet's current_portfolio_loss_usd. P1's change is CVS's $14.27 x +0.24/100 = +$0.034, which is removed, so the loss deepens by about $0.03. Check: per-$100 figures times today's market values sum to only about -$6.63 before and -$6.66 after (losses of $8.66 from 10 names, offset by KR +$2.00 and CVS +$0.03, WMT 0). That does not match the packet's -$9.55, so either the packet uses different inputs or it has an error. Either way P1's delta is the same +$0.03. KR's +$2.00 offset rests on a beta its own thesis calls an artifact. Excluding it, the bottom-up loss is about -$8.66 before and after."
+  }
+}

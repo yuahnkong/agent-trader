@@ -1,0 +1,232 @@
+{
+  "summary": "KR (held) reports tomorrow, 12-03, on a company-confirmed date, one trading day out. This is the print-risk flag I first set on 11-23. Two sell-side PT raises came in ahead of it (JPM $62 to $72, Guggenheim $68 to $75). ADBE's company-confirmed 12-09 date is now 5 trading days out, and the stock also has a CEO handover (8-K/A 5.02 headline) and a Barclays PT cut. BLBD's company date is today, with an unread 8-K 5.02. The 12-09 FOMC enters the 5-session window for TLT. Otherwise the tape is quiet for holdings: no 4.01, 4.02, new 5.02 or large deal on any held name, and the only DPZ, VRSN and MSCI items are a supportive PT raise or noise. Caveat: my memory ends 11-25, so 'held' means held as of that run.",
+  "event_risk": [
+    {
+      "symbol": "KR",
+      "risk": "high",
+      "why": "Held as of 11-25. Q3 results 12-03, company-confirmed in earlier runs (the file estimate agrees), 1 trading day out. This continues the thread from 11-23 to 11-25. The flag is about adding before the print, not about direction. My earlier pre-print WMT high flags graded mixed. New since 11-25, all non-8-K: JPM PT $62 to $72 and Guggenheim $68 to $75 (11-30); Red Bull back on shelves after a two-month pricing dispute (11-30); and a 12-02 'Kroger enters Chinese market' release from a press-distribution site (marketersmedia), which I treat as unconfirmed because no filing or mainstream source backs it. The Grubhub sounding-out and the baby-food report have no new item, and neither is KR's stored cyber clause. No filings in 7 days.",
+      "date": "2026-12-03"
+    },
+    {
+      "symbol": "ADBE",
+      "risk": "high",
+      "why": "Not known to be held. Company-confirmed Q4/FY26 results on 12-09 (11-30 headline; the file estimate agrees), 5 trading days out (12-03, 12-04, 12-07, 12-08, 12-09), so it enters the window today, as I said on 11-25. Leadership change: an 8-K/A (item 5.02, filed 12-01 per the headline) makes Anil Chakravarthy CEO and Shantanu Narayen Executive Chair. The events block shows no ADBE filings, so this rests on the headline alone; the input appears to miss 8-K/A forms. Barclays cut its PT from $295 to $255 (12-02). A new buy would take on both the print and the CEO change.",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "BLBD",
+      "risk": "high",
+      "why": "Not known to be held. Results are due today, 12-02, by the company-confirmed date from the 11-18 headline (from memory). The input has no results headline and no 8-K 2.02 yet, and the file estimate has jumped to 2027-02-03, which conflicts with the company date; I follow the company date. An 8-K 5.02/9.01 (officer change) was filed 12-01; its document name suggests an 11-24 event date. No headline explains it, so it is unread. That means an unexplained officer change right on the print.",
+      "date": "2026-12-02"
+    },
+    {
+      "symbol": "TLT",
+      "risk": "medium",
+      "why": "Held as of 11-25. The 12-09 FOMC (the date comes from earlier runs, not this input) is now 5 trading days out and enters the window today. Rate decisions are the event for this sleeve. Raised from low. For the eighth session, no rates, Fed or Treasury headline. Both TLT-tagged items (Theralase Ruvidar, 11-30 and 12-02) are mis-tagged: Theralase's Canadian ticker is TLT. My two earlier TLT high flags graded one right, one wrong, so I keep this at medium.",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "UNFI",
+      "risk": "medium",
+      "why": "Not known to be held. The 12-01 estimate (last year + 364 days) has passed with no 8-K 2.02, no results headline and no 10-Q in the input, so the date is unverified. As with INCY on 10-28, an estimate passing without a print may mean the print is still to come. The only item is a class-action settlement covering 2021-2023 (11-30), which is old litigation. Anyone proposing UNFI should treat the print as imminent and undated.",
+      "date": null
+    },
+    {
+      "symbol": "LNG",
+      "risk": "medium",
+      "why": "Not known to be held. 8-K 1.01/2.03/7.01/8.01/9.01 filed 11-30, the same day as the positive FID on Phase 1 of the Sabine Pass expansion and the 10-year extension and upsizing of the Enel SPAs. By inference, the 1.01/2.03 covers the expansion's construction contract and financing; no headline names the exact agreement. DOE also approved more Corpus Christi exports (12-01), and JPM raised its PT (Overweight). The items are positive, but the FID is a large capex commitment.",
+      "date": "2027-02-25"
+    },
+    {
+      "symbol": "CVS",
+      "risk": "medium",
+      "why": "Not known to be held. There is no new Medicare Advantage item. The 11-20 CMS-6098-P audit-recovery proposal and the 11-23 Star Ratings reform proposal are still at the proposal stage. The Bashas' prescription-file purchase (12-01) is small and routine. Next 2027-02-09 (file estimate).",
+      "date": null
+    },
+    {
+      "symbol": "CART",
+      "risk": "medium",
+      "why": "Not known to be held. The DoorDash deal at $65 is still pending, and DOJ review timing is still the dominant risk. The only new item is a usage-metrics story on Clementine (the AI assistant), which is noise. Next 2027-02-11.",
+      "date": null
+    },
+    {
+      "symbol": "BTC/USD",
+      "risk": "medium",
+      "why": "Not held. No BTC headline since 11-16 (about $64K after a fifth leg down and ETF outflows then). It stays at medium because I have no data, not because the risk has fallen. No exchange failure or regulatory item in the input.",
+      "date": null
+    },
+    {
+      "symbol": "ETH/USD",
+      "risk": "medium",
+      "why": "Not held. No ETH headline since 11-16; the death cross and ETF outflows from then carry over. No protocol, exchange or regulatory item.",
+      "date": null
+    },
+    {
+      "symbol": "SAM",
+      "risk": "low",
+      "why": "Held as of 11-25. Lowered from medium. The 11-19 8-K 5.02 (founder-CEO handover to Hodges, effective 11-23) has left the 7-day list unread, so it closes by expiry; the input never said what role Koch keeps. No headline or filing. Next 2027-02-23 (file estimate, approximate).",
+      "date": "2027-02-23"
+    },
+    {
+      "symbol": "DPZ",
+      "risk": "low",
+      "why": "Held as of 11-25. Lowered from medium. The negative sentiment thread (EVP's ~$993K sale on 11-23, BNP Underperform/$295 on 11-24) did not deepen. The only new sell-side item points the other way: JPM raised its PT from $350 to $360 (12-01). The Cyber Monday 50%-off promotion is routine marketing. No filings. Next 2027-02-22 (file estimate).",
+      "date": "2027-02-22"
+    },
+    {
+      "symbol": "VRSN",
+      "risk": "low",
+      "why": "Held as of 11-25. JPM raised its PT from $316 to $355 (12-01), a supportive item. No filings. Next 2027-02-04 (file estimate).",
+      "date": "2027-02-04"
+    },
+    {
+      "symbol": "MSCI",
+      "risk": "low",
+      "why": "Held as of 11-25. The 'index inclusion for Anthropic' item (11-30) is MSCI acting as index provider, routine business and not company-changing. The Florida AG ESG investigation (12-01) names Moody's, S&P Global and Fitch, not MSCI; it is a peer-sleeve regulatory item to watch, not a hit on MSCI. No filings. Next 2027-01-27 (file estimate).",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "INCY",
+      "risk": "low",
+      "why": "Held as of 11-25. No headline or filing. Reported 10-29; next 2027-02-09 (file estimate).",
+      "date": "2027-02-09"
+    },
+    {
+      "symbol": "IDXX",
+      "risk": "low",
+      "why": "Held as of 11-25 (trimmed 11-23). No headline or filing. Next 2027-02-01 (file estimate).",
+      "date": "2027-02-01"
+    },
+    {
+      "symbol": "CARG",
+      "risk": "low",
+      "why": "Held as of 11-25. No headline or filing. Reported 11-05; next 2027-02-18 (file estimate).",
+      "date": "2027-02-18"
+    },
+    {
+      "symbol": "MCO",
+      "risk": "low",
+      "why": "Sold (approved 11-19). The Florida AG is investigating Moody's, S&P Global and Fitch over ESG use in ratings (12-01). That is a state-level probe with no 8-K, and it should be counted when grading the sale. Truist initiated at Buy/$600 (12-01). The Moody's rating actions (ams-Osram, Metso, SeABank, Binghatti) are routine business. Next 2027-02-17.",
+      "date": "2027-02-17"
+    },
+    {
+      "symbol": "AYI",
+      "risk": "low",
+      "why": "Not known to be held. Completed the $675M acquisition of Parameter (12-02). This explains the up-to-$400M delayed-draw term loan (8-K 1.01/2.03, 11-20) I closed on 11-23 as a financing (inference). There is no 8-K 2.01 in the window yet. Company-confirmed fiscal Q1 date 2027-01-07 (11-30 headline), matching the file.",
+      "date": "2027-01-07"
+    },
+    {
+      "symbol": "WMT",
+      "risk": "low",
+      "why": "Sold (approved 11-23). The 10-Q filed 11-30 is the routine follow-up to the 11-19 print. Morgan Stanley removed WMT from its recommended list (11-30, a portfolio adjustment). The holiday campaign and the Kotomi product item are noise. Next 2027-02-18 (file estimate).",
+      "date": "2027-02-18"
+    },
+    {
+      "symbol": "ADSK",
+      "risk": "low",
+      "why": "Not known to be held. The 10-Q filed 11-25 is routine after the 11-24 print. Argus cut its PT from $355 to $325 (11-30), the second post-print cut after Citi's. Next 2027-02-25 (file estimate).",
+      "date": "2027-02-25"
+    },
+    {
+      "symbol": "MSM",
+      "risk": "low",
+      "why": "Sold 11-11. Two genuine MSC Industrial upgrades: Baird to Outperform/$137 (11-30) and William Blair to Outperform (12-01). Both Metalsource Mining items (OTCQX upgrade, assay correction) are mis-tagged. Next 2027-01-06.",
+      "date": "2027-01-06"
+    },
+    {
+      "symbol": "LOGI",
+      "risk": "low",
+      "why": "Not known to be held. JPM downgraded it to Underweight (11-30), citing rising manufacturing and freight costs. That is a company-specific negative, but not an 8-K event. Next 2027-01-26.",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "SBH",
+      "risk": "low",
+      "why": "Not known to be held. An insider sold about $329K of stock (12-01). It may be the 11-23 CEO transaction whose direction was unclear, but the amounts can't be matched from the input, so the link is unconfirmed. The Uber holiday campaign is noise. Reported 11-10; next 2027-02-08.",
+      "date": "2027-02-08"
+    },
+    {
+      "symbol": "AAPL",
+      "risk": "low",
+      "why": "Not known to be held. Won its UK appeal against the $502M Optis patent award (12-02), a modest positive. The expanded trade-secret complaint against OpenAI, the agentic-commerce hiring, the Siri publisher deals and the (RED) items are noise. Reported 11-02; next 2027-01-28.",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "TTEK",
+      "risk": "low",
+      "why": "Not known to be held. Small bolt-on acquisition of pitt&sherry in Australia (12-01). No filings. Next 2027-01-27.",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "QQQ",
+      "risk": "low",
+      "why": "Not known to be held. The only QQQ-tagged item is a Questcorp Mining drilling release, mis-tagged. No chip or tech-macro headline. My QQQ high flags mostly graded wrong, so I don't raise this without a specific item.",
+      "date": null
+    },
+    {
+      "symbol": "VOO",
+      "risk": "low",
+      "why": "Sold 11-20. No index headline. The next dated macro event is the 12-09 FOMC, now 5 trading days out (see TLT). The same applies to VTI, VXUS, VWO, VNQ, BND, IEF and GLD: none has a headline in the window.",
+      "date": "2026-12-09"
+    },
+    {
+      "symbol": "RRC",
+      "risk": "low",
+      "why": "Not known to be held. The regular $0.10 quarterly dividend (11-30) is routine. The pending EQT all-stock acquisition is still the live risk. Next 2027-01-20.",
+      "date": "2027-01-20"
+    },
+    {
+      "symbol": "OTHER",
+      "risk": "low",
+      "why": "Covered with no event risk (no filings in 7 days; file estimates): EXEL 2027-01-11, FAST 2027-01-19, CLX 2027-02-02, GRDN 2027-01-12, UGI 2027-02-04 (NASCAR sponsorship, noise), GRMN 2027-02-17 (GDM 450 launch and Garmin Run, noise), NYT 2027-02-03 (UBS conference, routine), DBX 2027-02-18 (third-party CloudMounter item, noise), ULS 2027-02-18 (Stryten certification by UL Solutions, noise), BBY 2027-03-02 (the Balfour Beatty voting-rights item is mis-tagged), FTDR 2027-02-25 (11-12 5.02 aged out unread; read it before any proposal), CALX 2027-01-27, DORM 2027-02-24, TPR 2027-02-04, DECK 2027-01-28, EXLS 2027-02-23, GPOR 2027-02-23, HWM 2027-02-11, LRN 2027-01-26, MLI 2027-02-02, MTCH 2027-02-02, ONC 2027-02-25, RL 2027-02-04, BJRI 2027-02-24, WDFC 2027-01-07, WINA 2027-02-17.",
+      "date": null
+    }
+  ],
+  "notable": [
+    {
+      "symbol": "KR",
+      "headline": "JPMorgan Adjusts Price Target on Kroger to $72 From $62; Guggenheim Adjusts Price Target on Kroger to $75 From $68 (11-30)",
+      "read": "Two pre-print PT raises on a held name, three sessions before the confirmed 12-03 call, continue the thread I have carried since 11-23. They raise the bar for the print rather than lower the event risk. The Red Bull return closes a two-month shelf dispute, a small positive. The China-HQ release comes from a paid-distribution site and has no filing; treat it as unconfirmed until a company source appears."
+    },
+    {
+      "symbol": "ADBE",
+      "headline": "Adobe Inc. Files 8-K/A Detailing Leadership Transition and Compensation Agreements (12-02); Barclays Adjusts Adobe Price Target to $255 from $295",
+      "read": "A CEO handover (Chakravarthy to CEO, Narayen to Executive Chair) followed by a large PT cut, one week before a confirmed print. That is three company-specific events stacked on one name. The events block lists no ADBE filing, so the 8-K/A is known only from the headline, which is another case of the item-number blind spot. Adobe's record Black Friday and Cyber Monday data is about consumer spending, not Adobe's results."
+    },
+    {
+      "symbol": "MCO",
+      "headline": "Moody's, S&P Global, and Fitch Under Investigation by Florida Attorney General Regarding ESG in Ratings (12-01)",
+      "read": "This is the first regulatory item on the ratings agencies in my memory window. It matters for grading the 11-19 MCO sale, and as a peer item for MSCI, which is held and not named. Truist's Buy/$600 initiation on MCO the same day points the other way."
+    },
+    {
+      "symbol": "LNG",
+      "headline": "Cheniere Announces Final Investment Decision on Phase 1 of SPL Expansion Project (11-30)",
+      "read": "This explains, by inference, the 11-30 8-K 1.01/2.03 (expansion contract and financing). Unlike the 11-17 LNG 8-K, which aged out unread, this one has a matching headline. With the Enel SPA extension and the DOE export approval, the news is company-specific and positive."
+    },
+    {
+      "symbol": "DPZ",
+      "headline": "JPMorgan Adjusts Price Target on Domino's Pizza to $360 From $350 (12-01)",
+      "read": "The 11-23/11-24 negative sentiment thread (EVP sale, BNP Underperform) came to nothing in the five sessions since, and the next sell-side item is a raise. I am lowering DPZ to low event risk."
+    },
+    {
+      "symbol": "MSM",
+      "headline": "Baird Upgrades MSC Industrial Direct to Outperform (11-30); William Blair Upgrades MSC Industrial Direct to Outperform (12-01)",
+      "read": "Two upgrades in two sessions on the name sold 11-11. That is context for grading the sale, not a reason to revisit it. The OTCQX and assay items are Metalsource Mining, mis-tagged as on 11-25."
+    },
+    {
+      "symbol": "LOGI",
+      "headline": "JPMorgan Downgrades Logitech to Underweight (11-30)",
+      "read": "A company-specific cost warning (manufacturing and freight). It matters only if LOGI is on the menu."
+    },
+    {
+      "symbol": "AYI",
+      "headline": "Acuity Completes Acquisition of Parameter for $675 Million (12-02)",
+      "read": "This closes the 11-20 term-loan 8-K thread: the financing went to this deal, which matches my 11-23 inference. Expect an 8-K 2.01 soon."
+    },
+    {
+      "symbol": "BLBD",
+      "headline": "No headline; 8-K 5.02/9.01 filed 12-01",
+      "read": "An officer change filed the day before the company-confirmed print, with no headline to explain it. This is the second BLBD 5.02 in about three weeks (the 11-10 one aged out unread). Read the print and the filing before any proposal."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "summary": "No proposals today, so nothing changes at the portfolio level: the book stays 46.6% invested (53.4% cash, idled by the regime filter), with no position near the 15% cap (largest TLT 8.11%, DPZ 7.92%), no sector bucket above 8.3%, no crypto and no US index ETF. The 10% market-drop stress stays at -$4.32. That figure is flattered by KR's -0.568 beta, which KR's own thesis calls a statistical artifact; KR also reports on 12-03. No lesson in learning.json names the Implicator and it has no graded calls, so none shaped this check.",
+  "checks": [],
+  "book_state": {
+    "concentration": "Largest positions: TLT 8.11% (Bonds), DPZ 7.92% (Consumer Discretionary by bucket, Staples by SIC label), VRSN 6.13%, KR 5.86%. All are well under the 15% cap. By bucket: Consumer Staples 8.26% (KR 5.86% + SAM 2.40%, one factor bet), Bonds 8.11%, Consumer Discretionary 7.92%, Health Care 6.69% (IDXX 4.18% + INCY 2.51%), Technology 6.13%, Communication 5.21%, Financials 4.26%. Asset mix: single stocks 38.5%, bond ETF 8.1%, equity ETFs 0%, crypto 0% (5% cap, $30.93 room, BTC/USD wash-sale blocked to about 12-09), cash 53.4%.",
+    "overlap": "No index ETF is held, so there is no stock/ETF overlap. Within sleeves: KR and SAM are one Staples factor bet (8.26%). IDXX and INCY share Health Care (6.69%). If DPZ's SIC label were counted, Staples would be about 16.2%; by business it is 8.26% (L3 reading, using bucket).",
+    "tax": "No sales are proposed. Every lot is short-term; the earliest long-term dates are DPZ and IDXX on 2027-10-21, so no position is near a long-term threshold that a sale would waste.",
+    "wash_sale": "none: no buys proposed. Blocked: MCO, BND, VNQ, IEF, VTI, EXEL, VOO, BTC/USD. Of the regime-allowed names, only GLD and TLT are buyable.",
+    "stress_detail": "Per-$100 figures times market value: CARG -1.49, DPZ -0.47, IDXX -1.79, INCY -0.68, KR +2.06, MSCI -1.13, SAM +0.13, TLT -0.62, VRSN -0.34; sum about -4.33, which matches the packet's -4.32. KR (+2.06) and SAM (+0.13) offset about $2.19 of loss on betas both stored theses call artifacts, so the loss without that offset is closer to -$6.5. TLT's long-duration rate risk ahead of the 12-09 FOMC is also not captured by its 0.124 beta."
+  },
+  "stress_10pct_drop": {"before_usd": -4.32, "after_usd": -4.32}
+}

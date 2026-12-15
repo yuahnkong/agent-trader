@@ -1,0 +1,951 @@
+{
+ "date": "2026-12-03",
+ "account": {
+  "equity": 615.35,
+  "cash": 281.33,
+  "buying_power": 281.33
+ },
+ "kill_switch": {
+  "paused": false,
+  "peak_equity": 636.18,
+  "drawdown_from_peak": 0.0327,
+  "trips_at": 0.15,
+  "tripped": false
+ },
+ "regime_allows_buys": true,
+ "buys_allowed_when_regime_off": [
+  "BND",
+  "GLD",
+  "IEF",
+  "TLT"
+ ],
+ "trades_remaining_today": 5,
+ "orders_already_today": [],
+ "positions": [
+  {
+   "symbol": "CARG",
+   "qty": 0.955092963,
+   "market_value": 31.050359,
+   "weight": 0.0505,
+   "avg_entry_price": 31.389615,
+   "unrealized_pl": 1.070359,
+   "unrealized_plpc": 0.0357,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.475873,
+     "cost_per_share": 31.5,
+     "opened": "2026-10-21",
+     "days_held": 43,
+     "long_term_on": "2027-10-22"
+    },
+    {
+     "qty": 0.47922,
+     "cost_per_share": 31.28,
+     "opened": "2026-10-22",
+     "days_held": 42,
+     "long_term_on": "2027-10-23"
+    }
+   ],
+   "thesis": "Quality name near the top of the fundamentals screen (gp_sector_pct 1.0, CFO about 1.9x net income, beta about 0.5). The 11-05 print beat (adj EPS $0.70 vs $0.66), raised the FY26 EPS guide and added a $250M buyback, though the Q4 sales guide midpoint sat slightly below the estimate. Its bucket is Communication. The case rests on quality and low beta, not a sector role, so changes in the Market Analyst's sector lists do not alter it. Next earnings 2027-02-18.",
+   "invalidation": "Combined position closes at or below $28.25 (10% under the $31.39 average fill), or a guidance cut or negative 8-K follow-up.",
+   "invalidation_set": "2026-11-30",
+   "stop": {
+    "stop_price": 28.25,
+    "stop_on": "CARG",
+    "mark": 32.66,
+    "pct_above_stop": 0.1561,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "DPZ",
+   "qty": 0.137541063,
+   "market_value": 48.311298,
+   "weight": 0.0785,
+   "avg_entry_price": 316.584,
+   "unrealized_pl": 4.767998,
+   "unrealized_plpc": 0.1095,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.137541,
+     "cost_per_share": 316.584,
+     "opened": "2026-10-20",
+     "days_held": 44,
+     "long_term_on": "2027-10-21"
+    }
+   ],
+   "thesis": "High-quality, cash-backed franchisor (F-score 8/9, CFO $792M vs net income $602M, gross profitability 1.15) with a 252-day beta of about 0.09, held as a low-beta quality offset, not as a call to beat SPY in a rebound. Its top-of-sector rank is partly an artifact of the wholesale-groceries SIC mislabel. Its bucket is Consumer Discretionary, which became a Market Analyst favored sector on 12-02; that is a bucket fix for a pizza franchisor, not cyclical exposure, and not a reason to add. It fails leverage_not_up. Trimmed by a third on 11-27 for concentration; the single-stock target is no more than about 8% of equity, so no adds. The only lot opened 2026-10-20 and is short-term until 2027-10-21, so there is no tax reason to hold. Sentiment items, not 8-K events: EVP stock sale (11-23), BNP Paribas Underperform with a $295 PT (11-24), JPM PT raise to $360 (12-01). Next earnings 2027-02-22 (file estimate).",
+   "invalidation": "DPZ closes at or below $335 (about 5.8% above the $316.58 fill), or a fundamentals screen drops it from the menu or shows CFO below net income, or a confirmed guidance cut.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 335.0,
+    "stop_on": "DPZ",
+    "mark": 351.25,
+    "pct_above_stop": 0.0485,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "FAST",
+   "qty": 0.467102803,
+   "market_value": 24.611647,
+   "weight": 0.04,
+   "avg_entry_price": 53.5,
+   "unrealized_pl": -0.378353,
+   "unrealized_plpc": -0.01514,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.467103,
+     "cost_per_share": 53.5,
+     "opened": "2026-12-02",
+     "days_held": 1,
+     "long_term_on": "2027-12-03"
+    }
+   ],
+   "thesis": "Industrials is a Market Analyst favored sector as of 12-02. FAST is an industrial MRO distributor (bucket Industrials; its Consumer Discretionary SIC label is a misfit, L3). On the 12-01 menu: F8, gp_sector_pct 0.873, CFO $1,296M just above net income $1,258M, no added leverage or dilution, vol 0.249, beta 0.57. Its fundamentals are FY2025 (11 months old) and it fails gross_margin_improved. This re-buys the 11-20 sale because that sale's condition (XLI lagging) has reversed on 21 days (XLI leads SPY) and the sector moved to favored; XLI is still under its 200-day, which is accepted at this size. Reported 10-14 (8-K 2.02); next earnings 2027-01-19. Overlap (L3): one Industrials sleeve with TTEK through a different business. Target about 4% of equity, reached with this buy; no adds. The buy rests on the 12-02 risk-on call: if SPY closes back under its 200-day, the Proposer owes a sale or hold verdict at the next run (L8). Own stop (L9).",
+   "invalidation": "FAST closes at or below $48.60 (about 8% under the $52.86 close of 12-01; restate from the actual fill at the next run), or the Market Analyst's figures show XLI's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops FAST from the menu.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 48.6,
+    "stop_on": "FAST",
+    "mark": 53.26,
+    "pct_above_stop": 0.0959,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "IDXX",
+   "qty": 0.035974523,
+   "market_value": 25.482553,
+   "weight": 0.0414,
+   "avg_entry_price": 555.81,
+   "unrealized_pl": 5.487553,
+   "unrealized_plpc": 0.27445,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.035975,
+     "cost_per_share": 555.81,
+     "opened": "2026-10-20",
+     "days_held": 44,
+     "long_term_on": "2027-10-21"
+    }
+   ],
+   "thesis": "Quality Health Care name (F-score 8/9, gp_sector_pct 0.942, CFO $1,181.8M vs net income $1,059.5M, no added leverage or dilution). The 11-02 print beat and raised guidance; next earnings 2027-02-01 (file estimate). Health Care has moved on and off the Market Analyst's favored list; the case rests on quality and the beat-and-raise, not the tilt, and no tilt change is a reason to add. Half the position was sold on 11-23 for its beta (0.69, the highest of the single stocks); no adds. It shares the Health Care bucket with INCY. Executive stock sales after the post-earnings run, reported before 11-23, are sentiment, not an 8-K event.",
+   "invalidation": "IDXX closes at or below $640 (about 15% above the $555.81 fill), or a guidance cut or negative 8-K follow-up.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 640.0,
+    "stop_on": "IDXX",
+    "mark": 720.92,
+    "pct_above_stop": 0.1264,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "INCY",
+   "qty": 0.12557594,
+   "market_value": 15.194689,
+   "weight": 0.0247,
+   "avg_entry_price": 119.37,
+   "unrealized_pl": 0.204689,
+   "unrealized_plpc": 0.01366,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.125576,
+     "cost_per_share": 119.37,
+     "opened": "2026-11-11",
+     "days_held": 22,
+     "long_term_on": "2027-11-12"
+    }
+   ],
+   "thesis": "Quality Health Care name: F8, gp_sector_pct 0.906, CFO $1,413.5M against net income $1,286.7M, beta about 0.43. Reported 10-29; next earnings 2027-02-09. Health Care has moved on and off the Market Analyst's favored list; the case rests on quality and low beta, not the tilt, and no tilt change is a reason to add. It overlaps IDXX in the Health Care bucket. On 11-13 (8-K 8.01) Incyte dropped the planned Phase 3 MAESTRA-3 study and kept guidance: a pipeline setback, not a tripped clause. Insider sales on 11-17 and 11-18 are sentiment only. No adds. Single-name biotech risk is larger than beta suggests.",
+   "invalidation": "INCY closes at or below $110.00 (about 7.9% under the $119.37 fill), or an 8-K reports a guidance cut or a failed pivotal trial.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 110.0,
+    "stop_on": "INCY",
+    "mark": 116.41,
+    "pct_above_stop": 0.0583,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "KR",
+   "qty": 0.521646121,
+   "market_value": 34.251284,
+   "weight": 0.0557,
+   "avg_entry_price": 67.056954,
+   "unrealized_pl": -0.728716,
+   "unrealized_plpc": -0.02083,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.308107,
+     "cost_per_share": 64.88,
+     "opened": "2026-10-22",
+     "days_held": 42,
+     "long_term_on": "2027-10-23"
+    },
+    {
+     "qty": 0.213539,
+     "cost_per_share": 70.198,
+     "opened": "2026-11-13",
+     "days_held": 20,
+     "long_term_on": "2027-11-14"
+    }
+   ],
+   "thesis": "Held on quality, not a sector tilt: the Market Analyst dropped Staples from his favored list on 12-02. F-score 7 (fails roa_improved and current_ratio_improved), gp_sector_pct 0.887, CFO $7.31B against net income $1.02B. After the 12-02 SAM sale it is the only Staples holding. Its negative beta is a statistical artifact, not a hedge. The Q3 call on 12-03 is company-confirmed and tests the guidance clause. Named the next equity sell candidate (L8): at the first run after the print, the Proposer owes a sale proposal or a hold verdict that does not rest on Staples favor, the artifact beta or pre-print price targets. The CRFB baby-food report (11-19) and the Grubhub sounding-out (11-22/11-23) have no recall, bid or 8-K and are not the stored cyber clause; the 12-02 China-market release is unconfirmed.",
+   "invalidation": "KR closes at or below $61.50 (about 8.3% under the $67.06 blended average cost), or the 10-17 grocery-chain cyber incident is confirmed to be Kroger, or KR cuts guidance at its 12-03 report.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 61.5,
+    "stop_on": "KR",
+    "mark": 66.94,
+    "pct_above_stop": 0.0885,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "MSCI",
+   "qty": 0.041295546,
+   "market_value": 27.010178,
+   "weight": 0.0439,
+   "avg_entry_price": 605.15,
+   "unrealized_pl": 2.020178,
+   "unrealized_plpc": 0.08084,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.041296,
+     "cost_per_share": 605.15,
+     "opened": "2026-10-22",
+     "days_held": 42,
+     "long_term_on": "2027-10-23"
+    }
+   ],
+   "thesis": "Clean Q3 beat with the earnings event passed, F-score 8, CFO $1.59B against net income $1.20B, beta about 0.37. It is a financial-data business in the Financials bucket (SIC label Industrials). After the 11-19 MCO sale it is the account's only financial-data name; it fails leverage_not_up. The case rests on quality and low beta, not a sector tilt. Next earnings 2027-01-27.",
+   "invalidation": "MSCI closes at or below $556.75 (8% under the $605.15 fill), or a guidance cut or negative 8-K follow-up.",
+   "invalidation_set": "2026-11-19",
+   "stop": {
+    "stop_price": 556.75,
+    "stop_on": "MSCI",
+    "mark": 667.9,
+    "pct_above_stop": 0.1996,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "NYT",
+   "qty": 0.352717007,
+   "market_value": 24.954728,
+   "weight": 0.0406,
+   "avg_entry_price": 70.85,
+   "unrealized_pl": -0.035272,
+   "unrealized_plpc": -0.00141,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.352717,
+     "cost_per_share": 70.85,
+     "opened": "2026-12-01",
+     "days_held": 2,
+     "long_term_on": "2027-12-02"
+    }
+   ],
+   "thesis": "A subscription publisher on the menu with a clean F-score of 9, gp_sector_pct 0.833 within Communication, CFO $584M against net income $344M, no added leverage or dilution, vol 0.33 and a 252-day beta of about 0.14. Its fundamentals are FY2025 and predate the 2026 quarters. The case rests on quality and low beta, not a sector tilt; Communication's moves on and off the Market Analyst's favored list do not change it and are not a reason to add. Overlap (L3): it shares the Communication bucket with CARG, a label overlap rather than a shared business driver (news subscriptions vs a car-listings marketplace). No adds planned. Next earnings 2027-02-03 (News Analyst, from filings).",
+   "invalidation": "NYT closes at or below $65.25 (about 7.9% under the $70.85 fill of 12-01), or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops NYT from the menu.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 65.25,
+    "stop_on": "NYT",
+    "mark": 70.86,
+    "pct_above_stop": 0.086,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "TPR",
+   "qty": 0.112377239,
+   "market_value": 14.792216,
+   "weight": 0.024,
+   "avg_entry_price": 133.39,
+   "unrealized_pl": -0.197784,
+   "unrealized_plpc": -0.01319,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.112377,
+     "cost_per_share": 133.39,
+     "opened": "2026-12-02",
+     "days_held": 1,
+     "long_term_on": "2027-12-03"
+    }
+   ],
+   "thesis": "Consumer Discretionary is a Market Analyst favored sector as of 12-02 and the strongest-trending of the three (XLY 21d +5.23%, above its 200-day). TPR is in the Fundamentals Analyst's top ten: F8, gp_sector_pct 0.943, CFO $1,979M above net income $1,528M, FY ended 2026-06-27. Beta 0.68 and vol 0.414 are the highest of the day's buys, so it is staged. Target about 5% of equity; this first buy is about half. The second half comes only if SPY is still above its 200-day and HYG has reclaimed its 200-day in the Market Analyst's figures. Next earnings 2027-02-04 (News Analyst, from filings). Overlap (L3): DPZ is the other Consumer Discretionary name by bucket, a low-beta pizza franchisor with a different driver. The buy rests on the 12-02 risk-on call: if SPY closes back under its 200-day, the Proposer owes a sale or hold verdict at the next run (L8). Own stop (L9).",
+   "invalidation": "TPR closes at or below $117.00 (about 10% under the $130.25 close of 12-01; restate from the actual fill at the next run), or the Market Analyst's figures show XLY's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops TPR from the menu.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 117.0,
+    "stop_on": "TPR",
+    "mark": 131.63,
+    "pct_above_stop": 0.125,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "TTEK",
+   "qty": 0.814945652,
+   "market_value": 30.690853,
+   "weight": 0.0499,
+   "avg_entry_price": 36.8,
+   "unrealized_pl": 0.700853,
+   "unrealized_plpc": 0.02337,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.814946,
+     "cost_per_share": 36.8,
+     "opened": "2026-12-02",
+     "days_held": 1,
+     "long_term_on": "2027-12-03"
+    }
+   ],
+   "thesis": "Industrials is a Market Analyst favored sector as of 12-02 (XLI 5d +4.65%, 21d +1.57% vs SPY -2.21%). TTEK is an engineering-services firm whose Industrials label fits the business. On the 12-01 menu: gp_sector_pct 0.995, F7 (fails leverage_not_up and asset_turnover_improved), CFO $523M against net income $441M, FY ended 2026-09-27. Beta about 0.37, vol 0.347. Reported 11-11 (8-K 2.02); next earnings 2027-01-27. The 12-01 pitt&sherry bolt-on is small. Overlap (L3): it shares the Industrials bucket with FAST, a different business (engineering services vs MRO distribution); the two are one Industrials sleeve. Target about 5% of equity, reached with this buy; no adds. The buy rests on the 12-02 risk-on call: if SPY closes back under its 200-day, the Proposer owes a sale or hold verdict at the next run (L8). Own stop (L9).",
+   "invalidation": "TTEK closes at or below $33.50 (about 9% under the $36.82 close of 12-01; restate from the actual fill at the next run), or the Market Analyst's figures show XLI's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops TTEK from the menu.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 33.5,
+    "stop_on": "TTEK",
+    "mark": 37.65,
+    "pct_above_stop": 0.1239,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "UGI",
+   "qty": 0.529429075,
+   "market_value": 18.090591,
+   "weight": 0.0294,
+   "avg_entry_price": 33.98,
+   "unrealized_pl": 0.100591,
+   "unrealized_plpc": 0.00559,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.529429,
+     "cost_per_share": 33.98,
+     "opened": "2026-12-01",
+     "days_held": 2,
+     "long_term_on": "2027-12-02"
+    }
+   ],
+   "thesis": "A gas utility on the menu: F7 (fails roa_improved and asset_turnover_improved), gp_sector_pct 1.0 within Utilities, CFO $1.135B against net income $692M, no added leverage or dilution, FY ended 2026-09-30. Its 252-day beta is about 0.02 and its vol 0.25. It is a levered, rate-sensitive bond proxy. After the 12-02 TLT sale it is the only rate-sensitive holding, and it is held as a deliberate low-beta offset in case the 12-02 risk-on call fails, not as a bet to beat SPY in a rebound. Utilities is neither favored nor avoided by the Market Analyst. Rising long yields into the 12-09 FOMC are its main risk, accepted at this size with its own stop. No adds. Jefferies' Hold downgrade (11-24) and the 11-17 8-K 1.01/2.03 (a financing by inference, closed by expiry) are not stored clauses. Next earnings 2027-02-04 (News Analyst, from filings).",
+   "invalidation": "UGI closes at or below $31.00 (about 8.8% under the $33.98 fill of 12-01), or the Market Analyst's figures show XLU's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops UGI from the menu.",
+   "invalidation_set": "2026-12-02",
+   "stop": {
+    "stop_price": 31.0,
+    "stop_on": "UGI",
+    "mark": 34.17,
+    "pct_above_stop": 0.1023,
+    "status": "ok"
+   }
+  },
+  {
+   "symbol": "VRSN",
+   "qty": 0.118476428,
+   "market_value": 39.578236,
+   "weight": 0.0643,
+   "avg_entry_price": 295.248603,
+   "unrealized_pl": 4.598236,
+   "unrealized_plpc": 0.13145,
+   "on_menu": true,
+   "asset_class": "stock",
+   "lots": [
+    {
+     "qty": 0.085515,
+     "cost_per_share": 292.23,
+     "opened": "2026-10-23",
+     "days_held": 41,
+     "long_term_on": "2027-10-24"
+    },
+    {
+     "qty": 0.032962,
+     "cost_per_share": 303.08,
+     "opened": "2026-10-26",
+     "days_held": 38,
+     "long_term_on": "2027-10-27"
+    }
+   ],
+   "thesis": "Quality name: 9/9 F-score, gp_sector_pct 0.993, CFO $1,091M above net income $826M, vol among the calmest on the menu. Q3 was reported on 10-22 and the next estimate is 2027-02-04. Beta is about 0.1, so it adds almost no market risk. Technology is on the Market Analyst's avoid list, but the case rests on quality and near-zero beta, not a sector role. Insider sales on 11-19 and 11-25 (Form 4) are sentiment, not 8-K events. The fundamentals data predates the Q3 print.",
+   "invalidation": "VRSN closes at or below $278 (about 5.8% under the $295.25 average fill), or an 8-K reports a guidance cut or a negative follow-up.",
+   "invalidation_set": "2026-11-27",
+   "stop": {
+    "stop_price": 278.0,
+    "stop_on": "VRSN",
+    "mark": 334.07,
+    "pct_above_stop": 0.2017,
+    "status": "ok"
+   }
+  }
+ ],
+ "stop_alerts": [],
+ "exposure": {
+  "invested_pct": 0.5428,
+  "cash_pct": 0.4572,
+  "by_bucket": {
+   "Consumer Discretionary": 0.1025,
+   "Communication": 0.091,
+   "Industrials": 0.0899,
+   "Health Care": 0.0661,
+   "Technology": 0.0643,
+   "Consumer Staples": 0.0557,
+   "Financials": 0.0439,
+   "Utilities": 0.0294
+  },
+  "us_index_etfs_pct": 0.0,
+  "largest": [
+   {
+    "symbol": "DPZ",
+    "bucket": "Consumer Discretionary",
+    "screen_label": "Consumer Staples",
+    "weight": 0.0785
+   },
+   {
+    "symbol": "VRSN",
+    "bucket": "Technology",
+    "screen_label": "Technology",
+    "weight": 0.0643
+   },
+   {
+    "symbol": "KR",
+    "bucket": "Consumer Staples",
+    "screen_label": "Consumer Staples",
+    "weight": 0.0557
+   }
+  ],
+  "positions": [
+   {
+    "symbol": "DPZ",
+    "bucket": "Consumer Discretionary",
+    "screen_label": "Consumer Staples",
+    "weight": 0.0785
+   },
+   {
+    "symbol": "VRSN",
+    "bucket": "Technology",
+    "screen_label": "Technology",
+    "weight": 0.0643
+   },
+   {
+    "symbol": "KR",
+    "bucket": "Consumer Staples",
+    "screen_label": "Consumer Staples",
+    "weight": 0.0557
+   },
+   {
+    "symbol": "CARG",
+    "bucket": "Communication",
+    "screen_label": "Technology",
+    "weight": 0.0505
+   },
+   {
+    "symbol": "TTEK",
+    "bucket": "Industrials",
+    "screen_label": "Industrials",
+    "weight": 0.0499
+   },
+   {
+    "symbol": "MSCI",
+    "bucket": "Financials",
+    "screen_label": "Industrials",
+    "weight": 0.0439
+   },
+   {
+    "symbol": "IDXX",
+    "bucket": "Health Care",
+    "screen_label": "Health Care",
+    "weight": 0.0414
+   },
+   {
+    "symbol": "NYT",
+    "bucket": "Communication",
+    "screen_label": "Communication",
+    "weight": 0.0406
+   },
+   {
+    "symbol": "FAST",
+    "bucket": "Industrials",
+    "screen_label": "Consumer Discretionary",
+    "weight": 0.04
+   },
+   {
+    "symbol": "UGI",
+    "bucket": "Utilities",
+    "screen_label": "Utilities",
+    "weight": 0.0294
+   },
+   {
+    "symbol": "INCY",
+    "bucket": "Health Care",
+    "screen_label": "Health Care",
+    "weight": 0.0247
+   },
+   {
+    "symbol": "TPR",
+    "bucket": "Consumer Discretionary",
+    "screen_label": "Consumer Discretionary",
+    "weight": 0.024
+   }
+  ],
+  "note": "bucket = sector used for exposure (overrides fix known SIC misfits); screen_label = the SIC sector the screen ranks within. VOO, VTI and QQQ overlap heavily with each other and with large held stocks."
+ },
+ "holdings_review_due": false,
+ "buy_caps_usd": {
+  "AAPL": 92.3,
+  "ADBE": 57.74,
+  "ADSK": 59.45,
+  "AYI": 62.86,
+  "BBY": 62.12,
+  "BJRI": 59.87,
+  "BLBD": 56.74,
+  "BND": 92.3,
+  "BTC/USD": 30.77,
+  "CALX": 58.04,
+  "CARG": 28.04,
+  "CART": 57.49,
+  "CLX": 73.51,
+  "CVS": 68.98,
+  "DBX": 63.59,
+  "DECK": 58.43,
+  "DORM": 70.45,
+  "DPZ": 28.45,
+  "ETH/USD": 30.77,
+  "EXEL": 71.36,
+  "EXLS": 57.04,
+  "FAST": 67.69,
+  "FTDR": 58.03,
+  "GLD": 81.64,
+  "GPOR": 72.37,
+  "GRDN": 56.54,
+  "GRMN": 73.05,
+  "HWM": 63.36,
+  "IDXX": 43.46,
+  "IEF": 92.3,
+  "INCY": 58.18,
+  "KR": 45.97,
+  "LNG": 76.47,
+  "LOGI": 60.06,
+  "LRN": 59.12,
+  "MCO": 83.82,
+  "MLI": 68.78,
+  "MSCI": 52.71,
+  "MSM": 73.63,
+  "MTCH": 70.81,
+  "NYT": 48.75,
+  "ONC": 71.89,
+  "QQQ": 92.3,
+  "RL": 67.97,
+  "RRC": 66.44,
+  "SAM": 62.83,
+  "SBH": 55.83,
+  "TLT": 92.3,
+  "TPR": 43.95,
+  "TTEK": 39.32,
+  "UGI": 74.21,
+  "ULS": 57.07,
+  "UNFI": 56.45,
+  "VNQ": 92.3,
+  "VOO": 92.3,
+  "VRSN": 46.8,
+  "VTI": 92.3,
+  "VWO": 92.3,
+  "VXUS": 92.3,
+  "WDFC": 74.74,
+  "WINA": 62.05,
+  "WMT": 92.3
+ },
+ "asset_classes": {
+  "AAPL": "stock",
+  "ADBE": "stock",
+  "ADSK": "stock",
+  "AYI": "stock",
+  "BBY": "stock",
+  "BJRI": "stock",
+  "BLBD": "stock",
+  "BND": "etf",
+  "BTC/USD": "crypto",
+  "CALX": "stock",
+  "CARG": "stock",
+  "CART": "stock",
+  "CLX": "stock",
+  "CVS": "stock",
+  "DBX": "stock",
+  "DECK": "stock",
+  "DORM": "stock",
+  "DPZ": "stock",
+  "ETH/USD": "crypto",
+  "EXEL": "stock",
+  "EXLS": "stock",
+  "FAST": "stock",
+  "FTDR": "stock",
+  "GLD": "etf",
+  "GPOR": "stock",
+  "GRDN": "stock",
+  "GRMN": "stock",
+  "HWM": "stock",
+  "IDXX": "stock",
+  "IEF": "etf",
+  "INCY": "stock",
+  "KR": "stock",
+  "LNG": "stock",
+  "LOGI": "stock",
+  "LRN": "stock",
+  "MCO": "stock",
+  "MLI": "stock",
+  "MSCI": "stock",
+  "MSM": "stock",
+  "MTCH": "stock",
+  "NYT": "stock",
+  "ONC": "stock",
+  "QQQ": "etf",
+  "RL": "stock",
+  "RRC": "stock",
+  "SAM": "stock",
+  "SBH": "stock",
+  "TLT": "etf",
+  "TPR": "stock",
+  "TTEK": "stock",
+  "UGI": "stock",
+  "ULS": "stock",
+  "UNFI": "stock",
+  "VNQ": "etf",
+  "VOO": "etf",
+  "VRSN": "stock",
+  "VTI": "etf",
+  "VWO": "etf",
+  "VXUS": "etf",
+  "WDFC": "stock",
+  "WINA": "stock",
+  "WMT": "stock"
+ },
+ "crypto": {
+  "max_pct_of_equity": 0.05,
+  "held_usd": 0,
+  "room_usd": 30.77
+ },
+ "buy_blocked": {
+  "MCO": "wash-sale window after loss sale on 2026-11-19",
+  "BTC/USD": "wash-sale window after loss sale on 2026-11-09",
+  "VNQ": "wash-sale window after loss sale on 2026-11-13",
+  "VTI": "wash-sale window after loss sale on 2026-11-20",
+  "EXEL": "wash-sale window after loss sale on 2026-11-20",
+  "BND": "wash-sale window after loss sale on 2026-11-16",
+  "TLT": "wash-sale window after loss sale on 2026-12-02",
+  "SAM": "wash-sale window after loss sale on 2026-12-02",
+  "VOO": "wash-sale window after loss sale on 2026-11-20",
+  "IEF": "wash-sale window after loss sale on 2026-11-13"
+ },
+ "betas_252d": {
+  "AAPL": 0.563,
+  "ADBE": 0.233,
+  "ADSK": 0.423,
+  "AYI": 1.247,
+  "BBY": 0.474,
+  "BJRI": 0.75,
+  "BLBD": 0.946,
+  "BND": 0.068,
+  "BTC/USD": 1.383,
+  "CALX": 0.847,
+  "CARG": 0.462,
+  "CART": 0.337,
+  "CLX": 0.298,
+  "CVS": -0.068,
+  "DBX": 0.136,
+  "DECK": 0.998,
+  "DORM": 0.596,
+  "DPZ": 0.092,
+  "ETH/USD": 1.813,
+  "EXEL": 0.64,
+  "EXLS": -0.014,
+  "FAST": 0.568,
+  "FTDR": 0.602,
+  "GLD": 0.791,
+  "GPOR": -0.245,
+  "GRDN": 0.555,
+  "GRMN": 0.859,
+  "HWM": 1.087,
+  "IDXX": 0.685,
+  "IEF": 0.055,
+  "INCY": 0.422,
+  "KR": -0.585,
+  "LNG": -0.338,
+  "LOGI": 1.112,
+  "LRN": 0.258,
+  "MCO": 0.531,
+  "MLI": 0.997,
+  "MSCI": 0.43,
+  "MSM": 0.875,
+  "MTCH": 0.783,
+  "NYT": 0.138,
+  "ONC": 0.699,
+  "QQQ": 1.474,
+  "RL": 1.144,
+  "RRC": -0.137,
+  "SAM": -0.098,
+  "SBH": 0.666,
+  "TLT": 0.116,
+  "TPR": 0.688,
+  "TTEK": 0.371,
+  "UGI": 0.015,
+  "ULS": 0.738,
+  "UNFI": 0.307,
+  "VNQ": 0.305,
+  "VOO": 0.988,
+  "VRSN": 0.099,
+  "VTI": 0.998,
+  "VWO": 1.146,
+  "VXUS": 1.067,
+  "WDFC": 0.185,
+  "WINA": 0.503,
+  "WMT": -0.014
+ },
+ "stress_10pct_market_drop": {
+  "current_portfolio_loss_usd": -7.74,
+  "per_100usd_position": {
+   "AAPL": -5.63,
+   "ADBE": -2.33,
+   "ADSK": -4.23,
+   "AYI": -12.47,
+   "BBY": -4.74,
+   "BJRI": -7.5,
+   "BLBD": -9.46,
+   "BND": -0.68,
+   "BTC/USD": -13.83,
+   "CALX": -8.47,
+   "CARG": -4.62,
+   "CART": -3.37,
+   "CLX": -2.98,
+   "CVS": 0.68,
+   "DBX": -1.36,
+   "DECK": -9.98,
+   "DORM": -5.96,
+   "DPZ": -0.92,
+   "ETH/USD": -18.13,
+   "EXEL": -6.4,
+   "EXLS": 0.14,
+   "FAST": -5.68,
+   "FTDR": -6.02,
+   "GLD": -7.91,
+   "GPOR": 2.45,
+   "GRDN": -5.55,
+   "GRMN": -8.59,
+   "HWM": -10.87,
+   "IDXX": -6.85,
+   "IEF": -0.55,
+   "INCY": -4.22,
+   "KR": 5.85,
+   "LNG": 3.38,
+   "LOGI": -11.12,
+   "LRN": -2.58,
+   "MCO": -5.31,
+   "MLI": -9.97,
+   "MSCI": -4.3,
+   "MSM": -8.75,
+   "MTCH": -7.83,
+   "NYT": -1.38,
+   "ONC": -6.99,
+   "QQQ": -14.74,
+   "RL": -11.44,
+   "RRC": 1.37,
+   "SAM": 0.98,
+   "SBH": -6.66,
+   "TLT": -1.16,
+   "TPR": -6.88,
+   "TTEK": -3.71,
+   "UGI": -0.15,
+   "ULS": -7.38,
+   "UNFI": -3.07,
+   "VNQ": -3.05,
+   "VOO": -9.88,
+   "VRSN": -0.99,
+   "VTI": -9.98,
+   "VWO": -11.46,
+   "VXUS": -10.67,
+   "WDFC": -1.85,
+   "WINA": -5.03,
+   "WMT": 0.14
+  },
+  "method": "beta x -10% x position value; a missing beta is treated as 1.0"
+ },
+ "recent_realized": [
+  {
+   "symbol": "BTC/USD",
+   "closed": "2026-11-09",
+   "pnl": -0.0,
+   "long_term": false
+  },
+  {
+   "symbol": "BTC/USD",
+   "closed": "2026-11-09",
+   "pnl": -1.62,
+   "long_term": false
+  },
+  {
+   "symbol": "MSM",
+   "closed": "2026-11-11",
+   "pnl": 0.18,
+   "long_term": false
+  },
+  {
+   "symbol": "VNQ",
+   "closed": "2026-11-13",
+   "pnl": -0.08,
+   "long_term": false
+  },
+  {
+   "symbol": "WMT",
+   "closed": "2026-11-13",
+   "pnl": 1.8,
+   "long_term": false
+  },
+  {
+   "symbol": "IEF",
+   "closed": "2026-11-13",
+   "pnl": -0.16,
+   "long_term": false
+  },
+  {
+   "symbol": "BND",
+   "closed": "2026-11-16",
+   "pnl": -0.28,
+   "long_term": false
+  },
+  {
+   "symbol": "BND",
+   "closed": "2026-11-16",
+   "pnl": -0.09,
+   "long_term": false
+  },
+  {
+   "symbol": "MCO",
+   "closed": "2026-11-19",
+   "pnl": -1.42,
+   "long_term": false
+  },
+  {
+   "symbol": "VTI",
+   "closed": "2026-11-20",
+   "pnl": -1.79,
+   "long_term": false
+  },
+  {
+   "symbol": "VTI",
+   "closed": "2026-11-20",
+   "pnl": -1.64,
+   "long_term": false
+  },
+  {
+   "symbol": "VTI",
+   "closed": "2026-11-20",
+   "pnl": -0.72,
+   "long_term": false
+  },
+  {
+   "symbol": "VOO",
+   "closed": "2026-11-20",
+   "pnl": -4.34,
+   "long_term": false
+  },
+  {
+   "symbol": "VOO",
+   "closed": "2026-11-20",
+   "pnl": -0.91,
+   "long_term": false
+  },
+  {
+   "symbol": "VOO",
+   "closed": "2026-11-20",
+   "pnl": -0.78,
+   "long_term": false
+  },
+  {
+   "symbol": "FAST",
+   "closed": "2026-11-20",
+   "pnl": 0.35,
+   "long_term": false
+  },
+  {
+   "symbol": "EXEL",
+   "closed": "2026-11-20",
+   "pnl": -0.67,
+   "long_term": false
+  },
+  {
+   "symbol": "WMT",
+   "closed": "2026-11-23",
+   "pnl": 3.15,
+   "long_term": false
+  },
+  {
+   "symbol": "IDXX",
+   "closed": "2026-11-23",
+   "pnl": 4.86,
+   "long_term": false
+  },
+  {
+   "symbol": "DPZ",
+   "closed": "2026-11-27",
+   "pnl": 2.97,
+   "long_term": false
+  },
+  {
+   "symbol": "TLT",
+   "closed": "2026-12-02",
+   "pnl": -0.31,
+   "long_term": false
+  },
+  {
+   "symbol": "TLT",
+   "closed": "2026-12-02",
+   "pnl": -0.17,
+   "long_term": false
+  },
+  {
+   "symbol": "TLT",
+   "closed": "2026-12-02",
+   "pnl": -0.36,
+   "long_term": false
+  },
+  {
+   "symbol": "SAM",
+   "closed": "2026-12-02",
+   "pnl": -0.2,
+   "long_term": false
+  }
+ ],
+ "limits": {
+  "max_position_pct": 0.15,
+  "max_trades_per_day": 5,
+  "wash_sale_days": 30,
+  "kill_switch_drawdown": 0.15,
+  "min_order_usd": 1.0,
+  "max_crypto_pct": 0.05,
+  "sizing": "buy_caps_usd already applies inverse-vol sizing, the 15% cap and the crypto cap, net of current holdings"
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "summary": "The three buys total $68 (about 11.0% of $620.48 equity). They take the account from 60.8% to about 71.7% invested and cash from 39.2% to about 28.3%. No name comes near the 15% cap and there are no sales, so there are no tax or wash-sale issues. The portfolio-level effect is a larger low- and negative-beta defensive (Staples-type) factor. KR and WMT form a 10.6% Staples bucket, and by business that grows to about 13.5% with WDFC and about 16.7% if the packet also files CVS under its Staples label. The packet's stress figure gets slightly worse, from -$10.44 to -$10.60. That understates the risk, because it credits WMT and CVS (and the held KR) with gains in a market drop on betas that the theses themselves call artifacts. No lesson in learning.json names the Implicator and I have no graded calls, so no lesson shaped these checks. L3's 'check the bucket against the business' is the closest, and I used it for CVS and WDFC.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "WMT $30 is about 4.84% of equity, well under the 15% cap and inside the $93.07 buy cap. The Consumer Staples bucket goes from 5.76% (KR only) to about 10.60%. That makes it the second-largest bucket after Industrials at 12.37% (FAST, TTEK, FTDR), ahead of Consumer Discretionary at 10.33%. The asset-class mix is unchanged: every invested dollar is in single stocks, with no ETFs, no bond or gold sleeve and no crypto. The book has no VOO, VTI or QQQ, so there is no stock/ETF overlap.",
+      "overlap": "WMT adds to the Staples factor KR already carries. KR and WMT are one bet (big-box and grocery retail, both near-zero or negative 252-day beta), and they move together, as on 11-03 and 11-06. By SIC label, DPZ (7.93%) also sits in Staples, which would make the label stack about 18.5%. DPZ's bucket is Consumer Discretionary, though, and its Staples label is the known SIC artifact, so the business figure of 10.6% is the right one. This re-buys the name sold on 11-23, so the account is back to the KR+WMT pair it had before that sale, at about the same combined weight.",
+      "tax": "Buy only; no lots are sold. The new lot would turn long-term about one year after the fill (around 2027-12-05).",
+      "wash_sale": "none: the WMT sales on 11-13 (+$1.80) and 11-23 (+$3.15) were gains, and WMT is not in buy_blocked.",
+      "summary": "Fits the size limits. It doubles the Staples bucket to about 10.6% with KR, and its +$0.04 stress contribution comes from a beta of about -0.01, so treat it as zero, not as a hedge."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "CVS $20 is about 3.22% of equity, under the 15% cap and inside the $69.56 buy cap. By business (Health Care), the Health Care bucket goes from 6.56% (IDXX 4.15%, INCY 2.41%) to about 9.78%. The packet's screen_label for CVS is Consumer Staples, and its bucket after the fill is unknown. If the packet files it as Staples, that bucket becomes about 13.8% with KR and WMT (P1), or about 16.7% with WDFC (P3) as well.",
+      "overlap": "By business, CVS (pharmacy, Aetna insurance, PBM) is a third Health Care name next to IDXX (veterinary diagnostics) and INCY (oncology and dermatology drugs). The drivers differ, so the business overlap is low. Its retail-pharmacy front end does overlap with the WMT/KR defensive-retail factor, and the packet's label-based bucket would count it there. Medicare Advantage policy risk (the 11-20 and 11-23 proposals in news_memory) is specific to CVS and nothing held shares it.",
+      "tax": "Buy only; no lots are sold. The new lot would turn long-term about one year after the fill.",
+      "wash_sale": "none: no recent CVS sales in recent_realized, and CVS is not in buy_blocked.",
+      "summary": "Acceptable at 3.2%. Check the bucket after the fill, because a Staples filing would put about 16.7% of equity in one defensive-retail factor if WDFC is counted with it. The packet's +$0.13 stress 'gain' (beta -0.07) is not a real hedge."
+    },
+    {
+      "proposal_id": "P3",
+      "concentration": "WDFC $18 is about 2.90% of equity, under the 15% cap and inside the $75.36 buy cap. Its screen_label is Materials, a sector the book does not hold, so the packet may bucket it there. Read by business (household and maintenance products), the Staples bucket goes to about 13.5% with KR and WMT, or about 16.7% with CVS also filed as Staples.",
+      "overlap": "By business, WDFC is a third Staples-type defensive name next to KR and WMT, as the proposal itself says. It does not add to Industrials, Consumer Discretionary, Communication or Technology, which carry the 12-02 and 12-03 risk-on buys. With beta about 0.19, it is the only one of today's three buys whose stress figure is a loss rather than a gain.",
+      "tax": "Buy only; no lots are sold. The new lot would turn long-term about one year after the fill.",
+      "wash_sale": "none: no WDFC sales in recent_realized, and WDFC is not in buy_blocked.",
+      "summary": "Small and low-beta. Together with P1, it lifts the business-defined Staples sleeve to about 13.5%, which the PM should size as one factor with KR and WMT."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -10.44,
+    "after_usd": -10.6,
+    "note": "Per-$100 figures times dollars: WMT $30 x +0.14 = +$0.04, CVS $20 x +0.67 = +$0.13, WDFC $18 x -1.85 = -$0.33, for a net change of -$0.16. The before figure already includes a +$2.09 offset from KR (beta -0.585), which KR's thesis calls an artifact. After the trades, KR, WMT and CVS together contribute about +$2.27 of offsetting 'gains'. If those three are set to zero instead, the loss would be about -$12.54 before and about -$12.87 after. This is a sensitivity check, not the packet method."
+  }
+}

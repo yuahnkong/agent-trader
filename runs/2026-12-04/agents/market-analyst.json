@@ -1,0 +1,31 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.4,
+  "summary": "SPY has rallied 3.14% in five sessions back to 739.18, just 0.96% above its 732.17 200-day. Long yields rose hard over the same week (TLT -2.49%), credit barely took part (HYG +0.26%), and the 21-day and 63-day trends are still negative going into the 12-09 FOMC. I lean risk-off with low conviction: keep new equity risk small, put it into the defensive leaders (Staples, Utilities, Health Care), and don't chase the tech bounce, international, gold or crypto.",
+  "reasons": [
+    "The regime test passes, but only barely: SPY 739.18 against a 200-day of 732.17 (+0.96%). One weak session puts it back under the line it lost on 11-19.",
+    "The bounce is short-term inside a downtrend. SPY 5d +3.14% against 21d -2.01% and 63d -4.16%. QQQ 5d +6.03% but still 1.74% under its 200-day (63d -6.24%), and XLK 5d +7.25% against 21d -5.34% and 63d -10.05%.",
+    "Rates are working against the rally. TLT 5d -2.49% (long yields up) and 2.73% under its 200-day, IEF 5d -1.48%, LQD 5d -0.85%. Rising yields ahead of the 12-09 FOMC (news memory carries hikes priced for December from earlier runs) is the setup in which the last few bounces failed.",
+    "Credit is not confirming. HYG is +0.26% over 5 days against SPY's +3.14%, and HYG is still 0.93% under its 200-day (63d -2.20%).",
+    "The dollar keeps firming (UUP 5d +1.49%, 21d +3.55%, 63d +7.25%, 6.47% above its 200-day). That tightens conditions and weighs on international and commodity sleeves.",
+    "Volatility relief has already happened. VIXY 5d -21.43%, so the easy part of the vol crush is priced in. SPY's 20-day realized vol is still 31.55% against 15.0% over 252 days, so a 5-session move larger than 1% either way is far more likely than a flat week, and neutral is not the likely outcome.",
+    "Breadth is decent, and that argues against a strong risk-off: RSP is 5.33% above its 200-day with 5d +1.95% and 21d +0.31%, and XLI rebounded 5.74% over 5 days back to its 200-day (-0.09%). That is why confidence is only 0.40.",
+    "My own record: no lesson in learning.json names the market-analyst. My graded risk-on calls (11-10, 11-11, 11-16) all came on short bounces inside this downtrend and all graded wrong, while 7 risk-off calls graded right. My 59.1% hit rate only narrowly beats the 54.5% always-risk-off baseline. Today looks like those bounces (strong 5d, negative 21d/63d, yields rising), so I weighted that history, though the regime flipping back on is a real difference."
+  ],
+  "sector_tilts": {
+    "favor": ["Consumer Staples", "Utilities", "Health Care"],
+    "avoid": ["Technology", "Energy"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "US core (VOO 0.98%, VTI 1.14% above their 200-days; 21d -2.03% and -1.71%) has only just reclaimed its trend, and the cushion is thin enough that one bad session undoes it. I don't add aggressively. International is weaker under a rising dollar: VXUS 2.26% and VWO 4.95% under their 200-days, 63d -7.43% and -9.50%. Avoid them. QQQ (vol 23.5%, still under its 200-day) is the riskiest equity sleeve despite leading the bounce. VNQ is middling: 1.86% above its 200-day, 21d +0.75%, 63d -0.11%.",
+    "bonds_gold": "Duration is not acting as a hedge this week. TLT 5d -2.49% and 2.73% under its 200-day, IEF 1.39% under, both falling while stocks rose, with the 12-09 FOMC inside the next five sessions. SHY is flat (5d -0.36%, 0.52% above its 200-day) and is the only steady bond sleeve. BND is 0.80% under its 200-day. Gold bounced 4.69% in 5 days but is still 14.46% under its 200-day (63d -16.43%, vol 29.9%), a broken trend, so not a defensive anchor.",
+    "crypto": "Avoid. BTC is 21d -26.09% and 25.89% under its 200-day. ETH is 63d -40.44% and 22.86% under its 200-day with 59.5% vol. No sign of a base."
+  },
+  "watch": [
+    "An SPY close below its 732.17 200-day turns the regime filter off again and strengthens risk-off.",
+    "If SPY holds above its 200-day through the 12-09 FOMC while TLT stabilizes (5d no longer negative) and HYG reclaims its 200-day, I would move to risk-on.",
+    "VIXY turning back up after its -21.43% week would show the relief rally failing.",
+    "If tech's 5d bounce (XLK +7.25%) carries into a positive 21-day return, leadership is broadening back to growth and Technology comes off the avoid list.",
+    "Communication (XLC 21d +7.09%, the best sector) is leading short-term but is still 2.36% under its 200-day. If it reclaims that line, it goes on the favored list."
+  ]
+}

@@ -1,0 +1,723 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 143280059,
+   "created_at": "2026-12-13T02:02:06Z",
+   "headline": "MSC Industrial Supply Co. To Webcast Review of Fiscal 2027 First Quarter Results",
+   "summary": "MSC Industrial Supply Co. has announced it will host a webcast to review its financial results for the first quarter of fiscal year 2027.",
+   "symbols": [
+    "MSM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.com/newsroom"
+  },
+  {
+   "id": 143279994,
+   "created_at": "2026-12-13T02:01:44Z",
+   "headline": "Incyte Announces New Clinical and Molecular Data for INCA033989 in Myelofibrosis",
+   "summary": "Incyte released new data demonstrating robust clinical and molecular activity for its investigational treatment INCA033989 in first-line myelofibrosis patients.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom"
+  },
+  {
+   "id": 143279981,
+   "created_at": "2026-12-13T02:01:24Z",
+   "headline": "Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs",
+   "summary": "Apple is reportedly developing four high-end iPhone 20 models for a 2027 release, featuring a mix of flat and quad-curved screen designs.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://beritawire.com/apple-dikabarkan-siapkan-empat-model-pro-untuk-iphone-20/"
+  },
+  {
+   "id": 143025533,
+   "created_at": "2026-12-12T03:01:56Z",
+   "headline": "Moody's Ratings Changes Finland's Outlook to Negative",
+   "summary": "Moody's Ratings has revised the outlook for the government of Finland from stable to negative, citing risks to fiscal strength and policy effectiveness.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/moody-s-lowers-finland-outlook-to-negative-as-debt-burden-threatens-strength-ce7850d9d88ef122"
+  },
+  {
+   "id": 143025532,
+   "created_at": "2026-12-12T03:01:54Z",
+   "headline": "CVS Health Marks One Year of Collaboration with Ronald McDonald House Global",
+   "summary": "CVS Health continues its support for Ronald McDonald House Global with a holiday-themed 'Wrapped in Joy' celebration and a new charitable partnership with Good-Loop.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261211ne18189/cvs-health-marks-one-year-of-collaboration-with-ronald-mcdonald-house-with-holiday-celebration-for-dallas-families"
+  },
+  {
+   "id": 142928406,
+   "created_at": "2026-12-11T23:02:18Z",
+   "headline": "Ralph Lauren Corporation Declares Quarterly Dividend",
+   "summary": "Ralph Lauren Corporation has declared a quarterly dividend of $1.00 per share, payable on January 8, 2027, to shareholders of record as of December 23, 2026.",
+   "symbols": [
+    "RL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ralph-lauren-keeps-quarterly-dividend-at-1-a-share-payable-jan-8-to-holders-of-record-dec-23-ce7850d9d88af62c"
+  },
+  {
+   "id": 142928399,
+   "created_at": "2026-12-11T23:02:07Z",
+   "headline": "Best Buy Nominates Starbucks CTO Anand Varadarajan for Board Seat",
+   "summary": "Best Buy has nominated Starbucks Chief Technology Officer Anand Varadarajan for election to its board of directors at the company's 2027 annual shareholder meeting.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/best-buy-nominates-starbucks-cto-anand-varadarajan-for-board-seat-ce7850d9d88cf726"
+  },
+  {
+   "id": 142882492,
+   "created_at": "2026-12-11T22:32:08Z",
+   "headline": "Moody's Ratings Affirms Aldar Properties' Rating",
+   "summary": "Moody's Ratings has affirmed the credit rating of Aldar Properties, citing strong credit metrics.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/moody-s-affirms-aldar-properties-rating-on-strong-credit-metrics-ce7850d8d18ef425"
+  },
+  {
+   "id": 142880987,
+   "created_at": "2026-12-11T22:31:46Z",
+   "headline": "CVS Health Supports Ronald McDonald House Global with 'Wrapped in Joy' Holiday Initiative",
+   "summary": "CVS Health partnered with Ronald McDonald House Global to host holiday celebrations and provide festive decor for families staying at Ronald McDonald House locations.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/cvs-health-marks-one-year-of-collaboration-with-ronald-mcdonald-house-with-holiday-celebration-for-dallas-families-302964865.html"
+  },
+  {
+   "id": 142880978,
+   "created_at": "2026-12-11T22:31:30Z",
+   "headline": "Apple Device Tree Updates Submitted for Linux Kernel",
+   "summary": "Apple has submitted Device Tree updates to the SoC tree, including new enablement for M4 and M5 Apple Silicon chips, ahead of the Linux 7.5 merge window.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://lxer.com/module/newswire/view/370142/index.html"
+  },
+  {
+   "id": 142880977,
+   "created_at": "2026-12-11T22:31:30Z",
+   "headline": "KeyBanc Maintains Sell Rating on Apple",
+   "summary": "KeyBanc analyst Brandon Nispel has maintained a 'Sell' rating on Apple Inc. and set a price target of $250.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1007371477/keybanc-maintains-apple-aaplus-with-sell-rating-announces-target-price"
+  },
+  {
+   "id": 142665282,
+   "created_at": "2026-12-11T20:02:18Z",
+   "headline": "CVS Health Provides Guidance on Year-End FSA and HSA Benefit Utilization",
+   "summary": "CVS Health is providing consumer guidance on managing and utilizing Flexible Spending Account (FSA) and Health Savings Account (HSA) funds before year-end deadlines.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1552591msn/cvs-health-making-the-most-of-fsa-hsa-and-otc-benefit-dollars-before-year-end"
+  },
+  {
+   "id": 142579853,
+   "created_at": "2026-12-11T19:02:22Z",
+   "headline": "Ralph Lauren Womenswear Added to Vitkac Luxury Portfolio",
+   "summary": "Luxury online retailer Vitkac has announced the addition of Ralph Lauren's womenswear collection to its curated designer brand portfolio.",
+   "symbols": [
+    "RL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3420174/0/en/ralph-lauren-joins-vitkac-as-luxury-retailer-expands-its-international-designer-portfolio.html"
+  },
+  {
+   "id": 142579838,
+   "created_at": "2026-12-11T19:02:12Z",
+   "headline": "Barclays Adjusts Adobe Price Target to $215 From $255",
+   "summary": "Barclays has revised its price target for Adobe Inc. shares, lowering the target from $255 to $215.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/barclays-adjusts-adobe-price-target-to-215-from-255-ce7850d9d98bf422"
+  },
+  {
+   "id": 142579830,
+   "created_at": "2026-12-11T19:02:08Z",
+   "headline": "CVS Health and Alex Morgan Foundation Open New Mini-Pitch in Raleigh",
+   "summary": "CVS Health and the Alex Morgan Foundation have partnered to open a new Mini-Pitch System at Green Road Park in Raleigh, North Carolina, to promote youth health and wellness.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1552619msn/cvs-health-and-alex-morgan-foundation-expand-access-to-play-with-new-mini-pitch-in-raleigh"
+  },
+  {
+   "id": 142257852,
+   "created_at": "2026-12-11T14:31:43Z",
+   "headline": "Grand Mirrors Achieves UL Recognition for Illuminated Mirror Components",
+   "summary": "Grand Mirrors, a brand of Evervue, has received UL Recognition for its illuminated mirror components, highlighting the company's adherence to safety and technical standards.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.24-7pressrelease.com/press-release/541219/grand-mirrors-builds-on-ul-recognition-to-support-greater-confidence-in-custom-illuminated-mirror-solutions"
+  },
+  {
+   "id": 142257843,
+   "created_at": "2026-12-11T14:31:26Z",
+   "headline": "GenieRx Completes Acquisition of Omnicare Assets from CVS Health",
+   "summary": "GenieRx Holdings LLC has finalized its acquisition of the assets of Omnicare, LLC, a subsidiary of CVS Health, marking the conclusion of a court-supervised sale process.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/genierx-completes-acquisition-of-omnicare-302964095.html"
+  },
+  {
+   "id": 142231915,
+   "created_at": "2026-12-11T14:05:22Z",
+   "headline": "Valdor Technology International Inc. Announces Non-Brokered Private Placement",
+   "summary": "Valdor Technology International Inc. has announced a non-brokered private placement of up to 1,500,000 units at $0.09 per unit to raise gross proceeds of up to $135,000.",
+   "symbols": [
+    "VTI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.thenewswire.com/press-releases/1BR1Fl7EE-valdor-announces-non-brokered-private-placement.html"
+  },
+  {
+   "id": 142191430,
+   "created_at": "2026-12-11T13:02:04Z",
+   "headline": "DA Davidson Adjusts Fastenal Price Target to $53 From $51",
+   "summary": "DA Davidson has updated its price target for Fastenal Company, raising it from $51 to $53.",
+   "symbols": [
+    "FAST"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/da-davidson-adjusts-fastenal-price-target-to-53-from-51-ce7850d8d18af726"
+  },
+  {
+   "id": 142191426,
+   "created_at": "2026-12-11T13:02:01Z",
+   "headline": "Wells Fargo Upgrades Howmet Aerospace to Overweight",
+   "summary": "Wells Fargo has upgraded Howmet Aerospace from Equalweight to Overweight, setting a new price target of $275.",
+   "symbols": [
+    "HWM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-upgrades-howmet-aerospace-to-overweight-from-equalweight-price-target-is-275-ce7850d8de80f627"
+  },
+  {
+   "id": 142191424,
+   "created_at": "2026-12-11T13:01:59Z",
+   "headline": "Lowe's and Walmart Announce Partnership for Appliance Sales",
+   "summary": "Lowe's has initiated a collaboration with Walmart to facilitate the sale of home appliances.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fanalys%2Fstillfront-dyr-nota-for-gamla-synder-2026-12-11"
+  },
+  {
+   "id": 142191408,
+   "created_at": "2026-12-11T13:01:52Z",
+   "headline": "Logitech Named Presenting Technology and Innovation Sponsorship Partner for Davos Neurodiversity Summit 2027",
+   "summary": "Logitech has been selected as the presenting technology and innovation partner for the 2027 Davos Neurodiversity Summit, scheduled for January 2027.",
+   "symbols": [
+    "LOGI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1552350msn/logitech-joins-davos-neurodiversity-summit-as-dns-2027-presenting-technology-and-innovation-sponsorship-partner"
+  },
+  {
+   "id": 142175620,
+   "created_at": "2026-12-11T12:32:49Z",
+   "headline": "UBS Downgrades Gulfport Energy to Neutral From Buy",
+   "summary": "UBS has downgraded Gulfport Energy Corporation from a Buy rating to Neutral, setting a new price target of $192.",
+   "symbols": [
+    "GPOR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ubs-downgrades-gulfport-energy-to-neutral-from-buy-price-target-192-ce7850d8de8af02d"
+  },
+  {
+   "id": 142175116,
+   "created_at": "2026-12-11T12:31:52Z",
+   "headline": "Kroger Labor Applications Processing Suspended Amid Department of Labor Investigation",
+   "summary": "The U.S. Department of Labor has suspended the processing of labor certification applications for The Kroger Co. as part of an ongoing investigation into the company's foreign hiring practices.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/kroger-labor-applications-processing-suspended-amid-ongoing-investigation-by-department-of-labor-ce7850d8de89ff25"
+  },
+  {
+   "id": 142040495,
+   "created_at": "2026-12-11T00:01:29Z",
+   "headline": "Walmart Restores Apple Pay Support to App and Website",
+   "summary": "Walmart has reinstated Apple Pay as a payment option on its digital platforms, following a period where the service was removed.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/"
+  },
+  {
+   "id": 141942067,
+   "created_at": "2026-12-10T23:02:20Z",
+   "headline": "DTC Communications Deploys Calix SmartTown for Tennessee State Fair",
+   "summary": "DTC Communications utilized the Calix SmartTown platform to provide secure public Wi-Fi connectivity for the 300-acre Tennessee State Fair.",
+   "symbols": [
+    "CALX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications"
+  },
+  {
+   "id": 141940422,
+   "created_at": "2026-12-10T23:01:56Z",
+   "headline": "Ralph Lauren Holiday Experience Returns to Marina Bay Sands in Singapore",
+   "summary": "Ralph Lauren has brought back its 'Holiday Experience' to the Marina Bay Sands waterfront in Singapore for the second consecutive year, featuring festive activities and themed offerings.",
+   "symbols": [
+    "RL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://weekender.com.sg/do/where-to-celebrate-christmas-in-singapore-this-december/"
+  },
+  {
+   "id": 141602443,
+   "created_at": "2026-12-10T19:03:23Z",
+   "headline": "Acuity Inc. Discloses CEO Neil M. Ashe's Total Compensation for Fiscal Year 2026",
+   "summary": "Acuity Inc. filed an SEC document reporting that CEO Neil M. Ashe received total compensation of $15.91 million for the 2026 fiscal year.",
+   "symbols": [
+    "AYI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/AYI-US?chain_id=Name1K9-3FXPhg.1lhlfjg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FSNX-US%22%7D"
+  },
+  {
+   "id": 141602428,
+   "created_at": "2026-12-10T19:03:06Z",
+   "headline": "EXL Recognized as a Leader in Everest Group Insurance Claims Operations PEAK Matrix\u00ae Assessment 2026",
+   "summary": "EXL has been named a Leader in the 2026 Everest Group Insurance Claims Operations PEAK Matrix\u00ae Assessment, highlighting its capabilities in data-led claims transformation.",
+   "symbols": [
+    "EXLS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419328/9060/en/exl-recognized-as-a-leader-in-the-everest-group-insurance-claims-operations-peak-matrix-assessment-2026.html"
+  },
+  {
+   "id": 141601093,
+   "created_at": "2026-12-10T19:02:54Z",
+   "headline": "Tetra Tech Awarded $14 Million Contract to Modernize Automated Systems for Los Angeles Metro",
+   "summary": "Tetra Tech, Inc. has been selected by the Los Angeles County Metropolitan Transportation Authority (LA Metro) for a $14 million contract to modernize critical automated fire and emergency management controls.",
+   "symbols": [
+    "TTEK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/technology/telecommunications"
+  },
+  {
+   "id": 141601049,
+   "created_at": "2026-12-10T19:02:07Z",
+   "headline": "Harris Teeter Announces Expansion Plans Across the Southeast",
+   "summary": "Harris Teeter, a subsidiary of The Kroger Co., has announced plans to open six new store locations across the Southeast, including new market entries in Georgia and Florida.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/harris-teeter-announces-continued-growth-with-six-new-stores-across-the-southeast-302963577.html"
+  },
+  {
+   "id": 141601042,
+   "created_at": "2026-12-10T19:02:03Z",
+   "headline": "Barclays Maintains Buy Rating on Autodesk",
+   "summary": "Barclays analyst Saket Kalia maintained a Buy rating and a $300 price target on Autodesk, Inc.",
+   "symbols": [
+    "ADSK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007231789/barclays-maintains-autodesk-adskus-with-buy-rating-maintains-target-price"
+  },
+  {
+   "id": 141601021,
+   "created_at": "2026-12-10T19:01:50Z",
+   "headline": "Moody's Rates Industry's First AAA-Rated On-Chain Bonds",
+   "summary": "Moody's provided credit ratings for the first AAA-rated bonds issued natively on-chain as part of Figure Technology Solutions' latest securitization.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419392/0/en/figure-issues-first-aaa-rated-bonds-on-chain-as-part-of-latest-securitization-establishing-path-toward-fully-tokenized-issuance.html"
+  },
+  {
+   "id": 141599775,
+   "created_at": "2026-12-10T19:01:41Z",
+   "headline": "Walmart and Walmart Foundation Commit $500,000 for Storm Response",
+   "summary": "Walmart and its foundation have pledged $500,000 to support relief efforts following recent weekend storms.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ayondo.com/en/bwr/US9311421039/walmart/walmart-and-the-walmart-foundation-commit-500000-for-weekend-storm-response-20261210524712r1"
+  },
+  {
+   "id": 141389290,
+   "created_at": "2026-12-10T16:02:25Z",
+   "headline": "Analysts Adjust Price Targets for Adobe Following Fiscal Q4 Results",
+   "summary": "Multiple financial institutions, including Goldman Sachs, UBS, DA Davidson, and Morgan Stanley, adjusted their price targets for Adobe shares on December 10, 2026, following the company's latest earnings report.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-adobe-to-180-from-200-ce7850d8d88cf126"
+  },
+  {
+   "id": 141388216,
+   "created_at": "2026-12-10T16:01:35Z",
+   "headline": "Apple Pay Support Returns to Walmart App and Website",
+   "summary": "Walmart has reinstated support for Apple Pay across its digital platforms, allowing customers to use the payment service on its website and mobile application.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/10/apple-pay-support-returns-to-walmart-app-website/"
+  },
+  {
+   "id": 141299972,
+   "created_at": "2026-12-10T14:34:12Z",
+   "headline": "Jefferies Adjusts Domino's Pizza Price Target to $360 From $320",
+   "summary": "Jefferies has updated its price target for Domino's Pizza, Inc., raising it from $320 to $360.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/jefferies-adjusts-domino-s-pizza-price-target-to-360-from-320-ce7850d8d988f220"
+  },
+  {
+   "id": 141298966,
+   "created_at": "2026-12-10T14:33:39Z",
+   "headline": "Autonomous Adjusts Price Target on Moody's to $545 From $523",
+   "summary": "Autonomous Research has increased its price target for Moody's Corporation, moving it from $523 to $545.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/autonomous-adjusts-price-target-on-moody-s-to-545-from-523-ce7850d8d98df220"
+  },
+  {
+   "id": 141297907,
+   "created_at": "2026-12-10T14:32:10Z",
+   "headline": "UL Solutions Validates Compass Datacenters' Leesburg Campus for Zero Waste to Landfill",
+   "summary": "UL Solutions served as the independent auditor to validate that 93% of waste at Compass Datacenters' Leesburg campus is diverted from landfills.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/compass-datacenters-leesburg-campus-earns-prestigious-sustainability-validation-302961093.html"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 46
+  },
+  "ADBE": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-09",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-11",
+   "days_to_earnings": 88
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 74
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 25
+  },
+  "BBY": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-11",
+     "items": "5.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/bby-20261210.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 79
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 73
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 45
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 67
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 60
+  },
+  "CLX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-09",
+     "items": "5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/clx4727341-8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 51
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 58
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 67
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 46
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 73
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 71
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 29
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 72
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 37
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 74
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 52
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 72
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 30
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 66
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 60
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 50
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 58
+  },
+  "KR": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-11",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926136547/kr-20261107x10q.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 81
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 44
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 44
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 66
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 51
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 45
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 24
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 51
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 52
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 74
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 53
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 38
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 72
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 57
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 53
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 45
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 53
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 67
+  },
+  "UNFI": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-08",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000039/unfi-20261031.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-08",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi-20261208.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 86
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 53
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 25
+  },
+  "WINA": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 66
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 67
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}

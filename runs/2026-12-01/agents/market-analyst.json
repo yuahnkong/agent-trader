@@ -1,0 +1,30 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.4,
+  "summary": "SPY rose 6.25% in 5 sessions and closed back over its 200-day, but only by 0.23%. Tech and the Nasdaq led the bounce and are still below their 200-days, while credit, Treasuries and the dollar have not joined the rally. That looks like a bear-market rally rather than a new uptrend, so keep new equity risk small and lean toward low-beta Staples and Health Care, which are leading on 63 days. Confidence is low: 20-day realized vol is 32% and the vol proxy fell 22% in a week, so a further rise of more than 1% is a real possibility.",
+  "reasons": [
+    "Regime: SPY closed at 732.92 (11-30), just 0.23% above its 200-day of 731.26. That is above the line but within one ordinary day's move, and 21-day (-4.74%) and 63-day (-4.21%) returns are still negative.",
+    "The bounce was led by the names that fell hardest. QQQ rose 8.17% and XLK 8.62% over 5 days, but both are still below their 200-days (QQQ -3.64%, XLK -5.62%) and down hard over 21 days (QQQ -7.99%, XLK -14.25%). Defensive XLP gained only 0.83% over the same 5 days.",
+    "Credit did not confirm. HYG rose only 0.37% over 5 days against SPY's +6.25%, is still 1.09% below its 200-day and is down 2.54% over 63 days. LQD is 1.14% below its 200-day.",
+    "Financial conditions are still tight. UUP is +2.72% over 21 days and +6.08% over 63 days (5.89% above its 200-day). Treasuries were flat over the rally (TLT +0.07%, IEF -0.02% over 5 days). News memory has the 10-year near 5.15% with hikes priced for the 12-09 FOMC and January; that meeting falls just after the 5-session window.",
+    "The liquidation in non-equity risk assets has not reversed. GLD is 17.49% below its 200-day (63-day -18.67%), BTC is -20.89% over 21 days and ETH -21.99%.",
+    "Volatility is twice normal. SPY's 20-day realized vol is 32.07% against 14.99% over 252 days, so a move of 1% or less over 5 sessions is the least likely outcome and neutral is not the cautious choice here. The case for risk-on is real: VIXY fell 22.04% in 5 days, and the bounce was broad (RSP +4.95%, IWM +6.62%, all 11 sectors positive over 5 days). That is why confidence is only 0.4.",
+    "Track record shaped the call. No current lesson names the Market Analyst. My graded record shows all three risk-on calls wrong (11-10, 11-11, 11-16) and every graded risk-off call right. Each of those risk-on calls was made on a rebound inside this downtrend, which is the setup today. My hit rate (0.591) beats always-risk-off (0.545) only narrowly."
+  ],
+  "sector_tilts": {
+    "favor": ["Consumer Staples", "Health Care"],
+    "avoid": ["Technology", "Industrials", "Energy"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "VOO and VTI sit right on their 200-days (+0.11% and +0.22%), so any VOO/VTI position stands or falls on one close and should not be added to yet. QQQ (-3.64%), VXUS (-3.72%) and VWO (-5.10%) are below their 200-days, so prefer US core over international and Nasdaq. VNQ is 1.31% above its 200-day with a 21-day return of +1.36% and 14.3% vol, so it is acceptable but not compelling.",
+    "bonds_gold": "Treasuries are steady but are not hedging the equity swing. TLT is 1.25% below its 200-day (21d +0.45%), IEF -0.43% and BND -0.17%, all flat during the rally. With a hike priced for 12-09, duration is a low-vol place to hold cash, not a hedge, and there is no reason to add. Gold is broken (GLD -17.49% from its 200-day, 63d -18.67%, 29.8% vol); its 5-day +2.87% is a bounce in a downtrend, so avoid it.",
+    "crypto": "Avoid. BTC is 16.73% below its 200-day (21d -20.89%, 63d -28.66%) and ETH is 20.68% below (21d -21.99%, 63d -38.11%), with 44% and 61% vol. Nothing in the packet shows the decline has ended."
+  },
+  "watch": [
+    "SPY holds above its 200-day (731.26) for several closes while HYG climbs back above its own 200-day. Credit confirming would turn the stance risk-on.",
+    "QQQ and XLK reclaim their 200-days (now -3.64% and -5.62%). That would make the tech bounce a trend change rather than short covering.",
+    "SPY closes back under 731.26 while VIXY's 5-day return turns positive. That confirms risk-off and switches the regime filter off again.",
+    "TLT and the dollar into the 12-09 FOMC. TLT falling while UUP rises would mean tighter conditions; TLT rallying while SPY falls would mean duration is hedging again.",
+    "Whether Staples (XLP 8.08% above its 200-day) keeps leading. If it starts lagging SPY on 21 days, the defensive tilt loses its basis."
+  ]
+}

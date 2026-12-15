@@ -1,0 +1,26 @@
+{
+  "summary": "Both proposals are full sales of the two highest-beta single stocks (MTCH 2.98%, TPR 2.31% of $623.50 equity). Together they cut the beta-based 10% drop loss from -$9.77 to about -$7.32, raise cash from 31.8% to about 37.1%, and create no tax-timing or wash-sale cost unless TPR is re-bought before 2027-01-06. After the sales the remaining book is all single stocks (no ETF, bond, gold or crypto sleeve). Its largest buckets are Consumer Staples at 13.2% (the packet files CVS there, although its business is Health Care) and Industrials at 12.5% (FAST, TTEK, FTDR). No learning.json lesson names the Implicator, and graded_calls hold no Implicator calls; the L3 bucket-versus-business caveat shaped how I read the CVS and FAST buckets.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "Sells all of MTCH ($18.56, 2.98% of equity; well under the 15% cap, so this is not a cap issue). The packet's Technology bucket falls from 9.39% to 6.41%, leaving VRSN alone (beta 0.078). Cash rises from $198.35 (31.8%) to about $216.91 (34.8%). The invested book stays 100% single stocks: no equity ETFs (us_index_etfs_pct 0), no bond or gold ETFs, and no crypto (held_usd 0 against a $31.18 cap room). There is no ETF overlap to unwind.",
+      "overlap": "The sale removes overlap rather than adding it. By bucket MTCH is Technology, beside VRSN, and by business it is interactive media, a Communication-style exposure like CARG and NYT (packet Communication bucket 9.09%, unchanged by this sale). Per the stored thesis, it was the only name bought on the Communication tilt the Market Analyst has since dropped. MTCH is the highest-beta single stock held (0.778). The next highest after both sales is IDXX at 0.671.",
+      "tax": "There is one lot: 0.440068 sh at $40.88, opened 2026-12-03, short-term, long_term_on 2027-12-04 (about 362 days away). The unrealized gain is about $0.57 (+3.2%) and is realized as short-term. Being close to long-term status is not a factor, so selling now carries no timing cost.",
+      "wash_sale": "none: it is a gain sale. MTCH has no loss in recent_realized and does not appear in buy_blocked.",
+      "summary": "A clean risk reduction: -$1.44 off the 10% stress loss, the highest-beta stock out, Tech bucket down to 6.4%, a short-term gain of about $0.57, and no wash-sale issue."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "Sells all of TPR ($14.42, 2.31% of equity). The packet's Consumer Discretionary bucket falls from 10.25% to 7.94%, leaving DPZ alone (whose Staples screen_label is a SIC artifact). With P1, cash rises to about $231.33 (37.1%) and invested to about 62.9%. No position is near the 15% cap either way. DPZ stays the largest name at 7.94%.",
+      "overlap": "The sale removes overlap. TPR was the only Discretionary name bought on a tilt the Market Analyst has dropped, and it shares the bucket only with DPZ, whose business driver differs. Its beta of 0.697 is the second highest among held single stocks.",
+      "tax": "There is one lot: 0.112377 sh at $133.39, opened 2026-12-02, short-term, long_term_on 2027-12-03. The unrealized loss is about -$0.57 (-3.8%), realized as a short-term loss, so there is no long-term timing cost.",
+      "wash_sale": "risk: the sale is a loss within 30 days of the 12-02 buy, but it disposes of that entire single lot, so no other replacement shares exist and the loss is not disallowed. It becomes a wash sale only if TPR is re-bought before about 2027-01-06. Expect TPR in buy_blocked until then. That matters because the Proposer's invalidation pictures a re-entry if SPY and HYG reclaim their 200-days within 5 sessions.",
+      "summary": "A clean risk reduction: -$1.00 off the 10% stress loss and Discretionary down to 7.9%. It realizes a short-term loss of about $0.57 that is lost if TPR is re-bought within 30 days."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -9.77,
+    "after_usd": -7.32,
+    "detail": "MTCH $18.56 x -7.78/100 = -$1.44 removed; TPR $14.42 x -6.97/100 = -$1.00 removed; -9.77 + 1.44 + 1.00 = -7.32 (about 1.2% of equity, from 1.6%). Caveat: the beta-based figure is flattered by KR's -0.602 beta, which its own stored thesis calls a statistical artifact. KR contributes +$2.24 ($37.21 x +6.02/100). CVS (+$0.10) and WMT (+$0.06) add small offsets on betas their theses also treat as zero. Without KR's artifact offset, the after-sale loss would be nearer -$9.6."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "stance": "risk-on",
+  "confidence": 0.45,
+  "summary": "SPY has reclaimed its 200-day (739.05 vs 731.57, +1.02%) on a broad, cyclical-led rebound with the volatility proxy collapsing, so the 5-day evidence tilts up, but credit is not confirming and long yields are rising into the 12-09 FOMC. Lean risk-on with modest size: add equity through cyclical sectors and US core rather than duration, gold or crypto, and keep exits tight because the regime margin is only about 1%. Staples and Health Care led the decline but are lagging the rebound; they are no longer my favored sectors.",
+  "reasons": [
+    "Regime back on: SPY 739.05 is 1.02% above its 200-day of 731.57 after closing under it on 11-19; SPY 5d +2.32% against 21d -2.21% and 63d -2.74%, so this is a rebound inside a still-negative medium-term trend.",
+    "Breadth is broad, not narrow: RSP 5d +2.71% and 4.78% above its 200-day (21d +0.13%, 63d +0.83%), and small caps lead with IWM 5d +3.68%. The equal-weight index is in better shape than the cap-weighted one.",
+    "Fear is unwinding: VIXY 5d -17.14% (21d still +1.63%), the sharpest short-term volatility drop in the packet.",
+    "Leadership is cyclical: over 5 days XLC +7.04%, XLE +5.38%, XLI +4.65%, XLY +3.83% and XLB +3.61%, while the defensives lag (XLP +0.15%, XLV +0.76%, XLU +1.32%). That is risk appetite returning, not a defensive bid.",
+    "Volatility is high, so neutral is the least likely outcome: SPY 20-day realized vol is 32.2% against 15.0% over 252 days, which makes a 5-session move inside +/-1% unlikely; the choice is between up and down, and price, breadth and VIXY point up.",
+    "Against the stance, credit does not confirm: HYG 5d +0.14% against SPY +2.32%, HYG 21d -0.51% and 1.06% below its 200-day; LQD 5d -0.62%.",
+    "Against the stance, long yields are rising: TLT 5d -1.82% and 2.79% below its 200-day, IEF 5d -0.89%, so bonds are selling off while stocks rally and the FOMC on 12-09 (from news_memory) sits just past the 5-session window.",
+    "Against the stance, the dollar is strong: UUP 21d +3.14%, 63d +6.03%, 6.12% above its 200-day, which weighs on international equity, gold and crypto.",
+    "Technology is still the weak spot: XLK 21d -7.78%, 63d -9.75%, 3.54% below its 200-day, and QQQ stays 1.96% below its 200-day even after a 5d +2.92%."
+  ],
+  "sector_tilts": {
+    "favor": ["Communication", "Industrials", "Consumer Discretionary"],
+    "avoid": ["Technology", "Energy"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "US core is the place to add, sized as one position given the thin regime margin: VOO 1.04% and VTI 1.10% above their 200-day, 21d -2.23% and -1.92%. QQQ is 1.96% below its 200-day (63d -5.22%), so prefer broad US over Nasdaq. International stays unattractive under a rising dollar: VXUS 2.90% and VWO 4.38% below their 200-day, 63d -6.69% and -8.44%. VNQ is modestly positive (21d +1.11%, 1.11% above its 200-day) but rising long yields are a headwind.",
+    "bonds_gold": "Duration is not working as a hedge this week: TLT 5d -1.82% while SPY rose 2.32%, TLT 21d -1.59%, 2.79% below its 200-day; IEF 1.29% and BND 0.79% below their 200-day. SHY (21d -0.07%) is the only rate sleeve holding flat. Gold is in a broken trend: GLD 21d -7.07%, 63d -16.67%, 17.74% below its 200-day; avoid.",
+    "crypto": "Avoid. BTC 21d -19.09%, 63d -28.70%, 16.49% below its 200-day; ETH 21d -18.95%, 63d -37.91%, 20.65% below its 200-day. The equity rebound has not reached crypto, and a strong dollar is no help."
+  },
+  "watch": [
+    "SPY closing back under its 200-day (about 731.6, roughly 1% below the 12-01 close) would end the risk-on case and switch the regime filter off again.",
+    "HYG failing to follow equities higher (5d still near +0.14%) or slipping further below its 200-day would mark this as a bear-market rally; I would move to risk-off.",
+    "VIXY reversing its 5d -17.14% drop with a sharp short-term rise.",
+    "TLT extending its slide (yields rising) into the 12-09 FOMC: a rates shock is the most likely thing to break a rebound that rests on falling volatility.",
+    "Rebound leadership rotating back to XLP, XLV and XLU while cyclicals stall would say risk appetite has faded.",
+    "Track record: my last three risk-on calls (11-10, 11-11, 11-16) all graded wrong while my risk-off calls graded right, and 'always risk-off' (54.5%) is close to my 59.1% hit rate. I am calling risk-on because SPY has now reclaimed its 200-day with breadth and VIXY confirming; if this call also fails, I should require credit confirmation before the next risk-on.",
+    "No Reviewer lesson in learning.json applies to the Market Analyst today; none shaped this call."
+  ]
+}

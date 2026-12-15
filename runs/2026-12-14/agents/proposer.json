@@ -1,0 +1,17 @@
+{
+  "summary": "One proposal: buy $45 of IEF, the only buy that fits both the regime filter (SPY 3.81% under its 200-day; TLT and BND are wash-sale blocked, GLD is on the Market Analyst's avoid list) and his explicit 'prefer Treasuries' call. No sell is owed. Under L7 I checked every holding: stop_alerts is empty and every stop is 'ok' (UGI is closest at 3.39% above $31.00, then WMT at 3.91% above $119.50). The relative clauses are unmet on the 12-11 figures. TTEK: XLI 21d -4.35% vs SPY -7.18%. UGI: XLU 21d -4.59% vs SPY. WMT: XLP 21d -2.37% vs SPY. None of the three sectors trails SPY. No holding has dropped off the 12-08 menu. The news note shows no 8-K guidance cut, 4.01 or 4.02 on any holding, no confirmed KR cyber link and no failed INCY pivotal trial (the 12-13 INCA033989 data is early-stage and positive). DPZ goes ex-dividend $1.99 on 12-15, so the roughly $2 mechanical drop is no thesis change; the $335 stop is 10.1% away and the 8.27% weight is inside its 8-9% band, so no trim is owed. About 44% cash stays idle because of the regime filter. That is not a reason to keep any invalidated position, and none is invalidated. Caveat: the Fundamentals note describes FTDR, NYT and UGI as 'not held' and the News note's memory stops at 11-25, so both are stale on holdings; I used the portfolio packet for what is held.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "IEF",
+      "side": "buy",
+      "notional_usd": 45.0,
+      "fraction": null,
+      "thesis": "With the regime filter off, the Market Analyst's same-day note prefers Treasuries and says duration is hedging again. Over 5 days IEF rose 0.94% and TLT 1.58% while SPY fell 3.13%, IEF is up 1.20% over 21 days, and it sits 0.17% above its 200-day. He tells us to avoid gold (GLD 14.15% under its 200-day, with the dollar strong), and TLT and BND are wash-sale blocked, so IEF is the only allowed buy that follows his preference. L4: this follows an explicit Market Analyst preference and is not a diversification-only token. The target weight for the duration sleeve is about 7-8% of equity, the cap the PM set for TLT on 11-25. This one ticket reaches it (about 7.3% of $615.50), so no adds are planned. This is not a reversal of the 11-13 IEF sale on stale evidence: that sale was made under L8 while the Market Analyst said duration was not hedging, and his note now says the reverse with new figures (the 12-09 FOMC week). L9: IEF has its own stop, not shared with any holding. L3: no bond ETF is held, so there is no overlap. L2: IEF is an ETF with no earnings date. The News note has no rates or Fed headline, and the 12-09 FOMC outcome is not in any input, so it is judged only by its price effect. Beta 0.04, so it adds almost nothing to the stress loss.",
+      "invalidation": "IEF closes at or below $89.00 (about 3.0% under the $91.73 12-11 close, to be restated from the actual fill at the next run). Also invalidated if, at a run where SPY's 5-day return is negative, the Market Analyst's figures show IEF's 5-day return below SPY's (duration falling with stocks, as in November), or if IEF closes more than 2% under its 200-day. Both clauses are relative or trend tests under L10.",
+      "stop_price": 89.0,
+      "sources": ["market-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}

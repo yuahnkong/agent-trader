@@ -1,0 +1,40 @@
+{
+  "summary": "The three buys add about 12% of equity, all resting on the same 12-02 risk-on call that already funded FAST, TTEK and TPR yesterday. My strongest objections are about sizing and data, not direction. HWM and FTDR would push the Industrials sleeve to about 16.6%, built in two days on one 5-day XLI move. HWM's beta is justified with a stress figure that KR's artifact beta flatters. Both MTCH's and HWM's quality ranks come from the SIC peer group that their own theses call the wrong one. Under L7 I checked every stored clause against market.json: XLI 21d +0.69%, XLY +2.71% and XLU +1.90% all beat SPY's -1.76%, and SPY is 0.95% above its 200-day, so none is met and the Proposer's figures match. My 20-session record is 2 right and 19 wrong, so I have tagged direction only where I mean it. Process notes: KR's owed L8 verdict sits in the summary while holdings_review is empty. The new FAST, TTEK and TPR stops are still worded from menu closes. TPR's $117 is about 12.3% under the $133.39 fill, not 10%, and should be restated per L6.",
+  "challenges": [
+    {
+      "proposal_id": "P3",
+      "case_against": "This is the riskiest of the three buys, and it adds to a sleeve that was sized only yesterday. (1) The thesis justifies HWM's 1.087 beta, the highest of the day, by calling the held book's 10% stress loss 'only $7.74'. That figure includes KR at beta -0.585, which adds back about +$2.00 (34.25 x 0.585 x 0.1), and KR's own stored thesis calls that beta a statistical artifact. Without it the held book's stress is about -$9.74. The three buys add about -$6.09 (HWM -2.39, MTCH -2.19, FTDR -1.51), so the real figure is about -$15.8, not a small book getting a little riskier. (2) The Industrials sleeve (FAST and TTEK) was set at about 9% yesterday on the same risk-on call. HWM takes it to 12.6%, and with FTDR to 16.6%: four names in two days. L4 says evidence already counted for an earlier add is not new, and today's only new evidence is one more session. That session narrowed XLI's 21-day lead over SPY from about 3.8 points (+1.57% vs -2.21% in TTEK's stored thesis) to about 2.5 (+0.69% vs -1.76%). XLI is still 0.91% below its 200-day and -0.84% over 63 days. The Market Analyst calls Energy's 5-day +5.28% 'a bounce rather than a trend', and Industrials is in a similar position. (3) The quality case borrows the label it rejects. HWM's gp_sector_pct of 0.855 ranks it among Materials peers, which the thesis says is the wrong peer group. Its gross profitability of 0.25 is the lowest of today's buys (MTCH 0.57, FTDR 0.54), and HWM is not in the Fundamentals Analyst's top ten.",
+      "severity": "serious",
+      "about": "sizing",
+      "what_would_change_my_mind": "A smaller ticket (about $12-15) or a funded swap out of an existing Industrials name, so the sleeve stays near 12%. Or a stress figure stated without KR's artifact beta that the PM still accepts. Or XLI reclaiming its 200-day in the Market Analyst's figures before the buy."
+    },
+    {
+      "proposal_id": "P3",
+      "case_against": "Timing: the 12-09 FOMC falls inside the 5-session window with a hike priced (news memory). Long yields rose through the rally (TLT 5d -1.68%), HYG is 0.93% below its 200-day and lagged SPY by 2.4 points over 5 days, and the Market Analyst's three graded risk-on calls all missed in this same setup: SPY just above its 200-day in a 63-day downtrend (-3.2%). A beta-1.09 name with vol 0.384 is the holding most exposed if the 0.95% cushion goes. My record argues against giving this much weight. It is real, but it is the weaker half of my case on HWM.",
+      "severity": "minor",
+      "about": "timing",
+      "what_would_change_my_mind": "HYG back above its 200-day, or the buy placed after the 12-09 decision. Either would remove the dated macro event from the window."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "The sector premise cannot be checked from the inputs, and the label argument cuts both ways. The thesis borrows XLC's 21d +10.28% while arguing that MTCH does not track its SIC sector (Technology). By the same logic it need not track XLC, which is driven by its largest holdings, not dating apps. The packet has no MTCH price series, so no input shows MTCH taking part in the Communication move. XLC is also 0.64% below its 200-day and -1.32% over 63 days, so the favored-sector trend is one month long. The quality figure has the same problem: gp_sector_pct 0.888 ranks MTCH among Technology peers, which the thesis calls the wrong group, and MTCH is not in the Fundamentals Analyst's top ten. Concentration: Communication becomes the largest bucket at about 13.7%. It would hold three consumer subscription and listing businesses (CARG, NYT, MTCH), two of them labelled Technology by SIC, and NYT was bought two sessions ago on the explicit premise that 'Communication's moves are not a reason to add'. The invalidation tests XLC against SPY, not MTCH, so MTCH could fall to its stop while that clause stays quiet.",
+      "severity": "serious",
+      "about": "data",
+      "what_would_change_my_mind": "Any input showing MTCH's own recent return keeping pace with XLC, or a quality rank measured within Communication peers. Or a smaller ticket ($15-18) that keeps the Communication bucket near 12%."
+    },
+    {
+      "proposal_id": "P2",
+      "case_against": "This is the weakest case of the three, because FTDR is the cleanest name (F9 with all tests computable, rank 5, CFO 1.6x net income). Three objections remain. (1) The sector clause cannot fail: the thesis says the case 'holds under either reading', and the invalidation needs both XLI's and XLY's 21-day returns below SPY's. A home-warranty business follows neither ETF closely, so the clause neither tests the thesis nor would fire in time. Under L10 the honest form is one relative test on the bucket the packet assigns, or none. (2) If it is bucketed Industrials, it is the fourth name in that sleeve in two days (see P3), taking it to about 16.6%. (3) The 11-12 8-K 5.02 aged out unread, so a senior officer change on a vol-0.419 name near the cutoff is unknown. The thesis says so honestly, but the size does not reflect it.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "If only one Industrials-sleeve name is bought today, FTDR should be it over HWM. Its invalidation should also name a single bucket test."
+    },
+    {
+      "proposal_id": "HOLD-KR",
+      "case_against": "Case for trimming or selling KR today. It is the Fundamentals Analyst's weakest held name: F7, with roa_improved and current_ratio_improved failed, and net income of $1,016M on $147.6B of revenue (0.7%). The Proposer's two reasons do not show an edge. CFO at about 7x net income mostly reflects a grocer's depreciation on a thin margin, not unusual cash quality, and vol of 0.30 describes risk, not return. Staples left the favored list on 12-02, and in the risk-on rotation the Market Analyst describes, XLP fell 0.23% over 5 days while SPY rose 2.79%. KR's -0.585 beta is an artifact its own thesis disclaims, yet it is what makes the book's stress figure look small enough to add HWM. Selling KR would fund the day's buys without cutting cash as far. The market's reaction to the print is not in the inputs, and the 12-02 China release is still unconfirmed. The beat-and-raise is a real point against me, so this is a minor objection.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "KR's print-day close holding at or above its pre-print $66.94 mark while SPY rises, or Staples returning to the Market Analyst's favored list. I would also want the verdict recorded in holdings_review rather than only in the summary."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "summary": "Three buys with their own stops, all in favored sectors judged by the business, not the SIC label: MTCH (Communication) $28, FTDR (home services, Industrials label) $25 and HWM (aerospace, Industrials by business) $22. Together they are $75, which takes the account from about 54% to about 66% invested and leaves about 34% cash for later runs, because the Market Analyst says to re-enter gradually, SPY sits only 0.95% above its 200-day and the 12-09 FOMC falls inside the window. Held book (L7): no stop_alerts, and every stored clause is unmet on today's figures. XLI 21d +0.69%, XLY +2.71% and XLU +1.90% all beat SPY's -1.76%, so the FAST, TTEK, TPR and UGI relative clauses hold. SPY is above its 200-day, so the FAST, TPR and TTEK L8 conditions are not triggered. KR's 12-03 print beat and raised the full-year guide, so its guidance clause is tested and not met. No 8-K guidance cut or failed trial appears for CARG, DPZ, IDXX, INCY, MSCI, NYT or VRSN, and every held name is still on the menu. KR verdict owed under L8: hold. The beat-and-raise removes the event risk the 11-25 runs worried about, CFO of $7.31B is about seven times net income, and vol of 0.30 makes it one of the steadier names on the menu. This verdict does not rest on Staples favor (the Market Analyst dropped it), on the artifact beta or on pre-print targets. It becomes a sale if KR closes at or below $61.50, since the market's reaction to the print is not yet in my inputs. TPR's second half is not proposed because HYG is still 0.93% below its 200-day, and I passed on RL for the same reason: premium apparel shares TPR's driver, so buying it would be TPR's staged half by another name (L3). No ETF or crypto today. VOO and VTI are wash-sale blocked; QQQ, VXUS and VWO would reverse the Market Analyst's stated preferences (L4); he does not want GLD as a hedge or crypto at all; and BND, IEF and TLT are blocked. AAPL is the best-quality name on the menu, but it would reverse his Technology avoid, so I passed on it. Two slots are left unused on purpose.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "MTCH",
+      "side": "buy",
+      "notional_usd": 28.0,
+      "fraction": null,
+      "thesis": "Communication is the Market Analyst's first favored sector (XLC 21d +10.28%, 5d +5.86%). Match Group runs online dating apps, which is interactive media, a Communication business. Its SIC label is Technology (an avoided sector), but it does not track XLK's semis and software trend (L3/L4: this is a label call, not a reversal of the Technology avoid, and the Skeptic should test it). On the 12-01 menu (fundamentals-analyst inputs): F8 (fails only current_ratio_improved), gp_sector_pct 0.888, CFO $1,080M against net income $613M, no added leverage or dilution, vol 0.344, beta 0.78. The fundamentals are FY2025 (11 months old). Event check (L2, news-analyst): reported 11-02, no news or filings in the window, next earnings 2027-02-02. Overlap (L3): it joins CARG and NYT in the Communication bucket by business, taking it from about 9.1% to about 13.7%. The three have different drivers (dating subscriptions, a car-listings marketplace, news subscriptions). Target about 4.5% of equity, reached with this buy, with no adds (L4). Own stop (L9). The buy rests on the 12-02 risk-on call, so if SPY closes back under its 200-day the Proposer owes a sale or hold verdict at the next run (L8).",
+      "invalidation": "MTCH closes at or below $38.30 (about 9% under the $42.12 menu close of 12-01; restate from the actual fill at the next run), or the Market Analyst's figures show XLC's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops MTCH from the menu.",
+      "stop_price": 38.3,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    },
+    {
+      "id": "P2",
+      "symbol": "FTDR",
+      "side": "buy",
+      "notional_usd": 25.0,
+      "fraction": null,
+      "thesis": "Frontdoor (home warranties) is ranked 5th by the Fundamentals Analyst. It has a clean F-score of 9/9 with all nine tests computable, gp_sector_pct 0.954, CFO $416M against net income $255M and no flags. Its SIC label is Industrials, a favored sector. By business it is closer to consumer services (Consumer Discretionary), which is also favored, so the sector case holds under either reading. Beta 0.60. Vol 0.419 is near the 0.450 cutoff, so the stop sits about 10% out and the size is modest. Fundamentals are FY2025. Event check (L2, news-analyst): no news or filings in the window, next earnings 2027-02-25. Its 11-12 8-K 5.02 aged out of the window unread, so that officer change is unknown, not routine. Overlap (L3): if the packet buckets it Industrials, it joins FAST and TTEK (about 9% to about 13%). If it goes to Consumer Discretionary, it joins DPZ and TPR. In both cases the business driver differs (home-service contracts vs MRO distribution, engineering services, pizza or handbags). Target about 4% of equity, reached with this buy, with no adds (L4). Own stop (L9). The buy rests on the 12-02 risk-on call, so if SPY closes back under its 200-day the Proposer owes a sale or hold verdict at the next run (L8).",
+      "invalidation": "FTDR closes at or below $84.30 (about 10% under the $93.70 menu close of 12-01; restate from the actual fill at the next run), or the Market Analyst's figures show both XLI's and XLY's 21-day returns below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops FTDR from the menu.",
+      "stop_price": 84.3,
+      "sources": ["fundamentals-analyst", "market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P3",
+      "symbol": "HWM",
+      "side": "buy",
+      "notional_usd": 22.0,
+      "fraction": null,
+      "thesis": "Howmet makes aerospace engine parts and fasteners, so its business is Industrials, a Market Analyst favored sector (XLI 5d +5.74%, 21d +0.69% vs SPY -1.76%). Its SIC label is Materials ('rolling and extruding of nonferrous metals'), which he avoids. I read the label as a misfit, since XLB's weakness comes from chemicals and metals, not aerospace (L3/L4; this is a label call for the Skeptic to test, not a reversal). On the 12-01 menu (fundamentals-analyst inputs): F8 (fails only current_ratio_improved), CFO $1,884M against net income $1,508M, no added leverage or dilution, vol 0.384. Beta of 1.09 is the highest of today's buys. That is deliberate: the held book's 10% stress loss is only $7.74 on about $334 invested, and the Market Analyst's call is a cyclical re-entry. This is also why the size is the smallest of the three. Fundamentals are FY2025. Event check (L2, news-analyst): its 10-28/10-29 print was resolved from filings, there is no news or filing in the window, and the next earnings date is 2027-02-11. Overlap (L3): one Industrials sleeve with FAST and TTEK (and FTDR if bucketed there), taking it to about 12.6%, or about 16.7% with FTDR. All the businesses differ: aerospace components, MRO distribution, engineering services, home warranties. Target about 3.5% of equity, reached with this buy, with no adds (L4). Own stop (L9). The buy rests on the 12-02 risk-on call, so if SPY closes back under its 200-day the Proposer owes a sale or hold verdict at the next run (L8).",
+      "invalidation": "HWM closes at or below $199.00 (about 10% under the $221.29 menu close of 12-01; restate from the actual fill at the next run), or the Market Analyst's figures show XLI's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops HWM from the menu.",
+      "stop_price": 199.0,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}

@@ -1,0 +1,143 @@
+{
+  "summary": "The menu (as of 2026-12-08, 41 names) is led by VRSN (F9/9, gp_sector_pct 0.993, CFO $1.09B vs NI $0.83B), DPZ (highest absolute gross profitability among large names, 1.15, though its Staples rank is a SIC artifact) and CARG (gp_sector_pct 1.0, CFO nearly 2x NI). The main accounting concerns are DORM's cash flow running far below earnings, ONC's amended-filing flag, CLX's 10-K data being from FY2025-06 (a full fiscal year stale), and two names, RRC and CART, that are acquisition targets per the learning file, so their fundamentals no longer drive the stock. No lesson in learning.json applies to the Fundamentals Analyst and I have no graded calls yet, so neither shaped today's ranking; holdings_not_on_menu is empty.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "Perfect F-score 9 of 9 computable, gp_sector_pct 0.993 (GP 1.10), CFO $1,091.1M above NI $825.7M, and the calmest vol on the top of the menu (0.287). Every test passes, including leverage_not_up and no_dilution.",
+      "concerns": "Latest 10-K is FY2025-12-31 (known since 2026-02-05), about 11 months old; normal until the FY2026 10-K in February. Its Technology label is fine."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 2,
+      "why": "GP 1.15 with gp_sector_pct 1.0, F8 of 9 computable, CFO $792.1M above NI $601.7M. Durable profitability on any sector basis.",
+      "concerns": "The Consumer Staples rank rests on a 'Wholesale-Groceries' SIC label for a restaurant franchisor, so judge it on absolute GP, not the in-sector percentile. Fails leverage_not_up."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 3,
+      "why": "gp_sector_pct 1.0 (GP 1.27), F8 of 9, CFO $295.3M is nearly double NI $155.9M, leverage not up and no dilution.",
+      "concerns": "vol_252d 0.412 is near the top of the calm half; fails current_ratio_improved."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 4,
+      "why": "F9 of 9, gp_sector_pct 0.95 (GP 0.54), CFO $416M well above NI $255M.",
+      "concerns": "vol_252d 0.419 is high for the menu. Industrials label for a home-warranty services business is loose (closer to Consumer Discretionary)."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 5,
+      "why": "F8, gp_sector_pct 0.940 (GP 0.79), CFO $1,181.8M above NI $1,059.5M, leverage not up, no dilution.",
+      "concerns": "Cash backing of earnings is thinner than the names above (CFO only modestly above NI). FY2025 data about 11 months old."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 6,
+      "why": "F9 of 9 on the freshest 10-K on the menu (FY2026-09-26, known since 2026-11-03), gp_sector_pct 0.892, CFO $145.1B above NI $132.2B, lowest vol on the menu (0.250).",
+      "concerns": "In-sector GP rank is lower than the top five; Technology sector exposure."
+    },
+    {
+      "symbol": "NYT",
+      "rank": 7,
+      "why": "F9 of 9, gp_sector_pct 0.833, CFO $584.5M is about 1.7x NI $344.0M.",
+      "concerns": "Lower in-sector GP rank than the names above."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 8,
+      "why": "F8, gp_sector_pct 0.938 (GP 0.93), CFO $1,978.5M above NI $1,527.7M, recent FY (2026-06-27).",
+      "concerns": "vol_252d 0.413; fails current_ratio_improved."
+    },
+    {
+      "symbol": "INCY",
+      "rank": 9,
+      "why": "F8 of 9, gp_sector_pct 0.903, CFO $1,413.5M above NI $1,286.7M, leverage not up, current ratio improved.",
+      "concerns": "Fails asset_turnover_improved; biotech label ('Commercial Physical & Biological Research') is fine for Health Care."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 10,
+      "why": "F8, gp_sector_pct 0.958 (GP 0.80), CFO $270.2M is about 2.5x NI $108.5M.",
+      "concerns": "Thin net margin (NI $108.5M on $1.96B revenue); vol 0.385. Next-best alternates: MSM (F9, gp_sector_pct 0.821, but its Consumer Discretionary label hides an industrial MRO distributor) and UGI (gp_sector_pct 1.0, fresh FY2026-09, F7)."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO $113.6M is barely over half of NI $204.2M (fails cfo_exceeds_net_income). Earnings are not backed by cash this year.",
+      "severity": "high"
+    },
+    {
+      "symbol": "ONC",
+      "flag": "Pre-computed flag: amended 10-K/10-Q filed in the last two years (possible restatement). Also fails no_dilution and leverage_not_up.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "Stale fundamentals: fy_end 2025-06-30, known since 2025-08-08. The FY2026 10-K (year ended 2026-06-30) should be out, so the screen is scoring CLX on data a full fiscal year old.",
+      "severity": "high"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "Acquisition target: EQT all-stock deal (8-K 1.01 filed 2026-10-26, per learning.json). The stock now trades on deal terms, not on its F7 fundamentals. Also fails leverage_not_up and gross_margin_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CART",
+      "flag": "Acquisition target: DoorDash agreed to buy Instacart at $65 (8-K 1.01, per learning.json 2026-10-29). Fundamentals no longer drive returns. The Industrials label is also wrong for a grocery-delivery platform.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "Accruals: CFO $755.4M slightly below NI $765.2M (fails cfo_exceeds_net_income).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "Accruals: CFO $1,633.4M slightly below NI $1,663.9M (fails cfo_exceeds_net_income).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable 8: no_dilution has no data and scored 0, so the F7 rests on 8 tests. Vol 0.437 is near the cutoff.",
+      "severity": "low"
+    },
+    {
+      "symbol": "WINA",
+      "flag": "GP 3.33 is driven by a tiny $24.9M asset base (franchisor), not comparable with operating retailers; fails no_dilution.",
+      "severity": "low"
+    },
+    {
+      "symbol": "DPZ",
+      "flag": "Sector label artifact: SIC 'Wholesale-Groceries' puts a restaurant franchisor in Consumer Staples, inflating its in-sector rank and any Staples exposure count.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Sector label: Industrials label for a financial-data business; same applies to MCO (labelled Industrials, credit ratings).",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Sector label: Consumer Discretionary label for an industrial MRO distributor; same for MSM. Treat both as Industrials.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Sector label: Technology label for a lighting and wiring equipment maker (closer to Industrials). HWM (Materials label, aerospace components) and LRN (Industrials label, education services) are similarly loose; CVS and GRDN (Staples labels) are closer to Health Care.",
+      "severity": "low"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "Aging fiscal year: fy_end 2025-11-28; FY2026 has closed and its 10-K is due shortly, so the scores are about to be replaced. Also fails leverage_not_up and current_ratio_improved.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "(none)",
+      "note": "holdings_not_on_menu is empty: every held name is still on the screen as of the 2026-12-08 menu, so no position is up for review on screen grounds today."
+    }
+  ]
+}

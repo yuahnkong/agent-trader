@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-07",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "MTCH",
+   "side": "sell",
+   "requested_usd": null,
+   "approved": true,
+   "reasons": [],
+   "notional": null,
+   "qty": "0.440068493",
+   "resized": false,
+   "order_id": "fc0c4d32-1ce8-45d4-930b-02c75b5f6259",
+   "client_order_id": "at-20261207True-MTCH-sell",
+   "order_status": "pending_new"
+  },
+  {
+   "symbol": "TPR",
+   "side": "sell",
+   "requested_usd": null,
+   "approved": true,
+   "reasons": [],
+   "notional": null,
+   "qty": "0.112377239",
+   "resized": false,
+   "order_id": "9eb155a4-6c64-4b21-8abf-68f25d090827",
+   "client_order_id": "at-20261207True-TPR-sell",
+   "order_status": "pending_new"
+  }
+ ]
+}

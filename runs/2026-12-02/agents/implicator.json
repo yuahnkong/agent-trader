@@ -1,0 +1,51 @@
+{
+  "summary": "If all five fill, the book goes from about 53.3% to about 56.7% invested ($614.77 equity; cash $287.39 to about $266.44, 43.3%). The only bond sleeve and a Staples name are swapped for about $85 of cyclical equity, so the beta-based 10% drop loss nearly doubles, from -$4.57 to about -$8.73 (0.74% to 1.42% of equity). Selling TLT also wash-blocks the last Treasury ETF while IEF and BND are still blocked, so if the regime filter flips off before about 12-13 (SPY is roughly 1% above its 200-day), GLD is the only buy the account could make. No position or bucket comes near the 15% cap, no crypto is involved, the tax cost is trivial (all short-term losses, none near long_term_on) and no proposal creates a wash sale. Learning file: no lesson names the Implicator and there are no graded Implicator calls. I used L3's bucket-versus-business check for the sector claims (DPZ and FAST labels).",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "Removes SAM (2.41% of equity, $14.84). The Consumer Staples bucket falls from 8.06% to 5.65%, all of it KR, which reports 12-03. Nothing else changes in the sector mix. SAM was the only other name in the KR Staples factor bet, so afterwards Staples exposure is one single-name position going into its print.",
+      "overlap": "Reduces overlap. SAM and KR were one Staples factor bet (L3); after the sale KR stands alone. SAM has no ETF overlap because no equity ETF is held.",
+      "tax": "FIFO is one lot: 0.068092 sh at $220.142, opened 2026-11-17 (15 days held). It is short-term, and long_term_on is 2027-11-18, about 11.5 months away, so the sale gives up no long-term timing. Realized result at the $214.09 mark is a short-term loss of about -$0.41 by lot arithmetic (0.068092 x -6.05). The packet's unrealized_pl is -$0.15 at a different mark, so the fill decides the exact figure; either way it is small.",
+      "wash_sale": "none. This is a full sale of the only lot, so no replacement shares remain and there was no other SAM buy within 30 days. Because the sale is at a loss, SAM becomes buy-blocked for 30 days (to about 2027-01-01).",
+      "summary": "Clean. It cuts the Staples stack to KR alone at 5.65%, removes a +$0.15 cushion in the stress test (SAM's negative beta, which its thesis calls an artifact), and has a trivial short-term loss with no tax timing cost."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "Removes TLT (8.00% of equity, $49.20), the largest position and the account's only bond holding. The Bonds bucket goes from 8.00% to 0%, and the non-equity part of the book becomes cash only (about 43.3%). The asset-class mix goes from stocks 45.3%, bond ETF 8.0% and cash 46.7% to stocks 56.7% and cash 43.3%, with no ETFs and no crypto. UGI (2.94%, beta 0.016) becomes the only rate-sensitive holding. DPZ (7.89%) becomes the largest position.",
+      "overlap": "TLT shared the rates factor with UGI, and both stored theses sized them together as one rates sleeve. The sale leaves UGI on its own. TLT has no equity overlap.",
+      "tax": "FIFO sells all three lots, all short-term and none near long_term_on: 0.309474 @ $80.75 (opened 11-20, long_term_on 2027-11-21), 0.123166 @ $81.11 (11-23, 2027-11-24) and 0.183481 @ $81.698 (11-24, 2027-11-25). At the $79.88 mark the losses are about -$0.27, -$0.15 and -$0.33, about -$0.75 in total (packet unrealized_pl -$0.77). These are short-term losses, so there is no long-term timing cost.",
+      "wash_sale": "none on the sale itself. It is a full sale, so the 11-20 to 11-24 buys are the shares being sold and not replacement shares. Consequence: TLT becomes buy-blocked for 30 days (to about 2027-01-01). IEF (blocked after the 11-13 loss sale, to about 12-13) and BND (blocked to about 12-16) are still blocked, so no Treasury ETF can be bought through the 12-09 FOMC. If SPY closes back under its 200-day (about 1% away), the regime filter allows only BND, GLD, IEF and TLT, and GLD (beta 0.789, -7.89 per $100 in the stress test, so not a low-beta sleeve) would be the only one available.",
+      "summary": "It is the largest single change to the book's risk profile. It removes the only non-equity holding and leaves no Treasury re-entry if the regime flips before mid-December. Tax cost is nil (small short-term losses). The beta-based stress test shows TLT at only -$0.58 and does not capture what TLT could add in a flight-to-quality drop or lose in a rates rise."
+    },
+    {
+      "proposal_id": "P3",
+      "concentration": "$30 is 4.88% of equity, under the $69.94 buy cap and the 15% limit. The Industrials bucket goes from 0% to 4.88%, and to 8.95% with P4. Stress figure: -3.73 per $100 (beta 0.373), the lowest of the three buys.",
+      "overlap": "No current holding is in Industrials by bucket. MSCI's SIC label is Industrials, but its bucket is Financials and its business is financial data, so this is not an overlap. TTEK shares the Industrials factor with P4 FAST through a different business (engineering services versus MRO distribution). The Proposer sized the two as one roughly 9% sleeve, and the arithmetic confirms 8.95%. No ETF overlap, because no equity ETF is held.",
+      "tax": "Buy; no tax event.",
+      "wash_sale": "none. There is no TTEK in recent_realized and TTEK is not in buy_blocked.",
+      "summary": "Fits. It opens a new bucket at the lowest beta of the three buys and is inside its cap. Treat it with FAST as one Industrials sleeve of about 9%."
+    },
+    {
+      "proposal_id": "P4",
+      "concentration": "$25 is 4.07% of equity, under the $92.22 buy cap. Together with TTEK, the Industrials bucket is 8.95%. Stress figure: -5.69 per $100 (beta 0.569).",
+      "overlap": "FAST's screen label is Consumer Discretionary, but its business is industrial MRO distribution. While it was held through 11-20 the PM filed it as Industrials by bucket (L3), and I count it there. Counted by label instead, it would lift Consumer Discretionary to about 16.8% with DPZ and TPR. That is the same label-stacking error L3 warns about, so the bucket reading is the right one, but the PM should check which bucket the packet assigns once FAST is held. MSM, the same MRO business, is not held. No ETF overlap.",
+      "tax": "Buy; no tax event. This re-buys a name sold 11-20 at a +$0.35 short-term gain, which has no tax consequence.",
+      "wash_sale": "none. The 11-20 FAST sale was a gain, so the 30-day rule does not apply, and FAST is not in buy_blocked.",
+      "summary": "Fits within its cap. It deepens the Industrials sleeve to about 9%, which is a single sector factor through two names. Book it under the Industrials bucket, not the Consumer Discretionary label."
+    },
+    {
+      "proposal_id": "P5",
+      "concentration": "$30 is 4.88% of equity, under the $58.68 buy cap. The Consumer Discretionary bucket goes from 7.89% (DPZ) to 12.77%. That becomes the largest bucket in the book, still under 15%, and it is single names only. Stress figure: -6.82 per $100 (beta 0.682), the highest of the three buys and second only to IDXX (-6.92) among post-trade holdings. TPR's vol is 0.414, the highest of the proposed names.",
+      "overlap": "DPZ is the only other Consumer Discretionary name by bucket. Its business (pizza franchising) is a different driver from TPR's handbags, and DPZ's beta is 0.089, so the shared bucket adds little common market risk. TPR is the most cyclical name in the book after the trades. No ETF overlap.",
+      "tax": "Buy; no tax event.",
+      "wash_sale": "none. There is no TPR in recent_realized and TPR is not in buy_blocked.",
+      "summary": "Acceptable within its cap, but it is the main driver of the higher stress loss (-$2.05 of the -$4.59 the three buys add). It also makes Consumer Discretionary the largest bucket at about 12.8%."
+    }
+  ],
+  "post_trade_exposure_note": "Buckets after all five fill (percent of $614.77 equity): Consumer Discretionary 12.77, Communication 9.08, Industrials 8.95, Health Care 6.58, Technology 6.36, Consumer Staples 5.65, Financials 4.34, Utilities 2.94, Bonds 0. Invested 56.67%, cash 43.33%. Largest single names: DPZ 7.89, VRSN 6.36, KR 5.65. No equity ETF and no crypto is held, so there is no stock/ETF or crypto-cap issue.",
+  "stress_10pct_drop": {
+    "before_usd": -4.57,
+    "after_usd": -8.73,
+    "workings": "Before is the packet's -4.57; the per-holding figures sum to -4.571. Removed: SAM 14.84 x +1.00/100 = +0.148 and TLT 49.20 x -1.18/100 = -0.581, a net +0.433 improvement. Added: TTEK 30 x -3.73/100 = -1.119, FAST 25 x -5.69/100 = -1.423 and TPR 30 x -6.82/100 = -2.046, a total of -4.588. After = -4.571 - 0.148 + 0.581 - 4.588 = -8.726. Caveat: both totals are flattered by KR's +$2.03 (beta -0.585, which KR's own thesis calls an artifact). Without it the after figure would be about -$10.76."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.4,
+  "summary": "The holiday-week bounce was broad, but it has not repaired the index. SPY is still 0.36% below its 200-day (728.32 vs 730.98), and Technology, its largest sector, sat out the rally (XLK 5d -0.34%, 21d -16.15%). The regime filter stays off. Lean defensive: hold the Treasury and Staples/Health Care tilts and do not chase the equal-weight bounce. Read this as low-conviction risk-off rather than neutral, because 32% realized vol makes a move of 1% or less over 5 sessions unlikely.",
+  "reasons": [
+    "Regime: SPY closed 728.32 against a 730.98 200-day (-0.36%, above_sma200 false), with 21d -5.70% and 63d -5.10%. The 5d +1.74% bounce has not reclaimed the line.",
+    "Leadership is missing. XLK fell 0.34% over 5 days while every other sector SPDR rose (XLB +5.52%, XLC +4.59%, XLV +3.80%), and it is -16.15% over 21 days and 6.55% below its 200-day. QQQ is -10.28% over 21 days and 4.65% below its 200-day. SPY cannot rise much while its heaviest sector stays flat.",
+    "The breadth bounce is real but shallow at the index level. RSP rose 3.19% over 5 days and sits 4.77% above its 200-day, and IWM rose 3.62%. But RSP's 21-day return is only +0.44%, and IWM is still 1.79% below its 200-day with 63d -7.18%.",
+    "Volatility has eased but is not calm. VIXY fell 6.16% over 5 days but is +26.15% over 21 days. SPY's 20-day realized vol is 32.4%, against 15.0% over 252 days, more than double. At that level a 5-session move inside +/-1% is the least likely outcome, so neutral is not the cautious choice here.",
+    "Credit has not confirmed the bounce. HYG rose only 0.10% over 5 days against SPY's +1.74%, is -0.75% over 21 days and sits 1.10% below its 200-day. LQD is 1.12% below its 200-day.",
+    "Risk appetite elsewhere stays weak. UUP is +2.27% over 21 days and 5.56% above its 200-day (a firm dollar), GLD is -10.47% over 21 days and 17.06% below its 200-day, and BTC/ETH are -19.81% and -22.14% over 21 days.",
+    "Long yields eased this week. TLT rose 1.14% and IEF 0.92% over 5 days, so the equity bounce had falling yields behind it. But TLT is still 1.56% below its 200-day and IEF 0.41% below, so the rate backdrop has only stopped getting worse.",
+    "My own graded record shaped the call. No Reviewer lesson names the Market Analyst, but my three risk-on calls made on bounces (11-10, 11-11, 11-16) all graded wrong (SPY -2.33%, -3.90%, -2.39%), and the never-change risk-off baseline is 54.5% against my 59.1%. I give a 5-day bounce that leaves SPY below its 200-day less weight than the trend evidence."
+  ],
+  "sector_tilts": {
+    "favor": ["Consumer Staples", "Health Care", "Real Estate"],
+    "avoid": ["Technology", "Energy", "Industrials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Not attractive to add, and the regime filter blocks equity buys anyway. VOO (-0.30% from its 200-day) and VTI (-0.21%) sit right on the line with 21d near -5.6%. QQQ is the weakest US sleeve (21d -10.28%, 4.65% below its 200-day). VXUS (-4.40%) and VWO (-6.78%) are both below their 200-days with 63d -8.97% and -10.86%, so international offers no shelter. VNQ is the only equity sleeve in an uptrend (21d +4.85%, 2.49% above its 200-day), which fits the Real Estate tilt once the filter allows equity again.",
+    "bonds_gold": "Treasuries are the defensive sleeve to prefer. TLT 5d +1.14% and 21d +0.77%, IEF 21d +1.24%, BND 21d +0.63%, and SHY is steady (21d +0.49%, 0.86% above its 200-day). All the longer funds are still slightly below their 200-days (TLT -1.56%, IEF -0.41%, BND -0.16%), so treat this as stabilising, not a confirmed uptrend. This week TLT rose with stocks rather than against them, so do not count on it as an equity hedge on every day. Avoid gold: GLD is -18.22% over 63 days, 17.06% below its 200-day, and still drifting (5d -0.23%) against a firm dollar.",
+    "crypto": "Avoid. BTC is 16.29% below its 200-day (21d -19.81%, 63d -29.02%) and ETH 21.22% below (21d -22.14%, 63d -38.43%), with 252-day vol of 44% and 61%. Neither joined the equity bounce in any way the packet shows."
+  },
+  "watch": [
+    "SPY closes back above its 200-day (about 731) with XLK's 5-day return turning positive: that would mean tech is joining the broad bounce, and I would move to risk-on.",
+    "RSP holding more than 4% above its 200-day while HYG's 5-day return turns clearly positive would confirm the breadth bounce through credit and argue for neutral or risk-on.",
+    "VIXY's 5-day return turning positive again, or HYG dropping below its current 1.10% discount to its 200-day, would confirm risk-off.",
+    "TLT and IEF falling while SPY falls (long yields rising into a selloff) would mean duration is no longer cushioning anything, which weakens the Treasury preference.",
+    "The 12-09 FOMC (date from news memory, with hikes reported as priced for December) falls outside this 5-session window, but positioning ahead of it can move yields within it."
+  ]
+}

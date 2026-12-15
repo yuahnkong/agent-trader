@@ -1,0 +1,18 @@
+{
+  "summary": "Selling all of FAST ($24.50, 3.95% of equity) has clean portfolio effects. It cuts the avoided Industrials bucket from 12.11% to about 8.16% (TTEK and FTDR remain), takes out the third-highest-beta holding (0.559) on FOMC day, and realizes a small short-term loss of about $0.49 with no wash-sale issue, since the whole 12-02 lot goes. The estimated 10% market-drop loss improves only from -$7.38 to about -$6.01, and cash rises to about 41.3% of equity. The book's stress figure also leans on KR's negative beta, which KR's own thesis calls an artifact. No Reviewer lesson names the Implicator and there are no graded Implicator calls, so no lesson shaped this check. L3 (use bucket, checked against the business) was applied as background.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "FAST goes from 3.95% of equity to 0. No position nears the 15% cap before or after. The largest stays DPZ at 8.04%, then VRSN 6.32% and KR 5.95%. By bucket, Industrials falls from 12.11% to about 8.16% (TTEK 4.95%, FTDR 3.21%). After the sale the largest bucket is Consumer Staples at 13.04%, but by business that is KR+WMT at about 10.72%, because CVS is Health Care by business (L3). Next come Communication 9.34%, Consumer Discretionary 8.04% (DPZ only) and Industrials 8.16%. Asset-class mix: all single stocks, with no equity ETFs, bond/gold ETFs or crypto held, so there is no ETF overlap and crypto is at 0% against its 5% cap. Invested drops from 62.67% to about 58.72%, and cash rises from $231.60 (37.33%) to about $256.10 (41.28%). The regime filter allows buys only in BND, GLD, IEF and TLT, and BND, IEF and TLT are wash-sale blocked, so the proceeds will sit as cash.",
+      "overlap": "It reduces overlap. FAST is in the Industrials bucket, which the Market Analyst now lists as avoid, and it is the only industrial MRO distributor held. TTEK (engineering services) and FTDR (home-service warranties, closer to consumer services by business) share the bucket but not FAST's business driver. One structural point: FAST and TTEK store the same XLI-vs-SPY 21-day clause. After the sale, TTEK (4.95%) carries that clause alone, so a future reversal trips only TTEK. The sale adds to no sector or theme the book already leans on.",
+      "tax": "FIFO: the only lot goes. That is 0.467103 sh at $53.50, opened 2026-12-02, held 7 days, short-term until 2027-12-03 (about a year away, so this is not a gain sold just before it turns long-term). At the $52.89 mark it is a short-term loss of about $0.49 (-1.96%). The earlier FAST round trip closed 11-20 at a +$0.35 short-term gain.",
+      "wash_sale": "none. The loss sale disposes of the entire 12-02 lot, so no replacement shares bought within the prior 30 days remain. The 11-20 FAST sale was a gain, so the 12-02 re-buy carried no disallowed loss. Risk only if FAST is re-bought before about 2027-01-08; the system will block that. TTEK and FTDR are not substantially identical.",
+      "summary": "Approve-consistent at the portfolio level. It trims an avoided bucket, lowers beta into FOMC and has no wash-sale or long-term-timing cost. The main side effect is more idle cash (about 41%)."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -7.38,
+    "after_usd": -6.01,
+    "note": "FAST $24.50 x -5.59 per $100 = -$1.37 removed. That is about -1.19% of equity before and -0.97% after. The packet figure includes KR at +6.00 per $100 (about +$2.21) from a -0.6 beta that KR's thesis calls a statistical artifact. Without that offset the loss would be about -$9.59 before and -$8.22 after, so the headline number understates the book's market risk."
+  }
+}

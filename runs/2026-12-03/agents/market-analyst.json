@@ -1,0 +1,33 @@
+{
+  "stance": "risk-on",
+  "confidence": 0.4,
+  "summary": "SPY has climbed back above its 200-day (738.86 vs 731.88, +0.95%) on a broad 5-day rally (SPY +2.79%, RSP +2.65%, IWM +3.68%) while VIXY collapsed 18.17%, so the evidence leans toward the bounce continuing over the next week. This is a low-conviction risk-on: realized vol is still twice normal (32.2% 20d vs 15.0% 252d), credit is lagging, long yields and the dollar are rising, and the 12-09 FOMC falls inside the grading window. Re-enter gradually through cyclical sectors and US core rather than all at once. Staples and Health Care come off my favored list, and duration is not hedging.",
+  "reasons": [
+    "Regime: SPY 738.86 is 0.95% above its 200-day of 731.88 (above_sma200 true), so the filter is on again after the 11-19 break. The cushion is thin, so one bad session could flip it.",
+    "Breadth confirms the bounce: over 5 days SPY +2.79%, RSP +2.65%, IWM +3.68% and QQQ +4.41%. RSP is 5.22% above its 200-day and down only 0.16% over 21 days, so the equal-weight market has held up better than the cap-weight index (SPY 21d -1.76%).",
+    "Fear is unwinding fast: VIXY fell 18.17% in 5 days and is down 1.03% over 21 days. A short-term drop that large is a vol crush and usually comes with follow-through, not an immediate reversal.",
+    "The rotation looks risk-on. Cyclicals led the 5-day move (XLC +5.86%, XLI +5.74%, XLE +5.28%, XLK +4.44%) while defensives fell (XLP -0.23%, XLV -0.48%).",
+    "A neutral call is unlikely to be right. With 20-day realized vol at 32.2%, roughly double the 252-day 15.0%, a 5-day SPY move inside +/-1% is the least likely outcome, so I am picking a direction.",
+    "Against the stance, rates: TLT fell 1.68% over 5 days and 1.97% over 21, and sits 2.85% below its 200-day. IEF is down 1.01% over 5 days. Long yields rose through the rally, with a hike priced for the 12-09 FOMC (news memory), which lands inside the 5-session window.",
+    "Against the stance, credit and the dollar: HYG rose only 0.38% over 5 days against SPY's 2.79%, and HYG is 0.93% below its 200-day. LQD fell 0.43% over 5 days. UUP is up 1.11% over 5 days and 3.45% over 21, and sits 6.24% above its 200-day, which tightens financial conditions.",
+    "Against the stance, the medium-term trend: SPY is down 3.2% over 63 days and QQQ 5.96%. QQQ is still 2.55% below its 200-day and XLK 4.47% below, so leadership has not returned to the index's heaviest sector.",
+    "Sector tilts: I favor Communication (21d +10.28%, 0.64% below its 200-day), Industrials (5d +5.74%, 21d +0.69%) and Consumer Discretionary (21d +2.71%, 63d +5.89%, 5.43% above its 200-day). I avoid Technology (21d -5.83%, 63d -10.53%, 4.47% below its 200-day), Materials (21d -3.93%) and Energy (21d -5.37%, so its 5-day +5.28% is a bounce rather than a trend). Change from 11-25: Staples and Health Care come off the favored list, though not onto the avoid list. Their trends are intact (XLP 8.57% and XLV 14.19% above their 200-days), but both lagged the bounce (5d -0.23% and -0.48%). Financials are neutral (5d +1.96%, 21d -0.61%).",
+    "Track record: my graded hit rate is 0.591 (13 of 22) against a 0.545 always-risk-off baseline. All three of my graded risk-on calls missed (11-10, 11-11, 11-16), and each came while SPY sat just above its 200-day in a downtrend. Those calls had no vol crush and no cyclical breadth behind them, which is why I still lean risk-on. I am holding confidence at 0.4 because the setup rhymes with those misses. No active lesson names the Market Analyst, so none shaped this call."
+  ],
+  "sector_tilts": {
+    "favor": ["Communication", "Industrials", "Consumer Discretionary"],
+    "avoid": ["Technology", "Materials", "Energy"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Prefer US core to international for new equity. VTI is 1.08% and VOO 0.97% above their 200-days; VXUS is 2.54% below (63d -6.83%) and VWO 5.06% below (63d -9.25%), with a rising dollar (UUP 21d +3.45%) working against both. QQQ (2.55% below its 200-day, vol 23.5%) is riskier than VTI/VOO until it gets back above that line. VNQ is steady but not leading: 21d +0.38%, 1.56% above its 200-day, vol 14.3%. Because the shared VOO/VTI 200-day line sits less than 1.1% away, a broad-ETF position is one bad close from its stop. Put adds into sectors or names with their own stops first.",
+    "bonds_gold": "Duration is not hedging: TLT fell 1.68% over 5 days while SPY rose 2.79%, and both TLT (21d -1.97%, 2.85% below its 200-day) and IEF (1.39% below) are in downtrends heading into the 12-09 FOMC. That is a rates-up, stocks-up week. For the stored TLT clauses, SPY's 5-day return is positive, so the relative test does not apply, and TLT is 2.85% under its 200-day against the 4% trend threshold. SHY is flat (5d -0.26%) and is the only bond sleeve that is not losing. Gold's 3.06% 5-day bounce sits inside a deep downtrend (21d -7.26%, 63d -16.73%, 16.43% below its 200-day, vol 29.8%), and a firm dollar weighs on it. I would not buy GLD as a hedge yet.",
+    "crypto": "Avoid. BTC is down 20.39% over 21 days and 29.56% over 63, and sits 17.46% below its 200-day. ETH is down 19.91% over 21 days and 38.72% over 63, and sits 21.35% below its 200-day. Neither joined the equity bounce, and vol of 43.8% and 59.8% gives no room to size in."
+  },
+  "watch": [
+    "SPY closing back below 731.88 (its 200-day) would turn me risk-off and switch the regime filter off again.",
+    "VIXY reversing its 18% drop, meaning a 5-day gain, would signal the vol crush has failed.",
+    "The 12-09 FOMC: a hawkish surprise, or TLT falling more than 4% below its 200-day, would undercut the rates-up, stocks-up rally.",
+    "HYG failing to follow equities, or turning negative on a 5-day basis, would mean credit is not confirming.",
+    "QQQ and XLK getting back above their 200-days would confirm the rally and lift confidence. Failing there while defensives lead again would favor risk-off."
+  ]
+}

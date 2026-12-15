@@ -1,0 +1,33 @@
+{
+  "summary": "There are no proposals, and the case that standing aside on buys was wrong is weak. The regime filter (SPY 0.36% under its 200-day), the BND/IEF wash-sale blocks, the Market Analyst's call to avoid GLD and TLT's self-set ~8% cap leave nothing reasonable to buy. Every figure the Proposer cites checks out against portfolio.json and market.json (XLP 21d +6.73% vs SPY -5.70%, TLT 8.11% and 6.5% above its stop, KR 5.86%, DPZ 7.92%). The softer spots are the implicit holds: TLT's stored role leans on a hedge claim that today's Market Analyst note qualifies, with the 12-09 FOMC entering the window on 12-02; KR goes into a confirmed 12-03 print with only a close-based stop; and SAM is held on a sector lead it has not itself shared. Given my 20-session record (2 right, 19 wrong), I rate the direction and timing objections minor and say so.",
+  "challenges": [
+    {
+      "proposal_id": "STAND-ASIDE",
+      "case_against": "The book is 46.6% invested with 53.4% cash ($330.38) on a week when SPY rose 1.74%, RSP 3.19% and IWM 3.62% over 5 days. SPY sits only 0.36% under its 200-day (728.32 vs 730.98), so one close above about 731 reopens equity buys. Today's file names no re-entry candidate for that close, so the next run would start from scratch. Candidates the inputs support: VRSN and CARG are held, but FTDR (F9, gp_sector_pct 0.954) and NYT (F9, beta 0.145) are clean, low-beta menu names, and VNQ is the only equity sleeve in an uptrend that fits the Real Estate tilt (wash-sale blocked until about 12-13). This case is weak, and here is why. The filter, not the Proposer, blocks equity buys. BND and IEF are wash-sale blocked. The Market Analyst says to avoid GLD (17.06% under its 200-day, 63d -18.22%). TLT is at its stated ~8% target, and the only new evidence for an add is a +1.14% week in which it rose with stocks, which L4 says not to count again. Standing aside on buys is close to forced. The gap is that the cash has no named plan for when the filter turns, which matters for exposure, not for direction.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "If the PM's 11-25 re-entry plan (menu names with their own stops at about 3-5% each, a broad ETF later sized as one position, per L9 evidence) is still in force and names candidates, the gap is covered and this objection falls away."
+    },
+    {
+      "proposal_id": "HOLD-TLT",
+      "case_against": "TLT is the largest position at 8.11% of equity, and its stored thesis says 'The Market Analyst (risk-off) calls Treasuries the one sleeve hedging.' Today's note says Treasuries are the defensive sleeve to prefer, but it also says 'This week TLT rose with stocks rather than against them, so do not count on it as an equity hedge on every day.' It calls the rate backdrop 'stabilising, not a confirmed uptrend', with TLT still 1.56% under its 200-day. Under L8, a same-day note that qualifies a position's role calls for restating the role, not keeping the old wording. Event risk is close: the 12-09 FOMC, with hikes reported as priced and the 10-year at about 5.15% (news memory), enters TLT's 5-day window on 12-02, two sessions out. The stored plan is to hold through it. On L10, the relative duration clause only tests days when SPY's 5-day return is negative. In a hawkish surprise where yields rise and stocks hold up, the only live guards are the 4% trend test (about 2.5% further down) and the $76.30 stop (6.5% down). For a long-duration fund, a single FOMC day can move half of that. I am not arguing TLT goes down; my rates record gives no edge on that. The objection is that the position's stored role is out of date and its largest event is unpriced in the text.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "TLT's thesis is restated through thesis_updates to say what the Market Analyst now says (a preferred defensive sleeve that does not hedge equities every day), with the FOMC plan stated against that role. Or a sale or trim was weighed before 12-02 and rejected with a reason."
+    },
+    {
+      "proposal_id": "HOLD-KR",
+      "case_against": "KR (5.86%) reports on the company-confirmed 12-03, three sessions out. Its guidance clause can only trip after the print, and its $61.50 stop is close-based, so it cannot stop a gap through it (the 11-11 WMT lesson under L7). Three price-target raises in two sessions (UBS $72, JPMorgan $72, Guggenheim $75) raise the bar going into the print, as the News Analyst says, and KR at $69.36 is already above its $67.06 blended cost. The Grubhub sounding-out is an open capital-allocation question that could come up on the call. A one-third trim would cut about $12 of print exposure while keeping the Staples tilt. The Proposer weighed this and declined because the PM rejected the same trim on 11-25 and those reasons still hold (half WMT's weight when WMT was trimmed, Staples still leads, XLP 21d +6.73% vs SPY -5.70%). That rebuttal is sound, and this case is weak. Nothing new has tripped, and the PT raises cut both ways. I raise it because the gap risk is real and unhedged, not because I expect KR to fall.",
+      "severity": "minor",
+      "about": "timing",
+      "what_would_change_my_mind": "A pre-print read (an 8-K 7.01 or a confirmed guidance reaffirmation) that narrows the event, or the PM stating the expected loss from a gap down to or through the stop and accepting it at 5.86% of equity."
+    },
+    {
+      "proposal_id": "HOLD-SAM",
+      "case_against": "SAM is held on one premise, the Staples sector lead (11-27 PM ruling), and that lead is strong: XLP 21d +6.73%, 5d +3.14%, 9.84% above its 200-day. SAM has not shared in it. It is at $218.15 against a $220.14 fill on 11-17 (-0.9%) while XLP rose, and it fell 5.0% on 11-20 while WMT and KR rose (L3 evidence). The stored thesis itself calls SAM 'mostly a single-name beer bet' with a negative beta it labels an artifact. The founder-CEO handover's 8-K 5.02 closed by expiry unread, so Koch's continuing role is unknown. The PM named SAM the first equity sell candidate on 11-25 because it adds little beyond KR. A clause that tests XLP against SPY cannot catch SAM lagging XLP, so the position can bleed relative to its own premise indefinitely without tripping. This is weak on new evidence: the Proposer is right that nothing has changed since the 11-27 ruling, and SAM is 8.5% above its $201 stop at 2.4% of equity.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "SAM's own return since 11-17 catching up with XLP's, or a filing or headline that settles Koch's continuing role and shows no guidance change."
+    }
+  ]
+}

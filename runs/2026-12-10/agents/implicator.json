@@ -1,0 +1,12 @@
+{
+  "summary": "No proposals today, so the portfolio is unchanged: 58.5% invested in 13 single stocks, 41.5% cash, no ETFs or crypto, largest name DPZ at 8.23% against the 15% cap. The beta-based 10% market-drop loss stays at $6.02 before and after. About $2.24 of offsets in that figure come from KR's -0.599 beta (+$2.12), which KR's own thesis calls an artifact, so the realistic loss is closer to the $8.26 the positive-beta names alone imply.",
+  "checks": [],
+  "portfolio_notes": {
+    "concentration": "Largest positions: DPZ 8.23% (above its stored ~8% single-stock target through price drift, well under the 15% cap), VRSN 6.25%, KR 5.71%. By bucket: Consumer Staples 12.78%, Communication 9.41%, Consumer Discretionary 8.23%, Industrials 8.23%, Health Care 6.54%, Technology 6.25%, Financials 4.23%, Utilities 2.86%. Asset classes: 100% of invested money is single stocks; equity ETFs, bond/gold ETFs and crypto are 0% (crypto room $30.90 unused, regime filter off).",
+    "overlap": "Staples bucket 12.78% includes CVS (2.34%), which by business is Health Care (L3 artifact, as its thesis says), so the WMT+KR Staples factor bet is about 10.4% and Health Care by business is about 8.9% (IDXX, INCY, CVS). DPZ's Staples SIC label is the known artifact; its bucket is Consumer Discretionary. No ETF is held, so no stock/ETF overlap. Industrials (TTEK, FTDR) and Communication (CARG, NYT) pairs are label overlaps with different drivers, as their theses say.",
+    "tax": "No sells proposed. Every lot is short-term; the earliest long_term_on dates are 2027-10-21 (DPZ, IDXX), so no position is near turning long-term. A DPZ trim to its ~8% target (about $1.40, as the Proposer notes) would realize a short-term gain of roughly $0.20.",
+    "wash_sale": "none: no buys proposed. Blocked for buys: VOO, VTI, IEF, BND, TLT, VNQ, MCO, EXEL, SAM, TPR, FAST. Of the regime-allowed buys (BND, GLD, IEF, TLT), only GLD is not wash-sale blocked.",
+    "stress": "Per-name losses in a 10% drop, from the packet's per-$100 figures: IDXX -$1.71, CARG -$1.41, FTDR -$1.20, MSCI -$1.11, TTEK -$1.09, INCY -$0.57, DPZ -$0.41, VRSN -$0.37, NYT -$0.34, UGI -$0.04; offsets KR +$2.12, CVS +$0.08, WMT +$0.05. Net -$6.02. KR, CVS and WMT theses all call their negative or zero betas artifacts, not hedges, so treat -$8.26 as the more honest figure."
+  },
+  "stress_10pct_drop": {"before_usd": -6.02, "after_usd": -6.02}
+}
