@@ -1,0 +1,692 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 144362056,
+   "created_at": "2026-12-15T13:02:09Z",
+   "headline": "Phillip Securities Downgrades Adobe to Reduce",
+   "summary": "Phillip Securities has downgraded Adobe from Hold to Reduce, setting a price target of $175.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/phillip-securities-downgrades-adobe-to-reduce-from-hold-price-target-175-ce7850dfd989fe22"
+  },
+  {
+   "id": 144362051,
+   "created_at": "2026-12-15T13:02:07Z",
+   "headline": "Apple Begins Mac Mini Final Assembly in Houston",
+   "summary": "Apple has commenced the final assembly of its Mac Mini computers at a new facility located in Houston.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-begins-mac-mini-final-assembly-at-houston-facility-ce7850ded080ff26"
+  },
+  {
+   "id": 144320743,
+   "created_at": "2026-12-15T11:31:31Z",
+   "headline": "Apple Launches Apple Intelligence in China with Alibaba Integration",
+   "summary": "Apple has officially launched its \"Apple Intelligence\" suite in China, featuring integration with Alibaba's Qwen large language model.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007611294/what-can-alibaba-gain-from-integrating-qwen-into-the-iphone"
+  },
+  {
+   "id": 144116282,
+   "created_at": "2026-12-14T22:31:49Z",
+   "headline": "Tom Houdek Departs BJ's Restaurants to Join Jack in the Box as CFO",
+   "summary": "Tom Houdek, the former Chief Financial Officer of BJ's Restaurants, Inc., has been appointed as the new Executive Vice President and Chief Financial Officer of Jack in the Box.",
+   "symbols": [
+    "BJRI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://retailtechinnovationhub.com/home/2026/12/14/jack-in-the-box-appoints-former-bjs-restaurants-and-yum-brands-executive-tom-houdek-as-cfo"
+  },
+  {
+   "id": 144116256,
+   "created_at": "2026-12-14T22:31:38Z",
+   "headline": "Apple Releases watchOS 27.3, iOS 27.3, and tvOS 27.3",
+   "summary": "Apple has officially rolled out the latest software updates, including watchOS 27.3, iOS 27.3, and tvOS 27.3, to the public.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/vtv1l4y/"
+  },
+  {
+   "id": 144116255,
+   "created_at": "2026-12-14T22:31:38Z",
+   "headline": "Apple Reportedly Planning Major MacBook Pro Update for 2027",
+   "summary": "Reports indicate Apple is preparing a significant MacBook Pro refresh for the second half of 2027, featuring new M7 chips and touchscreen PROLED XDR displays.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.nasdaq.com/articles/apple-plans-major-macbook-pro-revamp-m7-chips-touchscreen-displays-2027-reports"
+  },
+  {
+   "id": 144048677,
+   "created_at": "2026-12-14T21:31:38Z",
+   "headline": "Apple Delays Release of AI Features for Apple Watch",
+   "summary": "Apple has postponed the public release of two artificial intelligence-powered features for the Apple Watch, Siri Recap and Live Rewind, to address user feedback and privacy concerns.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-delays-two-ai-features-for-apple-watches-designed-to-listen-in-on-conversations-ce7850dedd8bf721"
+  },
+  {
+   "id": 143887974,
+   "created_at": "2026-12-14T19:03:28Z",
+   "headline": "WD-40 Company Declares Annual Dividend of $4.00 Per Share",
+   "summary": "WD-40 Company announced an annual dividend of $4.00 per share for 2026, representing an 8.11% increase compared to the previous year.",
+   "symbols": [
+    "WDFC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.at/nachrichten/aktien/nasdaq-composite-index-titel-wd-40-aktie-ueber-diese-dividende-koennen-sich-wd-40-aktionare-freuen-1036840996"
+  },
+  {
+   "id": 143886883,
+   "created_at": "2026-12-14T19:02:40Z",
+   "headline": "Goldman Sachs Adjusts Deckers Outdoor Price Target to $72 From $75",
+   "summary": "Goldman Sachs has revised its price target for Deckers Outdoor Corporation, lowering it from $75 to $72.",
+   "symbols": [
+    "DECK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-deckers-outdoor-price-target-to-72-from-75-ce7850dedb80f623"
+  },
+  {
+   "id": 143886839,
+   "created_at": "2026-12-14T19:02:16Z",
+   "headline": "The New York Times Announces New Personnel Appointments in Video and Technology",
+   "summary": "The New York Times has expanded its video and technology teams with the appointment of three new staff members in London and Seoul.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.editorandpublisher.com/stories/new-hires-and-a-new-role-on-video-at-the-new-york-times,264928"
+  },
+  {
+   "id": 143886832,
+   "created_at": "2026-12-14T19:02:12Z",
+   "headline": "Domino's Pizza Renews Partnership with ICIMS",
+   "summary": "Domino's Pizza has renewed its partnership with ICIMS to continue utilizing the company's talent acquisition and hiring platform.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/icims-expands-enterprise-customer-base-as-healthcare-food-service-and-automotive-leaders-choose-the-intelligent-hiring-platform-to-hire-faster-at-scale-302966099.html"
+  },
+  {
+   "id": 143886818,
+   "created_at": "2026-12-14T19:02:05Z",
+   "headline": "Autodesk and Globant Announce AI-Native Software Modernization Initiative",
+   "summary": "Autodesk collaborated with Globant to modernize its Assemble software solution using AI-native service units, resulting in significant engineering and cost efficiencies.",
+   "symbols": [
+    "ADSK"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1007541919/globant-demonstrates-the-impact-of-its-ai-pods-through-autodesk"
+  },
+  {
+   "id": 143886816,
+   "created_at": "2026-12-14T19:02:04Z",
+   "headline": "Oova Integrates Apple Health Data",
+   "summary": "Oova has expanded its hormone intelligence platform to include integration with Apple Health.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/oova-adds-apple-health-whoop-and-google-health-connect-data-to-its-hormone-intelligence-platform-302966061.html"
+  },
+  {
+   "id": 143886814,
+   "created_at": "2026-12-14T19:02:04Z",
+   "headline": "US Supreme Court Declines to Hear Apple-Masimo Patent Dispute",
+   "summary": "The US Supreme Court has declined to hear the patent dispute between Apple and Masimo, which previously led to an import ban on certain Apple Watch models.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/apple-watch-import-ban-case-turned-down-by-us-supreme-court-reuters-reports-ce7850deda8dfe20"
+  },
+  {
+   "id": 143723980,
+   "created_at": "2026-12-14T16:01:49Z",
+   "headline": "CVS Health Expands MinuteClinic Primary Care Services",
+   "summary": "CVS Health is expanding its primary care model through MinuteClinic, offering same- or next-day appointments and coordinated care teams to address primary care access challenges.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://finviz.com/news/433237/cvs-health-primary-care-reimagined"
+  },
+  {
+   "id": 143723975,
+   "created_at": "2026-12-14T16:01:40Z",
+   "headline": "Meta Integrates Adobe Tools into Muse AI Agent",
+   "summary": "Meta announced a major expansion of its Muse AI agent for small businesses, featuring new integrations with Adobe and other software platforms.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://middlegeorgiaceo.com/features/2026/12/how-georgia-small-businesses-are-putting-ai-work/"
+  },
+  {
+   "id": 143656131,
+   "created_at": "2026-12-14T14:32:56Z",
+   "headline": "Wells Fargo Adjusts Price Target on Domino's Pizza to $360 From $320",
+   "summary": "Wells Fargo has updated its price target for Domino's Pizza, Inc. to $360 from the previous $320.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-domino-s-pizza-to-360-from-320-ce7850ded88df524"
+  },
+  {
+   "id": 143656123,
+   "created_at": "2026-12-14T14:32:33Z",
+   "headline": "Evercore ISI Upgrades Clorox to Outperform",
+   "summary": "Evercore ISI has upgraded The Clorox Company to an 'Outperform' rating, setting a price target of $130.",
+   "symbols": [
+    "CLX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/evercore-isi-upgrades-clorox-to-outperform-130-price-target-ce7850ded980ff2c"
+  },
+  {
+   "id": 143655382,
+   "created_at": "2026-12-14T14:31:32Z",
+   "headline": "MISUMI Americas Appoints Former Fastenal Executive to Leadership Team",
+   "summary": "MISUMI Americas has appointed a former Fastenal Vice President of Manufacturing to its executive leadership team.",
+   "symbols": [
+    "FAST"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/misumi-americas-taps-industry-veterans-to-meet-rising-demand-for-automation-and-digital-manufacturing-302966387.html"
+  },
+  {
+   "id": 143655375,
+   "created_at": "2026-12-14T14:31:26Z",
+   "headline": "Walmart de M\u00e9xico Reports Holiday Season Consumer Trends and Omnichannel Growth",
+   "summary": "Walmart de M\u00e9xico y Centroam\u00e9rica highlights its omnichannel strategy and holiday shopping trends, noting significant growth in store-shipped orders.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/mx/comunicados-de-prensa/76-de-los-mexicanos-compara-precios-y-58-combina-canales-fisicos-y-digitales-durante-la-temporada--asi-walmart-de-mexico-acompana-a-las-familias-a-celebrar-302964924.html"
+  },
+  {
+   "id": 143610564,
+   "created_at": "2026-12-14T13:02:25Z",
+   "headline": "Moody's Confirms Nordea Bank Rating and Revises Outlook to Negative",
+   "summary": "Moody's has confirmed the credit ratings for Nordea Bank while simultaneously revising the outlook for the institution from stable to negative.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/moody-s-confirms-nordea-bank-s-rating-outlook-revised-to-negative-ce7850ded888f02d"
+  },
+  {
+   "id": 143600344,
+   "created_at": "2026-12-14T12:31:50Z",
+   "headline": "Citigroup Raises Apple Price Target to $400",
+   "summary": "Citigroup has increased its price target for Apple Inc. from $365 to $400 while maintaining a Buy rating.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citigroup-raises-apple-price-target-to-400-from-365-buy-rating-kept-ce7850ded98cf524"
+  },
+  {
+   "id": 143600329,
+   "created_at": "2026-12-14T12:31:41Z",
+   "headline": "Coach Drops Lawsuit Against Quince Over Handbag Designs",
+   "summary": "Tapestry's Coach brand has voluntarily dismissed its legal action against online retailer Quince regarding allegations of copying iconic handbag designs.",
+   "symbols": [
+    "TPR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://stockanalysis.com/private/quince/"
+  },
+  {
+   "id": 143600325,
+   "created_at": "2026-12-14T12:31:36Z",
+   "headline": "Domino's Pizza, Inc. Declares Dividend with Ex-Dividend Date of December 15, 2026",
+   "summary": "Domino's Pizza, Inc. has scheduled an ex-dividend date for December 15, 2026, with a dividend payment of $1.99 per share.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/post/1007471415/domino-s-pizza-to-go-ex-dividend-on-december-15th"
+  },
+  {
+   "id": 143587408,
+   "created_at": "2026-12-14T11:31:40Z",
+   "headline": "Apple Reportedly Planning Extensive 2027 Product Lineup",
+   "summary": "Apple is reportedly preparing its largest product release schedule for 2027, featuring six new iPhone models, smart glasses, and various other hardware updates.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.bigstocks.com/release/70991"
+  },
+  {
+   "id": 143587407,
+   "created_at": "2026-12-14T11:31:40Z",
+   "headline": "Moody's Upgrades Bank of Cyprus to A2",
+   "summary": "Moody's has upgraded the credit rating of Bank of Cyprus to A2, citing improvements in asset quality, capital adequacy, and profitability.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.euro2day.gr/news/enterprises/122/list.html"
+  },
+  {
+   "id": 143573010,
+   "created_at": "2026-12-14T10:01:49Z",
+   "headline": "BeOne Medicines Announces New Clinical Data at 68th ASH Annual Meeting",
+   "summary": "BeOne Medicines Ltd. presented new clinical data for its hematology portfolio, including long-term and real-world evidence for BRUKINSA (zanubrutinib), at the 68th American Society of Hematology (ASH) Annual Meeting.",
+   "symbols": [
+    "ONC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  },
+  {
+   "id": 143529748,
+   "created_at": "2026-12-14T02:02:23Z",
+   "headline": "Moody's Maintains Saudi Arabia's Aa3 Credit Rating",
+   "summary": "Moody's has affirmed Saudi Arabia's Aa3 credit rating with a stable outlook, highlighting the country's financial buffers.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://bigstocks.com/release/70173"
+  },
+  {
+   "id": 143529747,
+   "created_at": "2026-12-14T02:02:23Z",
+   "headline": "Moody's Maintains Commerzbank Ratings",
+   "summary": "Moody's has affirmed its ratings for Commerzbank, citing the bank's improved profitability and fundamental resilience.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/moody-s-maintains-commerzbank-ratings-on-improved-profitability-fundamental-resilience-ce7850d9da8afe25"
+  },
+  {
+   "id": 143529692,
+   "created_at": "2026-12-14T02:01:52Z",
+   "headline": "LG Electronics Receives UL Solutions AI Safety Certification for Industrial Robots",
+   "summary": "LG Electronics has become the first robot manufacturer to receive UL 3115 certification from UL Solutions for its industrial robot Visual Language Action (VLA) technology and associated development processes.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://biz.heraldcorp.com/article/10968119"
+  },
+  {
+   "id": 143529678,
+   "created_at": "2026-12-14T02:01:42Z",
+   "headline": "UK National Lottery Integrates Apple Pay",
+   "summary": "Allwyn UK has introduced Apple Pay as a payment method for the National Lottery for the first time in its history, recording significant transaction volume on the launch day.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://cdcgaming.com/brief/allwyn-offers-apple-pay-for-the-first-time-in-uk-national-lottery-history/"
+  },
+  {
+   "id": 143529676,
+   "created_at": "2026-12-14T02:01:42Z",
+   "headline": "Apple Expands Operations in Ireland",
+   "summary": "Apple is deepening its operational footprint in Ireland, a move that has prompted local policymakers to evaluate the long-term fiscal implications of increased reliance on major technology firms.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://stocknewslive.com/stock/aapl/"
+  },
+  {
+   "id": 143447502,
+   "created_at": "2026-12-13T20:01:34Z",
+   "headline": "BeOne Medicines Announces Positive Phase 3 MANGROVE Trial Results for BRUKINSA in Mantle Cell Lymphoma",
+   "summary": "BeOne Medicines presented primary analysis results from the Phase 3 MANGROVE trial, demonstrating that a chemotherapy-free regimen of BRUKINSA (zanubrutinib) plus rituximab significantly improved progression-free survival in treatment-na\u00efve mantle cell lymphoma patients compared to standard chemoimmunotherapy.",
+   "symbols": [
+    "ONC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom"
+  },
+  {
+   "id": 143280059,
+   "created_at": "2026-12-13T02:02:06Z",
+   "headline": "MSC Industrial Supply Co. To Webcast Review of Fiscal 2027 First Quarter Results",
+   "summary": "MSC Industrial Supply Co. has announced it will host a webcast to review its financial results for the first quarter of fiscal year 2027.",
+   "symbols": [
+    "MSM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.com/newsroom"
+  },
+  {
+   "id": 143279994,
+   "created_at": "2026-12-13T02:01:44Z",
+   "headline": "Incyte Announces New Clinical and Molecular Data for INCA033989 in Myelofibrosis",
+   "summary": "Incyte released new data demonstrating robust clinical and molecular activity for its investigational treatment INCA033989 in first-line myelofibrosis patients.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom"
+  },
+  {
+   "id": 143279981,
+   "created_at": "2026-12-13T02:01:24Z",
+   "headline": "Apple Reportedly Planning Four High-End iPhone 20 Models with Varied Screen Designs",
+   "summary": "Apple is reportedly developing four high-end iPhone 20 models for a 2027 release, featuring a mix of flat and quad-curved screen designs.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://beritawire.com/apple-dikabarkan-siapkan-empat-model-pro-untuk-iphone-20/"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 44
+  },
+  "ADBE": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-09",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-11",
+   "days_to_earnings": 86
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 72
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 23
+  },
+  "BBY": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-11",
+     "items": "5.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/bby-20261210.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 77
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 71
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 43
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 65
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 58
+  },
+  "CLX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-09",
+     "items": "5.02",
+     "url": "https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/clx4727341-8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 49
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 56
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 65
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 44
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 71
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 69
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 27
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 70
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 35
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 72
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 50
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 70
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 28
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 64
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 58
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 48
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 56
+  },
+  "KR": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-11",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926136547/kr-20261107x10q.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 79
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 42
+  },
+  "LRN": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-14",
+     "items": "5.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157408/000110465926136945/tm2631779d1_8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 42
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 64
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 49
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 43
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 22
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 49
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 50
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 72
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 51
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 36
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 70
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 55
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 51
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 43
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 51
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 65
+  },
+  "UNFI": {
+   "filings_7d": [
+    {
+     "form": "10-Q",
+     "filed": "2026-12-08",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000039/unfi-20261031.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-08",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000037/unfi-20261208.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 84
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 51
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 23
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 65
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
