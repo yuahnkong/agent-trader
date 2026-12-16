@@ -1,0 +1,31 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.55,
+  "summary": "SPY is 6.11% under its 200-day (688.57 vs 733.36) after falling 4.94% in 5 sessions and 8.72% in 21, and volatility is rising: VIXY is up 12.9% over 5 days and 20-day realized vol is 27.4%, against 15.4% over the past year. Treasuries are hedging this time (TLT +2.43% over 5 days, IEF +1.43%), the dollar is bid, and gold and crypto are falling with stocks. Keep risk small. The regime filter allows only defensive ETFs, and intermediate and long Treasuries are the one sleeve with a live trend; the main risk to this call is a sharp oversold bounce.",
+  "reasons": [
+    "Trend is down on every horizon: SPY ret_5d -4.94%, ret_21d -8.72%, ret_63d -8.46%, and 6.11% below the 200-day. QQQ is 8.6% below its 200-day and IWM 7.76% below.",
+    "Volatility is expanding: VIXY is +12.9% over 5d, +24.41% over 21d and +26.32% over 63d, even though the product decays. SPY 20-day realized vol is 0.274 vs 0.154 over 252 days. At that vol a 5-session move inside +/-1% is unlikely, so the call comes down to up or down, and momentum points down.",
+    "The selling is broad: all 11 sector SPDRs are negative over 5 days, from XLRE -1.27% to XLE -9.10%. RSP fell 4.75% over 5d, roughly in line with SPY's -4.94%.",
+    "Flight to quality: TLT +2.43% over 5d and +4.14% over 21d, IEF +1.43% and +2.71%, and LQD +0.81% over 5d. UUP is +1.04% over 5d and +2.58% over 21d, 6.8% above its 200-day.",
+    "There is a partial counterweight, and it is why confidence is only 0.55. High-yield credit is not breaking (HYG -0.18% over 5d, -0.61% over 21d, only 1.23% below its 200-day). Equal weight is still close to trend (RSP 0.91% below its 200-day, versus SPY at 6.11%). Five sessions of -4.94% also leave room for a reflex bounce.",
+    "Speculative assets are being liquidated: BTC is -25.96% over 21d and 36.27% under its 200-day, ETH -17.8% over 21d, and gold has no haven bid (GLD -1.59% over 5d, 14.24% under its 200-day).",
+    "Track record: my graded stance hit rate is 0.591 (13 of 22) against 0.545 for always risk-off. My three risk-on calls (11-10, 11-11, 11-16) all graded wrong in this decline and the risk-off calls graded right. That is not why I chose risk-off, which rests on the numbers above, but it is a reason not to lean early into a bounce call. No Reviewer lesson in learning.json applies to the Market Analyst."
+  ],
+  "sector_tilts": {
+    "favor": ["Communication", "Real Estate", "Consumer Staples"],
+    "avoid": ["Energy", "Technology", "Financials", "Materials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Unattractive. VOO (-6.08%), VTI (-5.84%), QQQ (-8.6%), VXUS (-7.74%) and VWO (-10.21%) are all below their 200-day, so the regime filter blocks them anyway. VNQ is the least damaged equity sleeve (21d -1.92%, 0.56% above its 200-day), and the equal-weight RSP is holding up better than the cap-weighted indexes. No case for international; VWO is the weakest.",
+    "bonds_gold": "Treasuries are the attractive defensive sleeve. TLT (+4.14% over 21d, 0.53% above its 200-day), IEF (+2.71%, 0.67% above) and BND (+1.76%, 0.54% above) are rallying while stocks fall, so duration is hedging now, unlike in mid-November. SHY is steady (+0.72% over 21d). Gold is risky: GLD is -4.59% over 21d and -13.43% over 63d, 14.24% under its 200-day with 30% vol, and it is falling with equities against a rising dollar.",
+    "crypto": "Avoid. BTC is -46.77% over 63d and 36.27% under its 200-day (vol 49%), and ETH is -44.75% over 63d and 32.72% under its 200-day (vol 62%). Both are in an orderly liquidation with no sign of a floor in the packet."
+  },
+  "watch": [
+    "HYG's 5-day return falling below about -1%, or HYG slipping further under its 200-day (now -1.23%). Credit joining the selloff would make risk-off more certain.",
+    "VIXY's 5-day return turning negative while SPY's 5-day turns positive. That would be the first sign the volatility spike is fading and would move me to neutral.",
+    "TLT's 5-day return turning negative on a down SPY week. That would mean bonds have stopped hedging, as they did after the November CPI print, which removes the one defensive sleeve with a trend.",
+    "RSP slipping further below its 200-day (now -0.91%). Breadth would then confirm the cap-weighted breakdown rather than diverge from it.",
+    "Communication (21d -0.63%) and Real Estate (21d -1.94%) holding up, against XLE (-12.32%) and XLK (-10.74%) continuing to lead lower. If the defensive sectors start leading lower too, the decline is broadening.",
+    "Data gap: news_memory in learning.json ends 11-25, so I have no record of the 12-09 FOMC outcome. This stance rests on prices alone."
+  ]
+}
