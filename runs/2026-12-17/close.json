@@ -1,0 +1,610 @@
+{
+ "date": "2026-12-17",
+ "equity": 607.69,
+ "day_pl": -0.13,
+ "drawdown": 0.0448,
+ "paused": false,
+ "notes": [],
+ "performance": {
+  "date": "2026-12-17",
+  "agent_equity": 607.69,
+  "shadow_value": 590.55,
+  "spy_value": 562.94,
+  "agent_return": 0.01282,
+  "shadow_return": -0.01576,
+  "spy_return": -0.06176,
+  "agent_invested_return": 0.012288,
+  "shadow_invested_return": -0.015695,
+  "agent_invested_pct": 0.5314,
+  "shadow_invested_pct": 0.8871,
+  "version": "6"
+ },
+ "version": "6",
+ "since_version": {
+  "version": "6",
+  "since": "2026-11-10",
+  "agent_return": -0.02386,
+  "shadow_return": -0.05933,
+  "spy_return": -0.04104,
+  "agent_invested_return": -0.0264,
+  "shadow_invested_return": -0.05777
+ },
+ "fills_today": [
+  {
+   "symbol": "WMT",
+   "side": "sell",
+   "qty": "0.234059158",
+   "price": "118.34",
+   "transaction_time": "2026-12-17T14:30:01.002877Z"
+  }
+ ],
+ "positions": [
+  {
+   "symbol": "CARG",
+   "qty": 0.955092963,
+   "market_value": 30.558199,
+   "weight": 0.05028583488291727,
+   "unrealized_pl": 0.578199,
+   "unrealized_plpc": 0.01929,
+   "change_today": 0.00424,
+   "stop": {
+    "stop_price": 28.25,
+    "stop_on": "CARG",
+    "mark": 31.995,
+    "pct_above_stop": 0.1326,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.475873015,
+     "cost": 31.5,
+     "opened": "2026-10-21"
+    },
+    {
+     "qty": 0.479219948,
+     "cost": 31.28,
+     "opened": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "symbol": "DPZ",
+   "qty": 0.137541063,
+   "market_value": 49.712842,
+   "weight": 0.08180625318830324,
+   "unrealized_pl": 6.169542,
+   "unrealized_plpc": 0.14169,
+   "change_today": -0.00171,
+   "stop": {
+    "stop_price": 335.0,
+    "stop_on": "DPZ",
+    "mark": 361.44,
+    "pct_above_stop": 0.0789,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.137541063,
+     "cost": 316.584,
+     "opened": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "symbol": "FTDR",
+   "qty": 0.210288239,
+   "market_value": 18.753505,
+   "weight": 0.03086031529233655,
+   "unrealized_pl": -1.236495,
+   "unrealized_plpc": -0.06186,
+   "change_today": 0.01827,
+   "stop": {
+    "stop_price": 85.55,
+    "stop_on": "FTDR",
+    "mark": 89.18,
+    "pct_above_stop": 0.0424,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.210288239,
+     "cost": 95.06,
+     "opened": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "symbol": "IDXX",
+   "qty": 0.035974523,
+   "market_value": 25.43039,
+   "weight": 0.04184763613026378,
+   "unrealized_pl": 5.43539,
+   "unrealized_plpc": 0.27184,
+   "change_today": 0.0112,
+   "stop": {
+    "stop_price": 640.0,
+    "stop_on": "IDXX",
+    "mark": 706.9,
+    "pct_above_stop": 0.1045,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.035974523,
+     "cost": 555.81,
+     "opened": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "symbol": "IEF",
+   "qty": 0.326368484,
+   "market_value": 29.761542,
+   "weight": 0.04897487534762789,
+   "unrealized_pl": -0.228458,
+   "unrealized_plpc": -0.00762,
+   "change_today": -0.00654,
+   "stop": {
+    "stop_price": 89.0,
+    "stop_on": "IEF",
+    "mark": 91.16,
+    "pct_above_stop": 0.0243,
+    "status": "near"
+   },
+   "lots": [
+    {
+     "qty": 0.326368484,
+     "cost": 91.89,
+     "opened": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "symbol": "INCY",
+   "qty": 0.12557594,
+   "market_value": 14.863168,
+   "weight": 0.024458470601787092,
+   "unrealized_pl": -0.126832,
+   "unrealized_plpc": -0.00846,
+   "change_today": 0.01789,
+   "stop": {
+    "stop_price": 110.0,
+    "stop_on": "INCY",
+    "mark": 118.36,
+    "pct_above_stop": 0.076,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.12557594,
+     "cost": 119.37,
+     "opened": "2026-11-11"
+    }
+   ]
+  },
+  {
+   "symbol": "KR",
+   "qty": 0.521646121,
+   "market_value": 35.148516,
+   "weight": 0.057839549770442165,
+   "unrealized_pl": 0.168516,
+   "unrealized_plpc": 0.00482,
+   "change_today": 0.00045,
+   "stop": {
+    "stop_price": 61.5,
+    "stop_on": "KR",
+    "mark": 67.38,
+    "pct_above_stop": 0.0956,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.308107274,
+     "cost": 64.88,
+     "opened": "2026-10-22"
+    },
+    {
+     "qty": 0.213538847,
+     "cost": 70.198,
+     "opened": "2026-11-13"
+    }
+   ]
+  },
+  {
+   "symbol": "MSCI",
+   "qty": 0.041295546,
+   "market_value": 26.037255,
+   "weight": 0.04284627853017162,
+   "unrealized_pl": 1.047255,
+   "unrealized_plpc": 0.04191,
+   "change_today": -0.00291,
+   "stop": {
+    "stop_price": 556.75,
+    "stop_on": "MSCI",
+    "mark": 630.51,
+    "pct_above_stop": 0.1325,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.041295546,
+     "cost": 605.15,
+     "opened": "2026-10-22"
+    }
+   ]
+  },
+  {
+   "symbol": "NYT",
+   "qty": 0.352717007,
+   "market_value": 26.235091,
+   "weight": 0.043171832677845606,
+   "unrealized_pl": 1.245091,
+   "unrealized_plpc": 0.04982,
+   "change_today": -0.0004,
+   "stop": {
+    "stop_price": 65.25,
+    "stop_on": "NYT",
+    "mark": 74.38,
+    "pct_above_stop": 0.1399,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.352717007,
+     "cost": 70.85,
+     "opened": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "symbol": "TTEK",
+   "qty": 0.814945652,
+   "market_value": 28.017832,
+   "weight": 0.0461054682486136,
+   "unrealized_pl": -1.972168,
+   "unrealized_plpc": -0.06576,
+   "change_today": -0.0029,
+   "stop": {
+    "stop_price": 33.5,
+    "stop_on": "TTEK",
+    "mark": 34.38,
+    "pct_above_stop": 0.0263,
+    "status": "near"
+   },
+   "lots": [
+    {
+     "qty": 0.814945652,
+     "cost": 36.8,
+     "opened": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "symbol": "VRSN",
+   "qty": 0.118476428,
+   "market_value": 38.378069,
+   "weight": 0.06315402425578831,
+   "unrealized_pl": 3.398069,
+   "unrealized_plpc": 0.09714,
+   "change_today": -0.01159,
+   "stop": {
+    "stop_price": 278.0,
+    "stop_on": "VRSN",
+    "mark": 323.93,
+    "pct_above_stop": 0.1652,
+    "status": "ok"
+   },
+   "lots": [
+    {
+     "qty": 0.085514834,
+     "cost": 292.23,
+     "opened": "2026-10-23"
+    },
+    {
+     "qty": 0.032961594,
+     "cost": 303.08,
+     "opened": "2026-10-26"
+    }
+   ]
+  }
+ ],
+ "todays_decisions": [
+  {
+   "market_stance": "risk-off",
+   "reasoning": "I agree with the Market Analyst's risk-off call. SPY is 5.09% under its 200-day and still falling (5d -3.95%), all eleven sectors are down on the week, and the regime filter blocks every buy except bond and gold ETFs. I approve the one proposal, P1, to sell all of WMT. Its pre-set stop shows TRIPPED in the stop block (mark $119.43 against the $119.50 stop). The Skeptic is right that the breach is tiny and that WMT's beta of about zero could let it beat SPY in this selloff. But this book has worked to stop overriding pre-committed stops after the fact. Python's stop block is the agreed measure, and the Market Analyst says Staples is no longer sheltering (XLP 5d -4.02%, about the same as SPY's -3.95%). Under L10 I weighed a half sale and rejected it. A price stop firing is the clause working as intended, not against its intent, and a half position would keep a stop that has already tripped and has no new basis to re-anchor it. I accept the churn point: this is WMT's third round trip since 11-13, and the 30-day wash-sale block (to about 01-16) is the price. L7 holdings check, using the stop blocks and same-day Market Analyst figures: no other stop is tripped. FTDR (+2.4%) and TTEK (+2.9%) are NEAR. TTEK's XLI-vs-SPY clause is unmet (XLI 21d -3.34% vs SPY -5.92%), though the Skeptic is right that it is narrowing (XLI 5d -5.02% vs SPY -3.95%). IEF's duration clause is unmet (IEF 5d +0.58% while SPY fell). KR's cyber clause is unconfirmed, and the 10-Q filed 12-11 shows no guidance cut. DPZ is at 8.2%, inside its 8-9% band, so no trim is owed (L8). The Skeptic raised FTDR's and TTEK's weakness. Neither stored clause is met, both holds rest on quality with their stops as the exit, and I can't originate sales, so they stay held. If either clause trips, the Proposer owes a same-run sale. Under L8, the avoid listings for Technology, Financials and Industrials don't contradict VRSN's, MSCI's or TTEK's stored roles, because each rests on quality and low beta. Under L3, Consumer Staples falls to KR alone (about 5.7%), and I restate KR's thesis now so it no longer refers to WMT as held (L6). Under L2, dates come from the News Analyst's filings check: no holding reports within 5 sessions, and WMT's 2027-02-18 date is an unverified file estimate. The News Analyst's list of current holdings is stale, but its per-symbol checks cover every name held. Under L4 I agree with the Proposer that the IEF staged add should wait for a down-SPY week that doesn't overlap the one already counted. Cash of about 47% after the sale is idle because of the regime filter, not by choice, and it is not a reason to keep any invalidated position. No holdings review is due today.",
+   "trades": [
+    {
+     "proposal_id": "P1",
+     "symbol": "WMT",
+     "side": "sell",
+     "notional_usd": null,
+     "fraction": 1.0,
+     "thesis": "WMT's pre-set price stop tripped: the stop block shows TRIPPED at a $119.43 mark against the $119.50 stop (6.7% under the $128.13 fill of 12-04). The stop is honored. The XLP-vs-SPY clause is not met (XLP 21d -5.27% vs SPY -5.92%), so the sale rests on the price stop, plus the Market Analyst's note that Staples is no longer sheltering in an accelerating selloff. A half sale was weighed and rejected (L10): the stop fired as intended, and a remnant would have no new basis for a stop. Short-term loss of about $2.26. No wash sale on exit; WMT is buy-blocked about 30 days afterwards. Staples falls to KR alone (about 5.7% of equity).",
+     "invalidation": "The sale is wrong if WMT closes back above the $128.13 fill of 12-04 within 20 sessions, or WMT beats SPY over the next 20 sessions.",
+     "stop_price": null,
+     "stop_on": null
+    }
+   ],
+   "rejected": [],
+   "thesis_updates": [
+    {
+     "symbol": "KR",
+     "invalidation": "KR closes at or below $61.50 (about 8.3% under the $67.06 blended average cost), or the 10-17 grocery-chain cyber incident is confirmed to be Kroger, or an 8-K reports a guidance cut or a negative follow-up.",
+     "stop_price": 61.5,
+     "stop_on": null,
+     "thesis": "Held on quality: F-score 7 (fails roa_improved and current_ratio_improved), gp_sector_pct 0.887, CFO $7.31B against net income $1.02B (largely a grocer's depreciation on a thin margin). Staples has moved on and off the Market Analyst's favored list, and the case does not rest on that tilt; on 12-17 he says Staples is no longer sheltering. WMT was sold on its price stop on 12-17, so KR is now the whole Staples bucket at its current size, and it gets no add to replace WMT. Its negative beta is a statistical artifact, not a hedge. The Q3 report on 12-03 (8-K 2.02) beat on adjusted EPS and revenue, raised the full-year adjusted EPS outlook and added a $2B buyback. The 10-Q was filed 12-11. Next earnings about 2027-03-04 (file estimate). Insider sales of about $12.16M (12-08) and $0.45M (12-07) are sentiment, not 8-K events. The Department of Labor's 12-11 suspension of Kroger's labor-certification processing is regulatory and headline risk. The inputs show no fine, charge or 8-K, so it is not a stored clause. The baby-food report, the Grubhub sounding-out and the 12-02 China-market release have produced no recall, bid, 8-K or second source. No adds. Own stop (L9).",
+     "why": "The stored thesis described WMT as a held partner in one Staples factor bet. With WMT sold today, that text would go stale (L6, L3), as SAM's 'joins WMT and KR' line did in November."
+    }
+   ]
+  }
+ ],
+ "theses": {
+  "DPZ": {
+   "thesis": "High-quality, cash-backed franchisor (F-score 8/9, CFO $792M vs net income $602M, gross profitability 1.15) with a 252-day beta of about 0.08, held as a low-beta quality offset, not as a call to beat SPY in a rebound. Its top-of-sector rank is partly an artifact of the wholesale-groceries SIC mislabel. Its bucket is Consumer Discretionary; sector-list changes, including that sector's place on the avoid list, do not alter the case and are not a reason to add. It fails leverage_not_up. It was trimmed by a third on 11-27 for concentration. The single-stock target is about 8% of equity, with a tolerance band to about 9%. A trim proposal is owed if it exceeds about 9% of equity; drift inside the band is not a reason to trade. No adds. The only lot opened 2026-10-20 and is short-term until 2027-10-21, so there is no tax reason to hold. Sentiment items, not 8-K events: EVP stock sale (11-23), BNP Paribas Underperform with a $295 PT (11-24), JPM PT raise to $360 (12-01). Next earnings 2027-02-22 (file estimate).",
+   "invalidation": "DPZ closes at or below $335 (about 5.8% above the $316.58 fill), or a fundamentals screen drops it from the menu or shows CFO below net income, or a confirmed guidance cut.",
+   "stop_price": 335.0,
+   "stop_on": "DPZ",
+   "bought": "2026-10-20",
+   "updated": "2026-12-10",
+   "update_why": "The Skeptic asked for a tolerance band so that price drift over the ~8% target does not create a token trim each run. The band is stored so tomorrow's Proposer has a checkable trigger (L8)."
+  },
+  "IDXX": {
+   "thesis": "Quality Health Care name (F-score 8/9, gp_sector_pct 0.942, CFO $1,181.8M vs net income $1,059.5M, no added leverage or dilution). The 11-02 print beat and raised guidance; next earnings 2027-02-01 (file estimate). Health Care has moved on and off the Market Analyst's favored list. The case rests on quality and the beat-and-raise, not the tilt, and no tilt change is a reason to add. Half the position was sold on 11-23 for its beta (0.67, the highest of the single stocks); no adds. It shares the Health Care bucket with INCY and, by business, CVS. Executive stock sales after the post-earnings run (reported before 11-23) and Barclays' Equalweight downgrade ($800 PT, 12-07) are sentiment, not 8-K events. The 8-K 8.01/9.01 filed 12-03 was never identified by a headline or the filing text. It is not a 2.02, 4.01, 4.02 or 5.02, and it closed by expiry, unread, on 12-10.",
+   "invalidation": "IDXX closes at or below $640 (about 15% above the $555.81 fill), or a guidance cut or negative 8-K follow-up.",
+   "stop_price": 640.0,
+   "stop_on": "IDXX",
+   "bought": "2026-10-20",
+   "updated": "2026-12-10",
+   "update_why": "L2/L6: the 12-03 8-K 8.01 open item ages out of the window today, so the stored text records it as closed by expiry rather than leaving a stale 'open item'."
+  },
+  "CARG": {
+   "thesis": "Quality name near the top of the fundamentals screen (gp_sector_pct 1.0, CFO about 1.9x net income, beta about 0.5). The 11-05 print beat (adj EPS $0.70 vs $0.66), raised the FY26 EPS guide and added a $250M buyback, though the Q4 sales guide midpoint sat slightly below the estimate. Its bucket is Communication. The case rests on quality and low beta, not a sector role, so changes in the Market Analyst's sector lists do not alter it. Next earnings 2027-02-18.",
+   "invalidation": "Combined position closes at or below $28.25 (10% under the $31.39 average fill), or a guidance cut or negative 8-K follow-up.",
+   "stop_price": 28.25,
+   "stop_on": "CARG",
+   "bought": "2026-10-21",
+   "updated": "2026-11-30",
+   "update_why": "Stale text: the stored thesis said Communication is on the Market Analyst's avoid list, but the 11-30 avoid list is Technology, Energy and Industrials. The dated sector claim is removed. The stop and clauses are unchanged."
+  },
+  "KR": {
+   "thesis": "Held on quality: F-score 7 (fails roa_improved and current_ratio_improved), gp_sector_pct 0.887, CFO $7.31B against net income $1.02B (largely a grocer's depreciation on a thin margin). Staples has moved on and off the Market Analyst's favored list, and the case does not rest on that tilt; on 12-17 he says Staples is no longer sheltering. WMT was sold on its price stop on 12-17, so KR is now the whole Staples bucket at its current size, and it gets no add to replace WMT. Its negative beta is a statistical artifact, not a hedge. The Q3 report on 12-03 (8-K 2.02) beat on adjusted EPS and revenue, raised the full-year adjusted EPS outlook and added a $2B buyback. The 10-Q was filed 12-11. Next earnings about 2027-03-04 (file estimate). Insider sales of about $12.16M (12-08) and $0.45M (12-07) are sentiment, not 8-K events. The Department of Labor's 12-11 suspension of Kroger's labor-certification processing is regulatory and headline risk. The inputs show no fine, charge or 8-K, so it is not a stored clause. The baby-food report, the Grubhub sounding-out and the 12-02 China-market release have produced no recall, bid, 8-K or second source. No adds. Own stop (L9).",
+   "invalidation": "KR closes at or below $61.50 (about 8.3% under the $67.06 blended average cost), or the 10-17 grocery-chain cyber incident is confirmed to be Kroger, or an 8-K reports a guidance cut or a negative follow-up.",
+   "stop_price": 61.5,
+   "stop_on": "KR",
+   "bought": "2026-10-22",
+   "updated": "2026-12-17",
+   "update_why": "The stored thesis described WMT as a held partner in one Staples factor bet. With WMT sold today, that text would go stale (L6, L3), as SAM's 'joins WMT and KR' line did in November."
+  },
+  "MSCI": {
+   "thesis": "Clean Q3 beat with the earnings event passed, F-score 8, CFO $1.59B against net income $1.20B, beta about 0.37. It is a financial-data business in the Financials bucket (SIC label Industrials). After the 11-19 MCO sale it is the account's only financial-data name; it fails leverage_not_up. The case rests on quality and low beta, not a sector tilt. Next earnings 2027-01-27.",
+   "invalidation": "MSCI closes at or below $556.75 (8% under the $605.15 fill), or a guidance cut or negative 8-K follow-up.",
+   "stop_price": 556.75,
+   "stop_on": "MSCI",
+   "bought": "2026-10-22",
+   "updated": "2026-11-19",
+   "update_why": "This removes the conditional MCO-sleeve text now that MCO is being sold."
+  },
+  "VRSN": {
+   "thesis": "Quality name: 9/9 F-score, gp_sector_pct 0.993, CFO $1,091M above net income $826M, vol among the calmest on the menu. Q3 was reported on 10-22 and the next estimate is 2027-02-04. Beta is about 0.1, so it adds almost no market risk. Technology is on the Market Analyst's avoid list, but the case rests on quality and near-zero beta, not a sector role. Insider sales on 11-19 and 11-25 (Form 4) are sentiment, not 8-K events. The fundamentals data predates the Q3 print.",
+   "invalidation": "VRSN closes at or below $278 (about 5.8% under the $295.25 average fill), or an 8-K reports a guidance cut or a negative follow-up.",
+   "stop_price": 278.0,
+   "stop_on": "VRSN",
+   "bought": "2026-10-23",
+   "updated": "2026-11-27",
+   "update_why": "Fundamentals review open item (L6): the old clause pointed to a guidance raise the thesis no longer states, and 'top-ranked' was a rank claim that can go stale."
+  },
+  "INCY": {
+   "thesis": "Quality Health Care name: F8, gp_sector_pct 0.906, CFO $1,413.5M against net income $1,286.7M, beta about 0.43. Reported 10-29; next earnings 2027-02-09. Health Care has moved on and off the Market Analyst's favored list; the case rests on quality and low beta, not the tilt, and no tilt change is a reason to add. It overlaps IDXX in the Health Care bucket. On 11-13 (8-K 8.01) Incyte dropped the planned Phase 3 MAESTRA-3 study and kept guidance: a pipeline setback, not a tripped clause. Insider sales on 11-17 and 11-18 are sentiment only. No adds. Single-name biotech risk is larger than beta suggests.",
+   "invalidation": "INCY closes at or below $110.00 (about 7.9% under the $119.37 fill), or an 8-K reports a guidance cut or a failed pivotal trial.",
+   "stop_price": 110.0,
+   "stop_on": "INCY",
+   "bought": "2026-11-11",
+   "updated": "2026-12-02",
+   "update_why": "Removes the stale 'restored it on 11-25' line; Health Care was dropped from the favored list again on 12-02."
+  },
+  "NYT": {
+   "thesis": "A subscription publisher on the menu with a clean F-score of 9, gp_sector_pct 0.833 within Communication, CFO $584M against net income $344M, no added leverage or dilution, vol 0.33 and a 252-day beta of about 0.14. Its fundamentals are FY2025 and predate the 2026 quarters. The case rests on quality and low beta, not a sector tilt; Communication's moves on and off the Market Analyst's favored list do not change it and are not a reason to add. Overlap (L3): it shares the Communication bucket with CARG, a label overlap rather than a shared business driver (news subscriptions vs a car-listings marketplace). No adds planned. Next earnings 2027-02-03 (News Analyst, from filings).",
+   "invalidation": "NYT closes at or below $65.25 (about 7.9% under the $70.85 fill of 12-01), or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops NYT from the menu.",
+   "stop_price": 65.25,
+   "stop_on": "NYT",
+   "bought": "2026-12-01",
+   "updated": "2026-12-02",
+   "update_why": "Restates the stop from the $70.85 fill as the 12-01 text required (L6), and removes the 'neither favored nor avoided' sector line, which is stale now that Communication is favored."
+  },
+  "TTEK": {
+   "thesis": "TTEK is an engineering-services firm whose Industrials label fits the business. It was bought 12-02 when Industrials was a Market Analyst favored sector. On 12-09 he lists Industrials under avoid because XLI is under its 200-day, while XLI still leads SPY over 5, 21 and 63 days in his figures. The hold rests on quality, low beta and the stored relative clause (XLI's 21-day return above SPY's), not on a tilt, and the avoid listing rules out adds. On the menu: gp_sector_pct 0.995, F7 (fails leverage_not_up and asset_turnover_improved), CFO $523M against net income $441M, FY ended 2026-09-27. Beta about 0.36, vol 0.347. Reported 11-11 (8-K 2.02); next earnings 2027-01-27. The pitt&sherry bolt-on (12-01) is small, the NASA BPA (12-03) is a shared ceiling and not guaranteed revenue, and the $141M EPA contract (12-08) is a modest positive. Overlap (L3): after the 12-09 FAST sale it shares the Industrials bucket only with FTDR, which is consumer home services by business. It is the only holding that stores the XLI-vs-SPY clause. If that clause trips, the Proposer proposes its sale in the same run. No adds. Own stop (L9).",
+   "invalidation": "TTEK closes at or below $33.50 (about 9.0% under the $36.80 fill of 12-02), or the Market Analyst's figures show XLI's 21-day return below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops TTEK from the menu.",
+   "stop_price": 33.5,
+   "stop_on": "TTEK",
+   "bought": "2026-12-02",
+   "updated": "2026-12-09",
+   "update_why": "The stored text said Industrials was on neither list and described the FAST pairing. Both are stale after the 12-09 avoid call and the FAST sale (L6, L8)."
+  },
+  "FTDR": {
+   "thesis": "Frontdoor (home-service warranties) is held on quality: F9 with all nine tests computable, gp_sector_pct about 0.95, CFO $416M against net income $255M, no flags, fundamentals FY2025. Its SIC label and bucket are Industrials, which the Market Analyst lists under avoid on 12-09. Its business is closer to consumer services than to the industrial cycle. No sector clause is stored, so the case rests on quality, not a tilt, and the avoid call rules out adds. Its beta of 0.60 is its weak point. Vol 0.419 sits near the screen cutoff, so the stop is 10% out. Next earnings 2027-02-25 (from filings). The 11-12 8-K 5.02 aged out unread, so the officer change is unknown. Overlap (L3): after the 12-09 FAST sale it shares the Industrials bucket only with TTEK, which has a different driver. Target about 3% of equity, reached; no adds. Own stop (L9).",
+   "invalidation": "FTDR closes at or below $85.55 (10% under the $95.06 fill of 12-03), or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops FTDR from the menu.",
+   "stop_price": 85.55,
+   "stop_on": "FTDR",
+   "bought": "2026-12-03",
+   "updated": "2026-12-09",
+   "update_why": "The stored text dated the sector view to 12-04 and named FAST as an overlap. Both are stale after the 12-09 avoid call and the FAST sale (L6, L8)."
+  },
+  "IEF": {
+   "thesis": "7-10 year Treasuries, bought under the regime filter, which allows only bond and gold ETFs. On 12-14 the Market Analyst prefers Treasuries and says duration is hedging again: IEF and TLT rose during the FOMC week while SPY fell. He says to avoid gold, and TLT and BND are wash-sale blocked. This follows his explicit preference and is not a diversification-only token (L4). The duration sleeve was fully exited on 12-02 (TLT sold at a loss, reason not in today's inputs), so this rebuilds it on one week of evidence and is staged. Target about 7.5% of equity. This first ticket is about two-thirds of it. The rest is added only if a later run shows a second down-SPY week with IEF's 5-day return positive. Today's week is already counted and is not grounds for the add. No bond ETF is held. By rate factor it overlaps UGI, the levered rate-sensitive utility, which fell this week while IEF rose (L3). Own stop, not shared (L9). ETF, so no earnings date. Beta about 0.04. It loses little in a beta stress test but can fall with stocks in a rates-driven selloff, as in November.",
+   "invalidation": "IEF closes at or below $89.00 (about 3.1% under the $91.89 fill of 12-14), or, at a run where SPY's 5-day return is negative, the Market Analyst's figures show IEF's 5-day return also negative (duration falling with stocks).",
+   "stop_price": 89.0,
+   "stop_on": "IEF",
+   "bought": "2026-12-14",
+   "updated": "2026-12-15",
+   "update_why": "L6: the 12-14 stop was measured from the $91.73 reference close and marked for restatement from the actual fill. It filled at $91.89, so $89.00 is about 3.1% under the fill. The level is unchanged and the text now agrees with it."
+  }
+ },
+ "stop_alerts": [
+  "IEF: NEAR, mark 91.16 vs stop 89 (+2.4%)",
+  "TTEK: NEAR, mark 34.38 vs stop 33.5 (+2.6%)"
+ ],
+ "shadow_trades": [],
+ "shadow_holdings": {
+  "DPZ": 0.137621,
+  "CARG": 1.20583,
+  "CALX": 1.188798,
+  "RRC": 0.906173,
+  "TTEK": 1.293612,
+  "WDFC": 0.213158,
+  "VOO": 0.026996,
+  "VTI": 0.050324,
+  "QQQ": 0.027371,
+  "VXUS": 0.227082,
+  "VWO": 0.330733,
+  "VNQ": 0.183901,
+  "BND": 0.243197,
+  "IEF": 0.18879,
+  "TLT": 0.211354,
+  "GLD": 0.05131,
+  "BTC/USD": 0.000276,
+  "ETH/USD": 0.00723,
+  "UGI": 2.00585
+ },
+ "recent_performance": [
+  {
+   "date": "2026-12-07",
+   "agent_equity": 619.6,
+   "shadow_value": 609.58,
+   "spy_value": 564.51,
+   "agent_return": 0.03267,
+   "shadow_return": 0.01596,
+   "spy_return": -0.05915,
+   "agent_invested_return": 0.04473,
+   "shadow_invested_return": 0.014416,
+   "agent_invested_pct": 0.6254,
+   "shadow_invested_pct": 0.9913,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-08",
+   "agent_equity": 619.49,
+   "shadow_value": 609.02,
+   "spy_value": 567.03,
+   "agent_return": 0.03248,
+   "shadow_return": 0.01504,
+   "spy_return": -0.05495,
+   "agent_invested_return": 0.045651,
+   "shadow_invested_return": 0.013503,
+   "agent_invested_pct": 0.6261,
+   "shadow_invested_pct": 0.974,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-09",
+   "agent_equity": 620.14,
+   "shadow_value": 614.41,
+   "spy_value": 567.33,
+   "agent_return": 0.03357,
+   "shadow_return": 0.02402,
+   "spy_return": -0.05444,
+   "agent_invested_return": 0.046782,
+   "shadow_invested_return": 0.022995,
+   "agent_invested_pct": 0.5862,
+   "shadow_invested_pct": 0.9745,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-10",
+   "agent_equity": 613.6,
+   "shadow_value": 600.53,
+   "spy_value": 550.7,
+   "agent_return": 0.02267,
+   "shadow_return": 0.00088,
+   "spy_return": -0.08217,
+   "agent_invested_return": 0.027453,
+   "shadow_invested_return": -0.001298,
+   "agent_invested_pct": 0.5815,
+   "shadow_invested_pct": 0.9734,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-11",
+   "agent_equity": 614.71,
+   "shadow_value": 597.99,
+   "spy_value": 552.1,
+   "agent_return": 0.02452,
+   "shadow_return": -0.00334,
+   "spy_return": -0.07983,
+   "agent_invested_return": 0.030515,
+   "shadow_invested_return": -0.004989,
+   "agent_invested_pct": 0.559,
+   "shadow_invested_pct": 0.9739,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-13",
+   "agent_equity": 614.58,
+   "shadow_value": 598.6,
+   "spy_value": 552.1,
+   "agent_return": 0.0243,
+   "shadow_return": -0.00234,
+   "spy_return": -0.07983,
+   "agent_invested_return": 0.030515,
+   "shadow_invested_return": -0.004989,
+   "agent_invested_pct": 0.5592,
+   "shadow_invested_pct": 0.9729,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-14",
+   "agent_equity": 612.56,
+   "shadow_value": 591.37,
+   "spy_value": 545.95,
+   "agent_return": 0.02093,
+   "shadow_return": -0.01438,
+   "spy_return": -0.09009,
+   "agent_invested_return": 0.024578,
+   "shadow_invested_return": -0.017148,
+   "agent_invested_pct": 0.6065,
+   "shadow_invested_pct": 0.9728,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-15",
+   "agent_equity": 604.88,
+   "shadow_value": 580.02,
+   "spy_value": 539.01,
+   "agent_return": 0.00813,
+   "shadow_return": -0.03329,
+   "spy_return": -0.10165,
+   "agent_invested_return": 0.004376,
+   "shadow_invested_return": -0.036425,
+   "agent_invested_pct": 0.5751,
+   "shadow_invested_pct": 0.8842,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-16",
+   "agent_equity": 607.81,
+   "shadow_value": 582.96,
+   "spy_value": 544.95,
+   "agent_return": 0.01302,
+   "shadow_return": -0.0284,
+   "spy_return": -0.09176,
+   "agent_invested_return": 0.012725,
+   "shadow_invested_return": -0.029825,
+   "agent_invested_pct": 0.5771,
+   "shadow_invested_pct": 0.8858,
+   "version": "6"
+  },
+  {
+   "date": "2026-12-17",
+   "agent_equity": 607.69,
+   "shadow_value": 590.55,
+   "spy_value": 562.94,
+   "agent_return": 0.01282,
+   "shadow_return": -0.01576,
+   "spy_return": -0.06176,
+   "agent_invested_return": 0.012288,
+   "shadow_invested_return": -0.015695,
+   "agent_invested_pct": 0.5314,
+   "shadow_invested_pct": 0.8871,
+   "version": "6"
+  }
+ ]
+}
