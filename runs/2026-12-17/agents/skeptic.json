@@ -1,0 +1,41 @@
+{
+  "summary": "P1 (sell all WMT) is procedurally sound and its arithmetic checks out, but it rests on a $0.07 (0.06%) breach that sits inside a fraction of one day's noise. It sells a zero-beta name while its stored relative clause is unmet, and the sale's own 'beats SPY over 20 sessions' test is likely to fail in the accelerating selloff the Market Analyst describes. I rate it serious, not fatal, because a pre-set stop that trips should normally be honored. Standing aside on IEF and on all buys is defensible. FTDR and TTEK are the weakest unreviewed holds.",
+  "challenges": [
+    {
+      "proposal_id": "P1",
+      "case_against": "Direction. The stop tripped by $0.07: the $119.43 mark against the $119.50 stop is -0.06%. WMT's vol_252d of 0.261 (fundamentals.json) is about 1.6% a day, so the breach is under a twentieth of one day's typical move. It is noise, not information. Everything else the thesis stores says hold. The relative clause is unmet (XLP 21d -5.27% vs SPY -5.92%, market.json). XLP is still 3.68% above its 200-day and is the Market Analyst's 21d relative leader among the non-Communication sectors. There is no 8-K and no guidance cut, and WMT is still on the menu at F7. WMT's 252-day beta is 0.021, so in the selloff the Market Analyst calls accelerating (SPY 5d -3.95%, 20d realized vol 27.75%) a near-zero-beta stock is more likely to beat SPY than to lag it. The proposal's own invalidation ('WMT beats SPY over the next 20 sessions') is therefore the more likely outcome. The Market Analyst's counterpoint also matters: credit is calm (HYG 5d -0.34%, LQD flat) and a reflex bounce is a stated risk. In a bounce, the sale crystallizes a loss at the low (-7.5% on cost) and opens a 30-day wash-sale block on WMT through about 01-16. Churn: this is WMT's third round trip since 11-13 (trimmed 11-13, sold 11-23, re-bought 12-04, now sold 13 days later). That pattern repeatedly sells after weakness. Partial sale (L10): the proposer says a price stop 'has no partial version'. That holds for a mechanical stop, but L10 asks whether a partial sale was weighed when a trip is marginal. A half sale with a re-anchored stop is possible, and it was dismissed on form rather than merits. The case against is weaker than it looks: the stop was pre-committed, and overriding stops after the fact is the failure mode this book has worked to remove. Selling also cuts equity exposure, which the risk-off stance favors.",
+      "severity": "serious",
+      "about": "direction",
+      "what_would_change_my_mind": "Evidence that WMT is lagging XLP or SPY, not just falling with it. For example, WMT's own 5d or 21d return clearly below XLP's in the inputs, which would meet the 12-15 'sell candidate again' condition. An 8-K or guidance item would also do it. Or confirmation that $119.43 is a settled close well under $119.50, and not a pre-open or intraday mark."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "Data. The proposal says the stop tripped 'on the 12-16 close ($119.43)'. The only source for $119.43 is the `mark` in portfolio.json's stop block. WMT has no row in market.json, and fundamentals.json shows a $122.60 close as of the menu date. The stored invalidation is close-based ('closes at or below $119.50'), and earlier runs noted that stop blocks are built pre-open. If the mark is a 12-16 close, the trip stands. If it is a later quote, a $0.07 margin could reverse. The 2.6% drop from $122.60 to $119.43 is plausible given XLP 5d -4.02%, so this is a verification gap, not evidence the figure is wrong.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "An input that dates the $119.43 mark as the 12-16 official close."
+    },
+    {
+      "proposal_id": "HOLD-FTDR",
+      "case_against": "FTDR is not in a formal holdings_review, but it is the weakest hold in held_book_check. It is 2.37% above its $85.55 stop, and its vol_252d of about 0.42 is roughly 2.6% a day, so one ordinary down day trips it. The hold rests on 'the stop is the exit', which in practice means selling tomorrow at a worse price rather than today. It is already -7.9% on cost after 14 days. Its 0.629 beta is the second highest of the single stocks, in a tape the Market Analyst calls risk-off and accelerating. Its bucket, Industrials, is on his avoid list. The 11-12 8-K 5.02 was never read, so an officer change of unknown nature is still open on a held name. It is a small sleeve (3.0%), so selling it costs little in diversification and cuts beta while the regime filter keeps cash idle.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "FTDR moving clearly away from its stop (for example 5% or more above it) while SPY is still falling, or the 5.02 being identified as routine."
+    },
+    {
+      "proposal_id": "HOLD-TTEK",
+      "case_against": "TTEK's stored relative clause (XLI 21d above SPY's) is unmet, at -3.34% vs -5.92%. The cushion is eroding, though. Over 5 days XLI fell -5.02% against SPY's -3.95%, so Industrials led the market down this week, and XLI is 6.89% under its 200-day. If that 5-day pace holds, the 21-day gap closes within a few sessions. TTEK is 2.93% above its $33.50 stop and -6.3% on cost 15 days after purchase. It was bought when Industrials was favored and is held now that the sector is on the avoid list. The remaining reasons are quality and a 0.406 beta, which is low but not near-zero like DPZ, VRSN or WMT. I expect TTEK to lag SPY as Industrials weakness spreads.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "XLI's 5-day return back at or above SPY's, or TTEK's distance from its stop widening while XLI stays below its 200-day."
+    },
+    {
+      "proposal_id": "NO-BUYS",
+      "case_against": "The case that standing aside was wrong is weak, but here it is. The proposer's own stored IEF rule (a second down-SPY week with IEF 5d positive) is literally met: SPY 5d -3.95%, IEF 5d +0.58%. The Market Analyst calls Treasuries 'the attractive sleeve' and says to put any defensive deployment into duration. Cash will be about 47% after the WMT sale. The proposer's objection is that the 12-10 to 12-16 window overlaps the week already counted, which is a fair L4 reading. Against it, three overlapping sessions also means two new ones, and the add is only $15-16. I find the proposer's reading the better one, so this is minor.",
+      "severity": "minor",
+      "about": "timing",
+      "what_would_change_my_mind": "Nothing needed: I agree with waiting for a market.json dated 12-21 or later. I would argue for the add if IEF's 5-day return is still positive on a non-overlapping down-SPY week."
+    }
+  ],
+  "lessons_applied": "L7: I checked every stored clause against market.json. WMT's XLP clause is unmet, TTEK's XLI clause is unmet but narrowing, and IEF's duration clause is unmet. L10: I challenged the dismissal of a partial WMT sale. Track record: my 20-session hit rate is 0.095 (2 right, 19 wrong), mostly from arguing against trades the price later backed. So I rated P1 serious rather than fatal, and I gave the pre-committed stop its due. learning.json is stale (lessons confirmed through 11-25; news_memory ends 11-25). graded_calls shows no skeptic entries, so I relied on the scorecard summary."
+}

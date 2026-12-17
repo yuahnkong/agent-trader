@@ -1,0 +1,33 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.58,
+  "summary": "SPY is 5.09% under its 200-day and the selloff is speeding up (5d -3.95%, 21d -5.92%) with broad participation: RSP -4.26% and IWM -4.72% over 5 days, all eleven sectors down on the week, and 20-day realized vol at 27.75%, against 15.48% over a year. Treasuries are the only sleeve rallying (TLT 21d +3.26%, IEF +2.06%), so keep equity appetite low and put any defensive deployment into duration, not gold or crypto. The main risk to this call is a reflex bounce from oversold levels, because credit is far calmer than equities.",
+  "reasons": [
+    "Regime: SPY 696.15 vs 200-day 733.47 (-5.09%), and it keeps falling: 5d -3.95%, 21d -5.92%, 63d -8.49%.",
+    "Breadth is weak everywhere: RSP 5d -4.26% (now -0.20% from its 200-day, having lost its earlier cushion), IWM 5d -4.72% and -7.06% from its 200-day, QQQ -6.82% from its 200-day.",
+    "Volatility is rising: SPY 20d realized vol 27.75% vs 252d 15.48%; VIXY 5d +11.58%, 21d +9.87%. At this vol a 5-session move inside ±1% is unlikely, which argues against neutral.",
+    "Every sector SPDR fell over 5 days, from XLRE -1.00% to XLE -8.96%. Over 21 days only XLC is positive (+1.85%).",
+    "The defensive equity sectors are no longer sheltering: XLP 5d -4.02% / 21d -5.27% and XLV 5d -4.06% / 21d -6.14%, both worse than SPY over 21 days, though both are still above their 200-day (+3.68%, +8.68%).",
+    "Flight to quality in Treasuries: TLT 5d +0.70% / 21d +3.26%, IEF 21d +2.06%, SHY 21d +0.64%. Bonds are hedging this leg down, which they did not do in mid-November.",
+    "Dollar strength: UUP 5d +1.94%, 21d +3.18%, +7.59% above its 200-day. Tightening financial conditions weigh on international equities and commodities.",
+    "Counterpoint (keeps confidence below 0.6): credit is not confirming panic. HYG 5d -0.34% and -1.21% from its 200-day; LQD 5d -0.01%, 21d +1.25%. A 4% weekly drop without credit stress often gets a relief bounce.",
+    "Track record: in graded_calls my risk-off calls (11-09, 11-12, 11-13, 11-17, 11-18) were all right and my risk-on calls (11-10, 11-11, 11-16) were all wrong. Overall I am at 0.591 against 0.545 for 'always risk-off', so I have barely beaten the baseline. That argues for following the trend and not calling bottoms."
+  ],
+  "sector_tilts": {
+    "favor": ["Real Estate", "Communication"],
+    "avoid": ["Energy", "Materials", "Financials", "Technology"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Unattractive, and the regime filter blocks new equity buys anyway. VOO 21d -5.94% and -5.09% from its 200-day; VTI -5.62% / -4.87%; QQQ 63d -10.78%. International is worse: VXUS 63d -10.92% / -7.35% from its 200-day, VWO 63d -12.04% / -8.93%, with a rising dollar against them. VNQ is the relative standout (21d -1.44%, +0.79% above its 200-day, vol 14.4%) but is not buyable while the filter is off.",
+    "bonds_gold": "Treasuries are the attractive sleeve: TLT 21d +3.26% (now -0.29% from its 200-day, close to reclaiming it), IEF 21d +2.06% (+0.27% above its 200-day), BND 21d +1.44% (+0.32% above it). TLT has the most hedge value at 10.0% vol; IEF and BND are steadier. Gold is risky despite being 'defensive': GLD 5d -5.00%, 63d -15.88%, 15.12% under its 200-day, 30.3% vol. It is falling with stocks as the dollar rises, so it is not a hedge here.",
+    "crypto": "Avoid. BTC 21d -27.16%, 63d -46.08%, 36.51% under its 200-day; ETH 21d -19.62%, 63d -43.81%, 33.59% under its 200-day. This is the steepest drawdown in the packet and it is still accelerating."
+  },
+  "watch": [
+    "HYG breaking lower (5d worse than -1%, or more than 2% under its 200-day) would confirm the risk-off call and argue for higher confidence.",
+    "A reversal in VIXY's 5-day return to negative while RSP's 5-day turns positive would signal a relief rally; that would move me to neutral.",
+    "TLT reclaiming its 200-day (now -0.29%) while SPY keeps falling would confirm duration as the hedge; TLT turning down with SPY (bonds and stocks falling together, as in mid-November) would leave cash as the only shelter.",
+    "UUP's run (+7.59% above its 200-day) reversing would ease pressure on VXUS, VWO and gold.",
+    "Only a recovery of SPY toward its 200-day (733.47) with breadth (RSP) back above its own 200-day would justify risk-on."
+  ],
+  "lessons_note": "No active lesson in learning.json names the market-analyst (L2-L10 apply to proposer, news-analyst, portfolio-manager and skeptic), so none shaped this call. The track record in graded_calls and scorecard_summary did. learning.json looks stale: lessons were last confirmed 11-25, graded calls run only to 11-18 and news_memory ends 11-25, while market.json is as of 12-16. I used it only for the record and baselines."
+}

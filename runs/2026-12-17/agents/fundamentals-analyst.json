@@ -1,0 +1,159 @@
+{
+  "summary": "The menu (as of 2026-12-15) has 43 names. The best-backed ones are VRSN (the only F9/9 with gp_sector_pct above 0.99), DPZ and CARG (highest absolute gross profitability, CFO above net income), then FTDR, TPR and IDXX. The one hard accounting flag is ONC's amended 10-K/10-Q. The softer concerns are sector-label artifacts (DPZ, MSCI, MCO, MSM, FAST, AYI, CALX), cash flow below earnings at DORM, MLI and GRMN, and CLX's fiscal-year data, which is more than a year old. No lesson in learning.json names this role and graded_calls has no fundamentals-analyst entries, so I have no track record to adjust for. I followed L3's label caveat (DPZ, MSCI, MCO misfiled by SIC) because today's labels repeat the same artifacts.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "F-score 9 of 9 with all nine tests computable. gp 1.10 at the 0.993 percentile in Technology. CFO $1,091M vs net income $826M. Lowest volatility of the top names (vol_252d 0.286).",
+      "concerns": "fy_end 2025-12-31 is almost a year old. The FY2026 10-K is due around February 2027, so every test still describes 2025."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 2,
+      "why": "gp 1.15 (gp_sector_pct 1.0), F8 with 9 of 9 computable, CFO $792M vs net income $602M on $1.72B assets.",
+      "concerns": "The 1.0 sector rank is inflated by the Wholesale-Groceries SIC label (it is a restaurant franchisor, not Staples), so argue from the absolute 1.15. Fails leverage_not_up. fy_end 2025-12-28 is almost a year old."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 3,
+      "why": "Highest gross profitability on the menu (1.27, gp_sector_pct 1.0). F8 with 9 computable. CFO $295M is nearly twice net income of $156M. leverage_not_up passes.",
+      "concerns": "vol_252d 0.413 is close to the 0.455 cutoff. current_ratio_improved fails. fy_end 2025-12-31 is almost a year old. Online auto marketplace filed as Technology; the label fits well enough."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 4,
+      "why": "F9 of 9, all tests computable. gp_sector_pct 0.945 in Industrials. CFO $416M vs net income $255M.",
+      "concerns": "vol_252d 0.422 is near the cutoff. fy_end 2025-12-31 is almost a year old. news_memory (last 11-25) says the 11-12 8-K 5.02 aged out unread; read it before any proposal."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 5,
+      "why": "F8, gp 0.93 (0.943 percentile). CFO $1,979M vs net income $1,528M. Newer fiscal year than most (fy_end 2026-06-27).",
+      "concerns": "vol_252d 0.414 is near the cutoff. current_ratio_improved fails."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 6,
+      "why": "F8, gp 0.79 (0.939 percentile in Health Care). CFO $1,182M vs net income $1,059M. leverage_not_up passes.",
+      "concerns": "CFO is only modestly above net income. current_ratio_improved fails. fy_end 2025-12-31 is almost a year old."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 7,
+      "why": "F8, gp 0.80 (0.958 percentile in Staples, and the label fits). CFO $270M vs net income $108M, so earnings are well backed by cash.",
+      "concerns": "Net income is thin against $1.96B revenue. vol_252d 0.384. current_ratio_improved fails. news_memory records a founder-CEO handover effective 11-23 with the 8-K 5.02 unread. fy_end 2025-12-27 is almost a year old."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 8,
+      "why": "F9 of 9, gp_sector_pct 0.891. Newest fiscal year on the menu (fy_end 2026-09-26, known 2026-11-03). CFO $145.1B vs net income $132.2B. vol_252d 0.253.",
+      "concerns": "Lower in-sector percentile than the names above. CFO only slightly above net income."
+    },
+    {
+      "symbol": "INCY",
+      "rank": 9,
+      "why": "F8 with 9 computable, gp_sector_pct 0.901. CFO $1,413M vs net income $1,287M. Passes leverage and dilution.",
+      "concerns": "asset_turnover_improved fails. CFO only slightly above net income. fy_end 2025-12-31 is almost a year old."
+    },
+    {
+      "symbol": "MSCI",
+      "rank": 10,
+      "why": "F8, gp_sector_pct 0.904. CFO $1,588M vs net income $1,202M.",
+      "concerns": "Fails leverage_not_up. It is a financial-data business labelled Industrials, so the in-sector rank compares it with the wrong peers. fy_end 2025-12-31 is almost a year old."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "ONC",
+      "flag": "Amended 10-K/10-Q filed in the last two years (possible restatement). It also fails no_dilution and leverage_not_up. Net income is $287M against CFO of $1,128M.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "Stale data. fy_end 2025-06-30, known since 2025-08-08. The FY2026 10-K (year ended June 2026) should have been filed around August 2026 but is not in the input, so every test is about 18 months old. Either the pipeline missed it or the filing is late. Check before relying on its F7.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO $114M is well below net income $204M (cfo_exceeds_net_income fails). Earnings are not backed by cash.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CALX",
+      "flag": "gp_sector_pct 1.0 in Communication, but it is a broadband equipment and software maker (SIC 'Communications Services, NEC'), so the rank is probably a label artifact; absolute gp is 0.54. Net income of only $17.9M on $1.0B revenue makes the ROA tests fragile.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "DPZ",
+      "flag": "Sector label artifact: the Wholesale-Groceries SIC puts a restaurant franchisor in Consumer Staples, so its 1.0 rank is not comparable. It also fails leverage_not_up.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO $755M is slightly below net income $765M (cfo_exceeds_net_income fails).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO $1,633M is slightly below net income $1,664M (cfo_exceeds_net_income fails).",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Financial-data business labelled Industrials (Business Services SIC). Fails leverage_not_up.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MCO",
+      "flag": "Credit-ratings business labelled Industrials (Consumer Credit Reporting SIC). Fails leverage_not_up. gp_sector_pct 0.817 is the menu's lower tail.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSM",
+      "flag": "Industrial MRO distributor labelled Consumer Discretionary, so its in-sector rank is against the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Industrial MRO distributor labelled Consumer Discretionary (Retail-Building Materials SIC). It is the same business as MSM, so treat the two as one sleeve.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Lighting equipment maker labelled Technology. The in-sector rank (0.830) is against software peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable 8 (no_dilution is null), so the F7 rests on 8 tests.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CART",
+      "flag": "Not an accounting issue: news_memory (as of 11-24) records a pending DoorDash acquisition at $65 (close $56.44). Deal terms, not these fundamentals, drive the price. Labelled Industrials.",
+      "severity": "low"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "Not an accounting issue: news_memory (as of 11-25) records a pending EQT all-stock acquisition, so the gp_sector_pct 1.0 is not a reason to own it on its own. Fails leverage_not_up and gross_margin_improved.",
+      "severity": "low"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Net income of $84M on $31.2B revenue is thin, and it fails no_dilution.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Net income of $1.77B on $402B revenue is thin. It fails no_dilution and roa_improved.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "IEF",
+      "note": "A Treasury ETF, so it can never pass a stock fundamentals screen. Being off the menu says nothing about it; judge it on the Market Analyst's rates and duration view. learning.json shows IEF sold on 11-13, so this is a later re-entry whose thesis is not in my inputs. Being off the menu is no reason to sell."
+    }
+  ],
+  "data_caveats": "Most calendar-year names report fy_end 2025-12-31, almost a year old, so their tests describe 2025; FY2026 10-Ks arrive around February 2027. ADBE's fy_end 2025-11-28 means its FY2026 year has already ended and a new 10-K is due in January. news_memory ends on 11-25, so its event context (CART, RRC, FTDR, SAM) is more than three weeks old."
+}

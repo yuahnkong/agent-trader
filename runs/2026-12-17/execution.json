@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-17",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "WMT",
+   "side": "sell",
+   "requested_usd": null,
+   "approved": true,
+   "reasons": [],
+   "notional": null,
+   "qty": "0.234059158",
+   "resized": false,
+   "order_id": "382895ff-a751-4f16-818b-dcde5143b502",
+   "client_order_id": "at-20261217True-WMT-sell",
+   "order_status": "accepted"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "summary": "P1 (sell all of WMT, about $27.73, 4.57% of equity) cuts the Consumer Staples bucket from 10.28% to 5.71% (KR alone), raises cash from 42.35% to about 46.9%, realizes a short-term loss of about $2.26 with no lot near long-term, and triggers no wash sale. It barely moves the beta stress figure (-$7.00 to about -$6.94) because WMT's beta is about zero; that figure leans on a +$1.85 credit from KR's negative beta, which KR's own thesis calls an artifact.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "WMT is 4.57% of equity ($27.73 of $607.10). After a full sale no position nears the 15% cap. The largest is DPZ at 8.2%, then VRSN 6.4% and KR 5.71%. Buckets after the sale: Communication 9.33% (CARG+NYT), Consumer Discretionary 8.2% (DPZ), Industrials 7.66% (TTEK+FTDR), Health Care 6.56% (IDXX+INCY), Technology 6.4%, Consumer Staples 5.71% (KR, from 10.28%), Bonds 4.92% (IEF), Financials 4.3%. Asset mix: single stocks about 48.2% (from 52.7%), bond ETF 4.92%, equity ETFs 0%, crypto 0% (cap 5%, untouched), cash about 46.9% (from 42.35%, $257.09 + $27.73 = about $284.82). No ETF overlap applies: no VOO, VTI or QQQ is held. The Industrials pair (TTEK +2.9% and FTDR +2.4% above their stops, both NEAR) becomes the third-largest bucket at 7.66%, and both could trip in the same session; that is unchanged by P1 but it is the next likely forced exit.",
+      "overlap": "P1 removes overlap rather than adding it. WMT and KR are stored as one Staples factor bet sized together; after the sale KR is the whole sleeve at its current 5.71%, and KR's thesis already rules out an add to replace WMT. By bucket (L3 is not my lesson, but I used `bucket` as the role file asks), DPZ's Consumer Staples screen_label is the SIC artifact; it is Consumer Discretionary by bucket, so Staples by business is KR alone after the sale. Nothing else held shares WMT's driver.",
+      "tax": "One lot: 0.234059 sh at $128.13, opened 2026-12-04, held 13 days, long_term_on 2027-12-05. FIFO sells that whole lot. At the $119.43 mark the realized result is about -$2.26 (-7.5%), short-term. Nearly a year from long-term, so no cost from timing; a loss sale carries no tax reason to wait. It adds to this year's short-term realized losses (recent_realized shows WMT gains of +$1.80 on 11-13 and +$3.15 on 11-23, so WMT's net for the year stays positive at about +$2.69).",
+      "wash_sale": "none. The only WMT buy in the 30 days before the sale is the 12-04 lot being sold in full, so no replacement shares remain. The earlier WMT sales (11-13, 11-23) were gains, so the 12-04 re-buy did not trigger a wash. After this loss sale WMT becomes buy-blocked for 30 days (to about 2027-01-16); no WMT or substantially identical buy is proposed. KR is a different issuer and does not count.",
+      "summary": "Clean exit at the portfolio level: Staples bucket halves to KR alone, cash rises to about 46.9%, a small short-term loss with no long-term clock at stake, no wash sale, and almost no change in beta stress."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -7.0,
+    "after_usd": -6.94,
+    "method_note": "Per-$100 figures from stress_10pct_market_drop times position values. WMT contributes -0.21 x $27.73/100 = about -$0.06, so removing it moves -$7.00 to about -$6.94. Summing every holding reproduces the packet's -$7.00 (-6.995). That total includes a +$1.85 credit from KR (+5.34 per $100 on $34.69, beta -0.534), which KR's stored thesis calls a statistical artifact, not a hedge. Without that credit the figure would be about -$8.85 before and -$8.79 after. IEF (-0.37 per $100) is the only bond sleeve and can fall with stocks in a rates-driven selloff, which a beta test does not capture."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "summary": "One proposal: sell all of WMT. Its $119.50 price stop tripped on the 12-16 close ($119.43); its relative XLP clause did not (XLP 21d -5.27% vs SPY -5.92%). No buys. The regime filter is off, so only bond and gold ETFs can be bought. Gold is on the Market Analyst's avoid list. The staged IEF add waits for a down-SPY week that does not overlap the one already counted (L4). Every other holding's stop and stored clauses were checked and none is met. The roughly 42% cash (about 47% after the sale) is held because the regime filter blocks buys, and it is not a reason to keep any invalidated position.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "WMT",
+      "side": "sell",
+      "notional_usd": null,
+      "fraction": 1.0,
+      "thesis": "WMT's stored price stop has tripped. The stop block shows TRIPPED, with a mark of $119.43 against the $119.50 stop (6.7% under the $128.13 fill of 12-04). That stop was set in advance, so it is honored. The relative clause is NOT met: per the Market Analyst's figures XLP 21d is -5.27% against SPY's -5.92%. So the case for selling rests on the price stop alone, not on a sector call. The Market Analyst also says defensive sectors 'are no longer sheltering': XLP's 5d of -4.02% is in line with SPY's -3.95%, even though XLP's 21d is slightly better than SPY's. In a selloff that is speeding up, with 20d realized vol at 27.75%, Staples is not protecting the book. Partial sale (L10): I weighed selling half and rejected it. A price stop has no partial version, a half position would be left with an already-tripped stop and no new basis for one, and the trip is not a stored clause firing against its intent. Tax: the only lot opened 12-04 and is short-term. Selling realizes a loss of about $2.26, so there is no tax reason to hold. WMT then becomes wash-sale blocked for 30 days, and that is acceptable. Overlap (L3): Consumer Staples falls from about 10.3% to about 5.7% of equity, KR alone. KR's stored thesis already says it gets no add to replace WMT. The News Analyst finds no WMT 8-K in the window. Next earnings 2027-02-18 is an unverified file estimate (L2).",
+      "invalidation": "The sale is wrong if WMT closes back above the $128.13 fill of 12-04 within 20 sessions, or WMT beats SPY over the next 20 sessions.",
+      "stop_price": null,
+      "sources": ["market-analyst", "news-analyst", "fundamentals-analyst"]
+    }
+  ],
+  "holdings_review": [],
+  "held_book_check": [
+    {"symbol": "WMT", "status": "price stop TRIPPED ($119.43 vs $119.50); XLP-vs-SPY clause unmet (XLP 21d -5.27% > SPY -5.92%); no 8-K. Sale proposed (P1)."},
+    {"symbol": "TTEK", "status": "NEAR (+2.9% over $33.50), not tripped. The XLI clause is unmet: XLI 21d -3.34% vs SPY -5.92%, so XLI still leads SPY. No 8-K (News Analyst), still on the menu. Hold. The stop is the exit, and the Industrials avoid listing rules out adds."},
+    {"symbol": "FTDR", "status": "NEAR (+2.4% over $85.55), not tripped. No 8-K and no guidance cut. Still on the menu, ranked 4th by the Fundamentals Analyst (F9). Hold, with the stop as the exit. Its 0.63 beta is its weak point in this tape. The 11-12 8-K 5.02 remains unread."},
+    {"symbol": "IEF", "status": "ok ($91.79 vs $89.00). The relative clause is unmet: SPY 5d -3.95% and IEF 5d +0.58%, so duration is not falling with stocks. No staged add today (see note)."},
+    {"symbol": "DPZ", "status": "ok ($362.06 vs $335). 8.2% of equity, inside the 8-9% band, so no trim is owed. Still on the menu with CFO above net income. Wells Fargo raised its PT to $360 (12-14). No 8-K."},
+    {"symbol": "KR", "status": "ok ($67.35 vs $61.50). The cyber incident is unconfirmed. The 10-Q was filed 12-11, with no guidance-cut 8-K. After the WMT sale KR is the Staples sleeve alone at its current size, with no add (per its thesis)."},
+    {"symbol": "VRSN", "status": "ok ($327.73 vs $278). No 8-K. Technology is on the avoid list, but the thesis rests on quality and a beta of about 0.1, not on a sector role (L8)."},
+    {"symbol": "MSCI", "status": "ok ($632.35 vs $556.75). No 8-K, and Wells Fargo raised its PT to $765. Financials is now on the avoid list, but the stored role is quality and low beta, not a sector tilt (L8), so this is not a contradiction."},
+    {"symbol": "CARG", "status": "ok ($31.86 vs $28.25). No 8-K. Communication is favored, which is no reason to add."},
+    {"symbol": "NYT", "status": "ok ($74.41 vs $65.25). The Google AI licensing deal (12-15) is a positive, with no 8-K 1.01. Still on the menu. No adds."},
+    {"symbol": "IDXX", "status": "ok ($699.07 vs $640). No 8-K and no guidance cut."},
+    {"symbol": "INCY", "status": "ok ($116.28 vs $110). The ASH data and the small BofA PT raise are no failed pivotal trial and no guidance-cut 8-K."}
+  ],
+  "notes": [
+    "IEF staged add (L4), not proposed. The stored rule allows the remaining third of IEF's 7.5% target (about $15-16) only after a second down-SPY week with IEF's 5-day return positive. Today's figures (as of 12-16: SPY 5d -3.95%, IEF 5d +0.58%) satisfy that literally. But the window covers 12-10 to 12-16, and three of its five sessions fall inside the week counted at the 12-14/12-15 runs, so most of this is evidence already counted. A clean test needs a market.json as-of date of 12-21 or later. BND would rest on the same duration evidence, so buying it would be the same add under another ticker, and I did not propose it. TLT is wash-sale blocked until about 01-01. GLD: the Market Analyst says to avoid it (5d -5.00%, 15.1% under its 200-day, falling with stocks).",
+    "Lessons applied: L7 (every holding checked against its stop and stored clauses with same-day figures, and a sale proposed for the one tripped stop), L10 (partial sale weighed and rejected for WMT), L3 (Staples bucket after the sale), L2 (dates from the News Analyst's filings check). L4 kept the IEF add out. L8: MSCI's and VRSN's avoid-listed sectors do not contradict their stored roles.",
+    "Input caveats: learning.json is stale (lessons last confirmed 11-25, news_memory ends 11-25). The News Analyst's holdings list is out of date: it calls WMT sold and SAM held, and does not list FTDR, NYT, TTEK or IEF as held. Its per-symbol filing checks still cover every current holding."
+  ]
+}
