@@ -8,9 +8,9 @@
   "shadow_return": -0.0,
   "spy_return": 0.00335,
   "agent_invested_return": -0.003153,
-  "shadow_invested_return": -0.001615,
+  "shadow_invested_return": -0.003021,
   "agent_invested_pct": 0.3904,
-  "shadow_invested_pct": 0.9984,
+  "shadow_invested_pct": 0.997,
   "version": "1"
  },
  {
@@ -22,9 +22,9 @@
   "shadow_return": -0.00533,
   "spy_return": 0.00862,
   "agent_invested_return": -0.005992,
-  "shadow_invested_return": -0.007517,
+  "shadow_invested_return": -0.008923,
   "agent_invested_pct": 0.5309,
-  "shadow_invested_pct": 0.9978,
+  "shadow_invested_pct": 0.9964,
   "version": "3"
  },
  {
@@ -36,9 +36,9 @@
   "shadow_return": 0.01114,
   "spy_return": -0.00329,
   "agent_invested_return": 0.007866,
-  "shadow_invested_return": 0.009338,
+  "shadow_invested_return": 0.007951,
   "agent_invested_pct": 0.6758,
-  "shadow_invested_pct": 0.9982,
+  "shadow_invested_pct": 0.9969,
   "version": "3"
  },
  {
@@ -50,9 +50,9 @@
   "shadow_return": 0.0155,
   "spy_return": -0.00849,
   "agent_invested_return": -0.001642,
-  "shadow_invested_return": 0.013519,
+  "shadow_invested_return": 0.012132,
   "agent_invested_pct": 0.7888,
-  "shadow_invested_pct": 0.998,
+  "shadow_invested_pct": 0.9967,
   "version": "3"
  },
  {
@@ -64,9 +64,9 @@
   "shadow_return": 0.01478,
   "spy_return": -0.00849,
   "agent_invested_return": -0.001642,
-  "shadow_invested_return": 0.013519,
+  "shadow_invested_return": 0.012132,
   "agent_invested_pct": 0.7894,
-  "shadow_invested_pct": 0.9988,
+  "shadow_invested_pct": 0.9974,
   "version": "3"
  },
  {
@@ -78,9 +78,9 @@
   "shadow_return": 0.01483,
   "spy_return": -0.00849,
   "agent_invested_return": -0.001642,
-  "shadow_invested_return": 0.013519,
+  "shadow_invested_return": 0.012132,
   "agent_invested_pct": 0.7894,
-  "shadow_invested_pct": 0.9987,
+  "shadow_invested_pct": 0.9973,
   "version": "3"
  },
  {
@@ -91,10 +91,10 @@
   "agent_return": 0.00522,
   "shadow_return": 0.04339,
   "spy_return": -0.00145,
-  "agent_invested_return": 0.003145,
-  "shadow_invested_return": 0.041612,
-  "agent_invested_pct": 0.8513,
-  "shadow_invested_pct": 0.9983,
+  "agent_invested_return": 0.003039,
+  "shadow_invested_return": 0.040229,
+  "agent_invested_pct": 0.8512,
+  "shadow_invested_pct": 0.997,
   "version": "3"
  },
  {
@@ -105,10 +105,10 @@
   "agent_return": 0.00087,
   "shadow_return": 0.04927,
   "spy_return": 0.00415,
-  "agent_invested_return": -0.002261,
-  "shadow_invested_return": 0.046047,
-  "agent_invested_pct": 0.8636,
-  "shadow_invested_pct": 0.9865,
+  "agent_invested_return": -0.002367,
+  "shadow_invested_return": 0.044616,
+  "agent_invested_pct": 0.8635,
+  "shadow_invested_pct": 0.9851,
   "version": "3"
  },
  {
@@ -119,10 +119,10 @@
   "agent_return": 0.00233,
   "shadow_return": 0.04839,
   "spy_return": 0.00761,
-  "agent_invested_return": -0.001262,
-  "shadow_invested_return": 0.045041,
-  "agent_invested_pct": 0.8798,
-  "shadow_invested_pct": 0.9864,
+  "agent_invested_return": -0.001368,
+  "shadow_invested_return": 0.043597,
+  "agent_invested_pct": 0.8797,
+  "shadow_invested_pct": 0.985,
   "version": "3"
  },
  {
@@ -133,10 +133,10 @@
   "agent_return": 0.01268,
   "shadow_return": 0.05414,
   "spy_return": 0.00376,
-  "agent_invested_return": 0.007329,
-  "shadow_invested_return": 0.049331,
-  "agent_invested_pct": 0.8783,
-  "shadow_invested_pct": 0.985,
+  "agent_invested_return": 0.00722,
+  "shadow_invested_return": 0.047894,
+  "agent_invested_pct": 0.8782,
+  "shadow_invested_pct": 0.9837,
   "version": "4"
  },
  {
@@ -147,10 +147,10 @@
   "agent_return": 0.00512,
   "shadow_return": 0.04818,
   "spy_return": -0.01404,
-  "agent_invested_return": 0.002314,
-  "shadow_invested_return": 0.044978,
-  "agent_invested_pct": 0.8805,
-  "shadow_invested_pct": 0.9865,
+  "agent_invested_return": 0.002208,
+  "shadow_invested_return": 0.043562,
+  "agent_invested_pct": 0.8804,
+  "shadow_invested_pct": 0.9852,
   "version": "4"
  },
  {
@@ -161,10 +161,10 @@
   "agent_return": 0.00475,
   "shadow_return": 0.04851,
   "spy_return": -0.01404,
-  "agent_invested_return": 0.002314,
-  "shadow_invested_return": 0.044978,
-  "agent_invested_pct": 0.8809,
-  "shadow_invested_pct": 0.9862,
+  "agent_invested_return": 0.002208,
+  "shadow_invested_return": 0.043562,
+  "agent_invested_pct": 0.8808,
+  "shadow_invested_pct": 0.9849,
   "version": "4"
  },
  {
@@ -175,10 +175,10 @@
   "agent_return": 0.02953,
   "shadow_return": 0.05812,
   "spy_return": -0.01876,
-  "agent_invested_return": 0.031014,
-  "shadow_invested_return": 0.055223,
-  "agent_invested_pct": 0.8843,
-  "shadow_invested_pct": 0.9868,
+  "agent_invested_return": 0.030908,
+  "shadow_invested_return": 0.053804,
+  "agent_invested_pct": 0.8842,
+  "shadow_invested_pct": 0.9855,
   "version": "4"
  },
  {
@@ -189,10 +189,10 @@
   "agent_return": 0.02847,
   "shadow_return": 0.04722,
   "spy_return": -0.01583,
-  "agent_invested_return": 0.02933,
-  "shadow_invested_return": 0.043906,
+  "agent_invested_return": 0.029221,
+  "shadow_invested_return": 0.042454,
   "agent_invested_pct": 0.8837,
-  "shadow_invested_pct": 0.9899,
+  "shadow_invested_pct": 0.9885,
   "version": "4"
  },
  {
@@ -203,10 +203,10 @@
   "agent_return": 0.05638,
   "shadow_return": 0.07595,
   "spy_return": 0.00043,
-  "agent_invested_return": 0.060295,
-  "shadow_invested_return": 0.073231,
-  "agent_invested_pct": 0.8863,
-  "shadow_invested_pct": 0.9906,
+  "agent_invested_return": 0.060189,
+  "shadow_invested_return": 0.07176,
+  "agent_invested_pct": 0.8862,
+  "shadow_invested_pct": 0.9892,
   "version": "5"
  },
  {
@@ -217,10 +217,10 @@
   "agent_return": 0.0375,
   "shadow_return": 0.0497,
   "spy_return": -0.04368,
-  "agent_invested_return": 0.038624,
-  "shadow_invested_return": 0.046826,
-  "agent_invested_pct": 0.884,
-  "shadow_invested_pct": 0.9903,
+  "agent_invested_return": 0.038518,
+  "shadow_invested_return": 0.0454,
+  "agent_invested_pct": 0.8839,
+  "shadow_invested_pct": 0.989,
   "version": "5"
  },
  {
@@ -231,10 +231,10 @@
   "agent_return": 0.02722,
   "shadow_return": 0.03286,
   "spy_return": -0.04069,
-  "agent_invested_return": 0.027838,
-  "shadow_invested_return": 0.0299,
+  "agent_invested_return": 0.027732,
+  "shadow_invested_return": 0.028459,
   "agent_invested_pct": 0.8835,
-  "shadow_invested_pct": 0.9902,
+  "shadow_invested_pct": 0.9888,
   "version": "5"
  },
  {
@@ -245,10 +245,10 @@
   "agent_return": 0.0272,
   "shadow_return": 0.03271,
   "spy_return": -0.04069,
-  "agent_invested_return": 0.027838,
-  "shadow_invested_return": 0.0299,
-  "agent_invested_pct": 0.8836,
-  "shadow_invested_pct": 0.9904,
+  "agent_invested_return": 0.027732,
+  "shadow_invested_return": 0.028459,
+  "agent_invested_pct": 0.8835,
+  "shadow_invested_pct": 0.989,
   "version": "5"
  },
  {
@@ -259,10 +259,10 @@
   "agent_return": 0.039,
   "shadow_return": 0.04664,
   "spy_return": -0.01799,
-  "agent_invested_return": 0.041701,
-  "shadow_invested_return": 0.043924,
-  "agent_invested_pct": 0.8836,
-  "shadow_invested_pct": 0.9905,
+  "agent_invested_return": 0.041595,
+  "shadow_invested_return": 0.042451,
+  "agent_invested_pct": 0.8835,
+  "shadow_invested_pct": 0.9891,
   "version": "5"
  },
  {
@@ -273,10 +273,10 @@
   "agent_return": 0.03758,
   "shadow_return": 0.04632,
   "spy_return": -0.02161,
-  "agent_invested_return": 0.039734,
-  "shadow_invested_return": 0.044659,
-  "agent_invested_pct": 0.8831,
-  "shadow_invested_pct": 0.9934,
+  "agent_invested_return": 0.039625,
+  "shadow_invested_return": 0.043191,
+  "agent_invested_pct": 0.883,
+  "shadow_invested_pct": 0.992,
   "version": "5"
  },
  {
@@ -287,10 +287,10 @@
   "agent_return": 0.04343,
   "shadow_return": 0.04416,
   "spy_return": -0.0087,
-  "agent_invested_return": 0.046817,
-  "shadow_invested_return": 0.042103,
-  "agent_invested_pct": 0.8951,
-  "shadow_invested_pct": 0.993,
+  "agent_invested_return": 0.046707,
+  "shadow_invested_return": 0.040624,
+  "agent_invested_pct": 0.895,
+  "shadow_invested_pct": 0.9915,
   "version": "6"
  },
  {
@@ -301,10 +301,10 @@
   "agent_return": 0.04182,
   "shadow_return": 0.04138,
   "spy_return": -0.01221,
-  "agent_invested_return": 0.044803,
-  "shadow_invested_return": 0.039816,
-  "agent_invested_pct": 0.8948,
-  "shadow_invested_pct": 0.9934,
+  "agent_invested_return": 0.044697,
+  "shadow_invested_return": 0.038359,
+  "agent_invested_pct": 0.8947,
+  "shadow_invested_pct": 0.992,
   "version": "6"
  },
  {
@@ -315,10 +315,10 @@
   "agent_return": 0.04718,
   "shadow_return": 0.04164,
   "spy_return": -0.0158,
-  "agent_invested_return": 0.051942,
-  "shadow_invested_return": 0.039953,
+  "agent_invested_return": 0.051941,
+  "shadow_invested_return": 0.038497,
   "agent_invested_pct": 0.8616,
-  "shadow_invested_pct": 0.9933,
+  "shadow_invested_pct": 0.9919,
   "version": "6"
  },
  {
@@ -329,10 +329,10 @@
   "agent_return": 0.04797,
   "shadow_return": 0.03812,
   "spy_return": -0.0158,
-  "agent_invested_return": 0.051942,
-  "shadow_invested_return": 0.039953,
+  "agent_invested_return": 0.051941,
+  "shadow_invested_return": 0.038497,
   "agent_invested_pct": 0.8609,
-  "shadow_invested_pct": 0.9967,
+  "shadow_invested_pct": 0.9953,
   "version": "6"
  },
  {
@@ -343,10 +343,10 @@
   "agent_return": 0.04797,
   "shadow_return": 0.03901,
   "spy_return": -0.0158,
-  "agent_invested_return": 0.051942,
-  "shadow_invested_return": 0.039953,
+  "agent_invested_return": 0.051941,
+  "shadow_invested_return": 0.038497,
   "agent_invested_pct": 0.8609,
-  "shadow_invested_pct": 0.9958,
+  "shadow_invested_pct": 0.9944,
   "version": "6"
  },
  {
@@ -357,10 +357,10 @@
   "agent_return": 0.04387,
   "shadow_return": 0.03508,
   "spy_return": -0.03461,
-  "agent_invested_return": 0.048111,
-  "shadow_invested_return": 0.033468,
+  "agent_invested_return": 0.04811,
+  "shadow_invested_return": 0.03204,
   "agent_invested_pct": 0.8617,
-  "shadow_invested_pct": 0.9934,
+  "shadow_invested_pct": 0.992,
   "version": "6"
  },
  {
@@ -372,9 +372,9 @@
   "shadow_return": 0.0222,
   "spy_return": -0.04441,
   "agent_invested_return": 0.037977,
-  "shadow_invested_return": 0.021606,
+  "shadow_invested_return": 0.020191,
   "agent_invested_pct": 0.885,
-  "shadow_invested_pct": 0.9934,
+  "shadow_invested_pct": 0.992,
   "version": "6"
  },
  {
@@ -385,10 +385,10 @@
   "agent_return": 0.03558,
   "shadow_return": 0.02818,
   "spy_return": -0.04733,
-  "agent_invested_return": 0.037941,
-  "shadow_invested_return": 0.02746,
+  "agent_invested_return": 0.03794,
+  "shadow_invested_return": 0.026058,
   "agent_invested_pct": 0.8841,
-  "shadow_invested_pct": 0.9933,
+  "shadow_invested_pct": 0.9919,
   "version": "6"
  },
  {
@@ -399,10 +399,10 @@
   "agent_return": 0.01897,
   "shadow_return": 0.01255,
   "spy_return": -0.06603,
-  "agent_invested_return": 0.019296,
-  "shadow_invested_return": 0.011293,
+  "agent_invested_return": 0.019295,
+  "shadow_invested_return": 0.00991,
   "agent_invested_pct": 0.8445,
-  "shadow_invested_pct": 0.9928,
+  "shadow_invested_pct": 0.9914,
   "version": "6"
  },
  {
@@ -413,10 +413,10 @@
   "agent_return": 0.01357,
   "shadow_return": -0.00532,
   "spy_return": -0.10003,
-  "agent_invested_return": 0.010173,
-  "shadow_invested_return": -0.006235,
-  "agent_invested_pct": 0.5783,
-  "shadow_invested_pct": 0.9931,
+  "agent_invested_return": 0.009888,
+  "shadow_invested_return": -0.007576,
+  "agent_invested_pct": 0.5782,
+  "shadow_invested_pct": 0.9917,
   "version": "6"
  },
  {
@@ -427,10 +427,10 @@
   "agent_return": 0.01378,
   "shadow_return": -0.00328,
   "spy_return": -0.10003,
-  "agent_invested_return": 0.010173,
-  "shadow_invested_return": -0.006235,
-  "agent_invested_pct": 0.5782,
-  "shadow_invested_pct": 0.9911,
+  "agent_invested_return": 0.009888,
+  "shadow_invested_return": -0.007576,
+  "agent_invested_pct": 0.578,
+  "shadow_invested_pct": 0.9897,
   "version": "6"
  },
  {
@@ -441,10 +441,10 @@
   "agent_return": 0.01378,
   "shadow_return": -0.00255,
   "spy_return": -0.10003,
-  "agent_invested_return": 0.010173,
-  "shadow_invested_return": -0.006235,
-  "agent_invested_pct": 0.5782,
-  "shadow_invested_pct": 0.9903,
+  "agent_invested_return": 0.009888,
+  "shadow_invested_return": -0.007576,
+  "agent_invested_pct": 0.578,
+  "shadow_invested_pct": 0.989,
   "version": "6"
  },
  {
@@ -455,10 +455,10 @@
   "agent_return": 0.01983,
   "shadow_return": 0.01667,
   "spy_return": -0.05765,
-  "agent_invested_return": 0.023052,
-  "shadow_invested_return": 0.015075,
-  "agent_invested_pct": 0.4747,
-  "shadow_invested_pct": 0.9924,
+  "agent_invested_return": 0.022628,
+  "shadow_invested_return": 0.013681,
+  "agent_invested_pct": 0.4745,
+  "shadow_invested_pct": 0.9911,
   "version": "6"
  },
  {
@@ -469,10 +469,10 @@
   "agent_return": 0.02622,
   "shadow_return": 0.01622,
   "spy_return": -0.06223,
-  "agent_invested_return": 0.036232,
-  "shadow_invested_return": 0.014942,
-  "agent_invested_pct": 0.5025,
-  "shadow_invested_pct": 0.8783,
+  "agent_invested_return": 0.035613,
+  "shadow_invested_return": 0.01356,
+  "agent_invested_pct": 0.5022,
+  "shadow_invested_pct": 0.8769,
   "version": "6"
  },
  {
@@ -483,10 +483,10 @@
   "agent_return": 0.02985,
   "shadow_return": 0.02654,
   "spy_return": -0.06495,
-  "agent_invested_return": 0.042635,
-  "shadow_invested_return": 0.026751,
-  "agent_invested_pct": 0.5038,
-  "shadow_invested_pct": 0.8795,
+  "agent_invested_return": 0.041996,
+  "shadow_invested_return": 0.025367,
+  "agent_invested_pct": 0.5035,
+  "shadow_invested_pct": 0.8782,
   "version": "6"
  },
  {
@@ -497,10 +497,10 @@
   "agent_return": 0.02977,
   "shadow_return": 0.027,
   "spy_return": -0.06495,
-  "agent_invested_return": 0.042635,
-  "shadow_invested_return": 0.026751,
-  "agent_invested_pct": 0.5038,
-  "shadow_invested_pct": 0.8791,
+  "agent_invested_return": 0.041996,
+  "shadow_invested_return": 0.025367,
+  "agent_invested_pct": 0.5035,
+  "shadow_invested_pct": 0.8778,
   "version": "6"
  },
  {
@@ -511,10 +511,10 @@
   "agent_return": 0.02977,
   "shadow_return": 0.031,
   "spy_return": -0.04979,
-  "agent_invested_return": 0.04321,
-  "shadow_invested_return": 0.032184,
-  "agent_invested_pct": 0.4646,
-  "shadow_invested_pct": 0.8804,
+  "agent_invested_return": 0.04257,
+  "shadow_invested_return": 0.03077,
+  "agent_invested_pct": 0.4642,
+  "shadow_invested_pct": 0.879,
   "version": "6"
  },
  {
@@ -525,10 +525,10 @@
   "agent_return": 0.02977,
   "shadow_return": 0.03134,
   "spy_return": -0.04979,
-  "agent_invested_return": 0.04321,
-  "shadow_invested_return": 0.032184,
-  "agent_invested_pct": 0.4646,
-  "shadow_invested_pct": 0.8801,
+  "agent_invested_return": 0.04257,
+  "shadow_invested_return": 0.03077,
+  "agent_invested_pct": 0.4642,
+  "shadow_invested_pct": 0.8787,
   "version": "6"
  },
  {
@@ -539,10 +539,10 @@
   "agent_return": 0.0237,
   "shadow_return": 0.02173,
   "spy_return": -0.04378,
-  "agent_invested_return": 0.030589,
-  "shadow_invested_return": 0.021908,
-  "agent_invested_pct": 0.4617,
-  "shadow_invested_pct": 0.8795,
+  "agent_invested_return": 0.029971,
+  "shadow_invested_return": 0.020479,
+  "agent_invested_pct": 0.4613,
+  "shadow_invested_pct": 0.8781,
   "version": "6"
  },
  {
@@ -553,10 +553,10 @@
   "agent_return": 0.02253,
   "shadow_return": 0.01884,
   "spy_return": -0.03579,
-  "agent_invested_return": 0.027831,
-  "shadow_invested_return": 0.016834,
-  "agent_invested_pct": 0.5308,
-  "shadow_invested_pct": 0.9909,
+  "agent_invested_return": 0.027213,
+  "shadow_invested_return": 0.0154,
+  "agent_invested_pct": 0.5305,
+  "shadow_invested_pct": 0.9895,
   "version": "6"
  },
  {
@@ -567,10 +567,10 @@
   "agent_return": 0.02865,
   "shadow_return": 0.02855,
   "spy_return": -0.03603,
-  "agent_invested_return": 0.038268,
-  "shadow_invested_return": 0.026679,
+  "agent_invested_return": 0.038261,
+  "shadow_invested_return": 0.025247,
   "agent_invested_pct": 0.5429,
-  "shadow_invested_pct": 0.991,
+  "shadow_invested_pct": 0.9896,
   "version": "6"
  },
  {
@@ -581,10 +581,10 @@
   "agent_return": 0.02868,
   "shadow_return": 0.0244,
   "spy_return": -0.03562,
-  "agent_invested_return": 0.039153,
-  "shadow_invested_return": 0.023488,
+  "agent_invested_return": 0.039145,
+  "shadow_invested_return": 0.022056,
   "agent_invested_pct": 0.6049,
-  "shadow_invested_pct": 0.9919,
+  "shadow_invested_pct": 0.9906,
   "version": "6"
  },
  {
@@ -595,10 +595,10 @@
   "agent_return": 0.03667,
   "shadow_return": 0.02104,
   "spy_return": -0.0501,
-  "agent_invested_return": 0.050756,
-  "shadow_invested_return": 0.017084,
+  "agent_invested_return": 0.050748,
+  "shadow_invested_return": 0.015663,
   "agent_invested_pct": 0.6801,
-  "shadow_invested_pct": 0.989,
+  "shadow_invested_pct": 0.9876,
   "version": "6"
  },
  {
@@ -609,10 +609,10 @@
   "agent_return": 0.03648,
   "shadow_return": 0.01652,
   "spy_return": -0.0501,
-  "agent_invested_return": 0.050756,
-  "shadow_invested_return": 0.017084,
+  "agent_invested_return": 0.050748,
+  "shadow_invested_return": 0.015663,
   "agent_invested_pct": 0.6802,
-  "shadow_invested_pct": 0.9934,
+  "shadow_invested_pct": 0.992,
   "version": "6"
  },
  {
@@ -623,10 +623,10 @@
   "agent_return": 0.03648,
   "shadow_return": 0.0193,
   "spy_return": -0.0501,
-  "agent_invested_return": 0.050756,
-  "shadow_invested_return": 0.017084,
+  "agent_invested_return": 0.050748,
+  "shadow_invested_return": 0.015663,
   "agent_invested_pct": 0.6802,
-  "shadow_invested_pct": 0.9907,
+  "shadow_invested_pct": 0.9893,
   "version": "6"
  },
  {
@@ -637,10 +637,10 @@
   "agent_return": 0.03267,
   "shadow_return": 0.01596,
   "spy_return": -0.05915,
-  "agent_invested_return": 0.04473,
-  "shadow_invested_return": 0.014416,
+  "agent_invested_return": 0.044722,
+  "shadow_invested_return": 0.013005,
   "agent_invested_pct": 0.6254,
-  "shadow_invested_pct": 0.9913,
+  "shadow_invested_pct": 0.9899,
   "version": "6"
  },
  {
@@ -651,10 +651,10 @@
   "agent_return": 0.03248,
   "shadow_return": 0.01504,
   "spy_return": -0.05495,
-  "agent_invested_return": 0.045651,
-  "shadow_invested_return": 0.013503,
+  "agent_invested_return": 0.045643,
+  "shadow_invested_return": 0.012096,
   "agent_invested_pct": 0.6261,
-  "shadow_invested_pct": 0.974,
+  "shadow_invested_pct": 0.9727,
   "version": "6"
  },
  {
@@ -665,10 +665,10 @@
   "agent_return": 0.03357,
   "shadow_return": 0.02402,
   "spy_return": -0.05444,
-  "agent_invested_return": 0.046782,
-  "shadow_invested_return": 0.022995,
+  "agent_invested_return": 0.046774,
+  "shadow_invested_return": 0.021575,
   "agent_invested_pct": 0.5862,
-  "shadow_invested_pct": 0.9745,
+  "shadow_invested_pct": 0.9732,
   "version": "6"
  },
  {
@@ -679,10 +679,10 @@
   "agent_return": 0.02267,
   "shadow_return": 0.00088,
   "spy_return": -0.08217,
-  "agent_invested_return": 0.027453,
-  "shadow_invested_return": -0.001298,
+  "agent_invested_return": 0.027446,
+  "shadow_invested_return": -0.002686,
   "agent_invested_pct": 0.5815,
-  "shadow_invested_pct": 0.9734,
+  "shadow_invested_pct": 0.972,
   "version": "6"
  },
  {
@@ -693,10 +693,10 @@
   "agent_return": 0.02452,
   "shadow_return": -0.00334,
   "spy_return": -0.07983,
-  "agent_invested_return": 0.030515,
-  "shadow_invested_return": -0.004989,
+  "agent_invested_return": 0.030507,
+  "shadow_invested_return": -0.006383,
   "agent_invested_pct": 0.559,
-  "shadow_invested_pct": 0.9739,
+  "shadow_invested_pct": 0.9725,
   "version": "6"
  },
  {
@@ -707,10 +707,10 @@
   "agent_return": 0.0243,
   "shadow_return": -0.00234,
   "spy_return": -0.07983,
-  "agent_invested_return": 0.030515,
-  "shadow_invested_return": -0.004989,
+  "agent_invested_return": 0.030507,
+  "shadow_invested_return": -0.006383,
   "agent_invested_pct": 0.5592,
-  "shadow_invested_pct": 0.9729,
+  "shadow_invested_pct": 0.9715,
   "version": "6"
  },
  {
@@ -721,10 +721,10 @@
   "agent_return": 0.02093,
   "shadow_return": -0.01438,
   "spy_return": -0.09009,
-  "agent_invested_return": 0.024578,
-  "shadow_invested_return": -0.017148,
-  "agent_invested_pct": 0.6065,
-  "shadow_invested_pct": 0.9728,
+  "agent_invested_return": 0.024265,
+  "shadow_invested_return": -0.018533,
+  "agent_invested_pct": 0.6063,
+  "shadow_invested_pct": 0.9714,
   "version": "6"
  },
  {
@@ -735,10 +735,10 @@
   "agent_return": 0.00813,
   "shadow_return": -0.03329,
   "spy_return": -0.10165,
-  "agent_invested_return": 0.004376,
-  "shadow_invested_return": -0.036425,
-  "agent_invested_pct": 0.5751,
-  "shadow_invested_pct": 0.8842,
+  "agent_invested_return": 0.004062,
+  "shadow_invested_return": -0.037777,
+  "agent_invested_pct": 0.5749,
+  "shadow_invested_pct": 0.8828,
   "version": "6"
  },
  {
@@ -749,10 +749,10 @@
   "agent_return": 0.01302,
   "shadow_return": -0.0284,
   "spy_return": -0.09176,
-  "agent_invested_return": 0.012725,
-  "shadow_invested_return": -0.029825,
-  "agent_invested_pct": 0.5771,
-  "shadow_invested_pct": 0.8858,
+  "agent_invested_return": 0.012411,
+  "shadow_invested_return": -0.031193,
+  "agent_invested_pct": 0.5769,
+  "shadow_invested_pct": 0.8844,
   "version": "6"
  },
  {
@@ -763,10 +763,24 @@
   "agent_return": 0.01282,
   "shadow_return": -0.01576,
   "spy_return": -0.06176,
-  "agent_invested_return": 0.012288,
-  "shadow_invested_return": -0.015695,
-  "agent_invested_pct": 0.5314,
-  "shadow_invested_pct": 0.8871,
+  "agent_invested_return": 0.011993,
+  "shadow_invested_return": -0.018434,
+  "agent_invested_pct": 0.5312,
+  "shadow_invested_pct": 0.8845,
+  "version": "6"
+ },
+ {
+  "date": "2026-12-18",
+  "agent_equity": 610.57,
+  "shadow_value": 594.35,
+  "spy_value": 569.4,
+  "agent_return": 0.01762,
+  "shadow_return": -0.00942,
+  "spy_return": -0.051,
+  "agent_invested_return": 0.022328,
+  "shadow_invested_return": -0.008378,
+  "agent_invested_pct": 0.5341,
+  "shadow_invested_pct": 0.8879,
   "version": "6"
  }
 ]
