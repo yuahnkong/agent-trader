@@ -1,0 +1,363 @@
+{
+  "summary": "The tape is quiet for event risk. No held or menu name has an estimated print within 5 trading days (12-21 to 12-28, with 12-25 closed); the nearest is MSM on 01-06, 12 sessions out. There is no 4.01 or 4.02 anywhere, and no 8-K, 10-Q or 10-K on any name held as of my last memory (TLT, KR, SAM, DPZ, INCY, IDXX, VRSN, CARG, MSCI), except KR's routine 10-Q that follows its print. The input has no crypto, ETF, rates or Fed headline. The live company stories are off-book: political scrutiny of the DoorDash-Instacart deal (CART), Dropbox's founder handing the CEO role to Alkarmi (DBX 8-K 5.02), and unread 8-K 5.02s at BBY and UNFI. Caveat: my news_memory stops at 11-25, so I can't check continuity for 11-30 to 12-17. The outcomes of KR's 12-03 print and the 12-09 FOMC are not in my inputs, and the holdings list is as of 11-25 and may have changed.",
+  "event_risk": [
+    {
+      "symbol": "CART",
+      "risk": "medium",
+      "why": "Continues the 11-17 DOJ-review thread and escalates it politically. Democratic lawmakers questioned the proposed $17B DoorDash-Instacart deal (12-15), and Senator Warren opened an inquiry (12-17). DoorDash's committed financing (11-23) removed the funding break path, so regulatory and political timing is now the whole spread risk. A senator's inquiry is not a DOJ action, and the input has no second request, suit or close date. No filings. Next earnings 2027-02-11 (file estimate). Not known to be held.",
+      "date": null
+    },
+    {
+      "symbol": "DBX",
+      "risk": "medium",
+      "why": "8-K 5.02/7.01/9.01 filed 12-16, matched to the 12-16/12-17 headlines: Ashraf Alkarmi becomes sole CEO, co-founder Drew Houston moves to Executive Chairman, and two directors join the board. This is a founder-CEO handover. 'Sole CEO' suggests Alkarmi shared the role before (inference). It may also explain the 10-28 5.02 that aged out unread, but the input cannot confirm that. The 7.01 is probably the furnished press release (inference). No 4.01 or 4.02. Next 2027-02-18 (file estimate). Not known to be held.",
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "BBY",
+      "risk": "medium",
+      "why": "8-K 5.02/7.01/9.01 filed 12-11 is an officer or director change, and no headline explains it. The two BBY-tagged items are a YouGov holiday ad-awareness note and a Balfour Beatty appointment (mis-tag again: Balfour Beatty's London ticker is BBY). I can see only the item numbers, so I can't say whether this is a C-suite departure. Read the filing before any BBY proposal. Reported 11-24; next 2027-03-02 (file estimate). Not known to be held.",
+      "date": "2026-12-11"
+    },
+    {
+      "symbol": "UNFI",
+      "risk": "medium",
+      "why": "8-K 5.02/5.03/5.07/9.01 filed 12-16. Item 5.07 is the annual-meeting vote and 5.03 a bylaw or charter amendment, both routine. The 5.02 could be routine meeting business (director election or a plan approval) or an officer change; the input has no headline that says which. The file's next estimate has moved from 12-01 to 2027-03-09, which implies the 12-01 print came and went. That is an inference, because the 8-K 2.02 falls outside the 7-day window. The produce-distribution item is noise. Not known to be held.",
+      "date": "2026-12-16"
+    },
+    {
+      "symbol": "BTC/USD",
+      "risk": "medium",
+      "why": "No BTC-tagged item in the input. My last datum is still 11-16 (about $64K after a fifth leg down, ETF outflows, no exchange failure). I hold medium because the risk is unmeasured, not because it has fallen. No regulation or exchange-failure item. Not held as of 11-25.",
+      "date": null
+    },
+    {
+      "symbol": "ETH/USD",
+      "risk": "medium",
+      "why": "No ETH-tagged item. The last data (death cross, ETF outflows) is from mid-November. Unmeasured, not lower. Not held as of 11-25.",
+      "date": null
+    },
+    {
+      "symbol": "TLT",
+      "risk": "low",
+      "why": "Held (as of 11-25). No rates, Fed or Treasury headline in the 72-hour window. The 12-09 FOMC, my last dated event for this sleeve, has passed, but the input has no item on the decision, so I can't say whether the December hike that was priced in on 11-16 happened. The input has no next dated macro event. Low because nothing is scheduled within 5 sessions that I can see; the actual risk is unmeasured.",
+      "date": null
+    },
+    {
+      "symbol": "KR",
+      "risk": "low",
+      "why": "Held (as of 11-25). The 10-Q for the quarter ended 11-07, filed 12-11, confirms the company-confirmed 12-03 Q3 print happened. The input does not show the result. Next 2027-03-04 (file estimate, last year's date + 364 days, approximate). New item: about $2B of 2026 capital investment (34 major projects, 250 remodels, 12-17). It describes a capex program, not a guidance change. The other KR items are vendor launches (noise). The Grubhub sounding-out (11-22/11-23) and the baby-food report have no follow-up in the window, so as far as my input shows, both came to nothing. No cyber item, so the stored cyber clause is untouched. No 8-K.",
+      "date": "2027-03-04"
+    },
+    {
+      "symbol": "SAM",
+      "risk": "low",
+      "why": "Held (as of 11-25). The only SAM-tagged item, 'Starcore Reports Second Quarter Fiscal 2027 Results', is Starcore International Mines (TSX: SAM), a mis-tag. No filings. The 11-19 8-K 5.02 (CEO handover to Hodges) aged out unread around 11-27 and closes by expiry. Koch's continuing role is still unstated in any input. Next 2027-02-23 (file estimate).",
+      "date": "2027-02-23"
+    },
+    {
+      "symbol": "DPZ",
+      "risk": "low",
+      "why": "Held (as of 11-25). Lowered from medium. The 11-23/11-24 negative-sentiment thread (EVP Garrido's ~$993K sale, BNP's Underperform/$295 initiation) has no follow-up in this window: no second downgrade, insider sale or filing. On my input it came to nothing more. The one item (12-17) is a franchisee data vendor's privacy certification, noise. No filings. Next 2027-02-22 (file estimate).",
+      "date": "2027-02-22"
+    },
+    {
+      "symbol": "INCY",
+      "risk": "low",
+      "why": "Held (as of 11-25). INCY presented new data for INCA033989 and latarcibart at ASH 2026 (12-15). Several firms updated ratings and price targets the same day (J.P. Morgan, BofA, Citi), and BofA raised its PT to $169 from $168, Buy kept (12-16). The summaries don't give the direction of the J.P. Morgan and Citi moves. This continues the positive sell-side drift that began with Mizuho's $148 on 11-20 after the 11-13 MAESTRA-3 drop. No 8-K. Next 2027-02-09 (file estimate).",
+      "date": "2027-02-09"
+    },
+    {
+      "symbol": "IDXX",
+      "risk": "low",
+      "why": "Held (as of 11-25). No headline or filing. Next 2027-02-01 (file estimate).",
+      "date": "2027-02-01"
+    },
+    {
+      "symbol": "VRSN",
+      "risk": "low",
+      "why": "Held (as of 11-25). Its Open Secure AI Alliance membership is noise. No filings. Next 2027-02-04 (file estimate).",
+      "date": "2027-02-04"
+    },
+    {
+      "symbol": "CARG",
+      "risk": "low",
+      "why": "Held (as of 11-25). A consumer pricing-transparency survey is noise. No filings. Next 2027-02-18 (file estimate).",
+      "date": "2027-02-18"
+    },
+    {
+      "symbol": "MSCI",
+      "risk": "low",
+      "why": "Held (as of 11-25). Wells Fargo raised its PT to $765 from $720 (12-15). The private software loan write-down data and the annual ESG ratings release are MSCI publishing its own products, so they are business as usual; the write-downs are not MSCI's own exposure. No filings. Next 2027-01-27 (file estimate, 26 sessions out).",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "MSM",
+      "risk": "low",
+      "why": "Nearest earnings in the file: 2027-01-06 (approximate), 12 trading days out, so outside the window. The 8-K 7.01/9.01 filed 12-15 matches the same-day $0.89 regular dividend declaration (inference: furnished release). Sold 11-11.",
+      "date": "2027-01-06"
+    },
+    {
+      "symbol": "WDFC",
+      "risk": "low",
+      "why": "8-K 5.07/8.01/9.01 filed 12-15: annual-meeting vote plus an 8.01 'other event'. No headline explains the 8.01; a dividend declaration around the meeting is the likely reading (inference). Next 2027-01-07 (file estimate), 13 sessions out. Not known to be held.",
+      "date": "2027-01-07"
+    },
+    {
+      "symbol": "LRN",
+      "risk": "low",
+      "why": "8-K 5.07 (12-14), the annual-meeting vote, routine. Next 2027-01-26.",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "ADBE",
+      "risk": "low",
+      "why": "The file's next estimate moved from 12-09 to 2027-03-11, which implies the December print happened. No 8-K 2.02 is in the 7-day window (12-11 onward), so that is unverified. KeyBanc upgraded ADBE to Sector Weight from Underweight (12-16). The Narayen Family Trust filed to sell 100,000 shares (12-16), which is sentiment with plan status unknown and no 5.02. Other items are awards and product news. Not known to be held.",
+      "date": "2027-03-11"
+    },
+    {
+      "symbol": "AYI",
+      "risk": "low",
+      "why": "No item or filing. Next 2027-01-07 (file estimate), 13 sessions out.",
+      "date": "2027-01-07"
+    },
+    {
+      "symbol": "EXEL",
+      "risk": "low",
+      "why": "No item or filing. Next 2027-01-11 (file estimate). My 11-13 note called this estimate possibly stale (EXEL reported 10-29), so treat it as approximate. Sold 11-20.",
+      "date": "2027-01-11"
+    },
+    {
+      "symbol": "GRDN",
+      "risk": "low",
+      "why": "No item or filing. Next 2027-01-12 (file estimate). The 11-25 S&P SmallCap 600 addition is old news.",
+      "date": "2027-01-12"
+    },
+    {
+      "symbol": "FAST",
+      "risk": "low",
+      "why": "Barclays raised its PT to $52 from $46 (12-16); the 25-years-in-Singapore item is noise. No filings. Next 2027-01-19. Sold 11-20.",
+      "date": "2027-01-19"
+    },
+    {
+      "symbol": "RRC",
+      "risk": "low",
+      "why": "No item. The pending EQT all-stock acquisition is still the live risk. Next 2027-01-20.",
+      "date": "2027-01-20"
+    },
+    {
+      "symbol": "CVS",
+      "risk": "low",
+      "why": "Lowered from medium. No new item on the two Medicare Advantage proposals (11-20 audit-recovery, 11-23 Star Ratings) in this window. They are unresolved in my input, but the thread has not grown. New: the Somerset distribution center closes in 2027 (a cost action), and CVS Health Ventures co-led Ellipsis Health's $70M round. The rest is PR noise. No filings. Next 2027-02-09 (file estimate). Not known to be held.",
+      "date": "2027-02-09"
+    },
+    {
+      "symbol": "CLX",
+      "risk": "low",
+      "why": "Citi raised its PT to $118 from $95 (12-16), a large raise. No filings. Next 2027-02-02. Not known to be held.",
+      "date": "2027-02-02"
+    },
+    {
+      "symbol": "DECK",
+      "risk": "low",
+      "why": "Jefferies cut its PT to $100 from $110 (12-16). No filings. Next 2027-01-28.",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "TPR",
+      "risk": "low",
+      "why": "Jefferies cut its PT to $130 from $135 (12-16), minor. Next 2027-02-04.",
+      "date": "2027-02-04"
+    },
+    {
+      "symbol": "AAPL",
+      "risk": "low",
+      "why": "Apple and Micron signed an $8.5B U.S. memory agreement for Apple's in-house modems (12-16), a supply-chain commitment. The other items are minor: the UK CMA said Apple is meeting its App Store commitments, ESET found iOS malware, and the rest are a leak lawsuit, Houston Mac mini assembly and Siri features. Next 2027-01-28.",
+      "date": "2027-01-28"
+    },
+    {
+      "symbol": "NYT",
+      "risk": "low",
+      "why": "Expanded AI content-licensing deal with Google (12-15), a company-specific positive with no terms given. The editor appointment is noise. Next 2027-02-03.",
+      "date": "2027-02-03"
+    },
+    {
+      "symbol": "GRMN",
+      "risk": "low",
+      "why": "An insider sold about $1.45M of stock (12-18), sentiment only. There is also a Tainan, Taiwan manufacturing investment ('9 billion', currency not stated, likely TWD by inference), a Vuzix waveguide collaboration and product news. No filings. Next 2027-02-17.",
+      "date": "2027-02-17"
+    },
+    {
+      "symbol": "HWM",
+      "risk": "low",
+      "why": "$120M Muskegon County facility investment, routine capex. Next 2027-02-11.",
+      "date": "2027-02-11"
+    },
+    {
+      "symbol": "MCO",
+      "risk": "low",
+      "why": "Ratings actions (First Horizon upgrade, Foxconn A2, MuniFin outlook) are business as usual. No filings. Next 2027-02-17. Sold 11-19.",
+      "date": "2027-02-17"
+    },
+    {
+      "symbol": "WMT",
+      "risk": "low",
+      "why": "Myntra won temporary relief in India's foreign-investment case (12-16), a subsidiary legal matter. The other items (AI-agent research, an exclusive hair-care line) are noise. No filings. Next 2027-02-18 (file estimate). Sale approved 11-23.",
+      "date": "2027-02-18"
+    },
+    {
+      "symbol": "ADSK",
+      "risk": "low",
+      "why": "No item or filing. Reported 11-24; the file's next estimate is now 2027-02-25.",
+      "date": "2027-02-25"
+    },
+    {
+      "symbol": "ONC",
+      "risk": "low",
+      "why": "Tevimbra public funding in Ontario (12-17), a minor regional reimbursement win. Next 2027-02-25.",
+      "date": "2027-02-25"
+    },
+    {
+      "symbol": "GLD",
+      "risk": "low",
+      "why": "No gold, rates or Fed item. The file's 2027-02-03 'earnings' date is a data artifact for an ETF.",
+      "date": null
+    },
+    {
+      "symbol": "ULS",
+      "risk": "low",
+      "why": "Four certification-program items (Eaton transformer, plug-in solar, exoskeletons, robotics cables), routine business. Next 2027-02-18.",
+      "date": "2027-02-18"
+    },
+    {
+      "symbol": "EXLS",
+      "risk": "low",
+      "why": "Everest Group 'Leader' ranking, noise. Next 2027-02-23.",
+      "date": "2027-02-23"
+    },
+    {
+      "symbol": "CALX",
+      "risk": "low",
+      "why": "Customer investment case study (EceFiber), noise. Next 2027-01-27.",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "BJRI",
+      "risk": "low",
+      "why": "New restaurant opening, noise. Next 2027-02-24.",
+      "date": "2027-02-24"
+    },
+    {
+      "symbol": "UGI",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-04.",
+      "date": "2027-02-04"
+    },
+    {
+      "symbol": "LOGI",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-01-26.",
+      "date": "2027-01-26"
+    },
+    {
+      "symbol": "TTEK",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-01-27.",
+      "date": "2027-01-27"
+    },
+    {
+      "symbol": "MLI",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-02.",
+      "date": "2027-02-02"
+    },
+    {
+      "symbol": "MTCH",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-02.",
+      "date": "2027-02-02"
+    },
+    {
+      "symbol": "RL",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-04.",
+      "date": "2027-02-04"
+    },
+    {
+      "symbol": "SBH",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-08.",
+      "date": "2027-02-08"
+    },
+    {
+      "symbol": "GPOR",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-23.",
+      "date": "2027-02-23"
+    },
+    {
+      "symbol": "DORM",
+      "risk": "low",
+      "why": "No news or filings. Next 2027-02-24.",
+      "date": "2027-02-24"
+    },
+    {
+      "symbol": "FTDR",
+      "risk": "low",
+      "why": "No news or filings. The 11-12 8-K 5.02 aged out unread; read it before any FTDR proposal. Next 2027-02-25.",
+      "date": "2027-02-25"
+    }
+  ],
+  "notable": [
+    {
+      "symbol": "CART",
+      "headline": "Elizabeth Warren Investigates DoorDash's Billion-Dollar Bid for Instacart (12-17); DoorDash's Proposed $17 Billion Acquisition of Instacart Faces Scrutiny from Lawmakers (12-15)",
+      "read": "Second and third steps in the regulatory thread after the 11-17 DOJ review. Two political items in three sessions means the scrutiny is building, not fading. Congressional letters don't block deals on their own, but they can stiffen an antitrust review and stretch the timeline. With financing done (11-23), the $65 spread is now mostly a regulatory-timing bet."
+    },
+    {
+      "symbol": "DBX",
+      "headline": "Dropbox Appoints Ashraf Alkarmi as CEO and Drew Houston as Executive Chairman (12-16)",
+      "read": "Explains the 12-16 8-K 5.02. This is a founder stepping back to the chair, the same pattern as SAM's 11-19 handover. It is a governance event rather than a distress signal: no 4.01 or 4.02, and Houston stays. It is the first DBX filing I can read from a headline after the unread 10-28 5.02 and 11-05 7.01/8.01."
+    },
+    {
+      "symbol": "INCY",
+      "headline": "Incyte Presents New Clinical Data for INCA033989 and Latarcibart at ASH 2026 (12-15); BofA Securities Adjusts Price Target on Incyte to $169, maintains Buy (12-16)",
+      "read": "On a held name (as of 11-25), the post-MAESTRA-3 thread keeps turning more constructive. Mizuho's $148 on 11-20 is now followed by data at ASH and a cluster of rating updates. The input doesn't give the data's quality or the direction of the J.P. Morgan and Citi moves, so this is sentiment, not a thesis clause. It is no failed pivotal trial and no 8-K."
+    },
+    {
+      "symbol": "KR",
+      "headline": "The Kroger Co. Reports Nearly $2 Billion in 2026 Capital Investment (12-17); 10-Q filed 12-11",
+      "read": "Held (as of 11-25). The 10-Q closes my 11-23 to 11-25 pre-print flag: the 12-03 print happened. I can't grade it from this input. The capex release recaps the year's investment and is not guidance. The Grubhub sounding-out has had no follow-up for over three weeks in my input, so I mark that flag as having come to nothing so far."
+    },
+    {
+      "symbol": "DPZ",
+      "headline": "No negative follow-up to the 11-23 EVP sale and the 11-24 BNP Underperform initiation",
+      "read": "Held (as of 11-25). The two-sessions-of-negative-sentiment flag I raised on 11-24 did not deepen in the input: there was no second downgrade, insider sale or filing. I am closing it at low as having come to nothing so far. That is the kind of sentiment-only flag the system should learn to discount unless a second source arrives."
+    },
+    {
+      "symbol": "ADBE",
+      "headline": "KeyBanc Upgrades Adobe to Sector Weight (12-16); Narayen Family Trust Files to Sell Adobe Shares (12-16)",
+      "read": "After the print, a bear moved to neutral while the CEO's family trust filed to sell 100,000 shares. The sell filing is sentiment with plan status unknown. The file's next estimate has rolled to 2027-03-11, so the December print is past (inferred; the 8-K 2.02 falls outside the 7-day window). Not known to be held."
+    },
+    {
+      "symbol": "NYT",
+      "headline": "The New York Times Company Signs AI Content Licensing Agreement with Google (12-15)",
+      "read": "A company-specific revenue line with an AI platform. The input gives no terms. Relevant only if NYT is on the menu."
+    },
+    {
+      "symbol": "AAPL",
+      "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory (12-16)",
+      "read": "A large onshore supply commitment tied to Apple's in-house modem. It matters more for Micron than for Apple's near-term numbers. Not an event risk."
+    },
+    {
+      "symbol": "SAM",
+      "headline": "Starcore Reports Second Quarter Fiscal 2027 Results (12-16)",
+      "read": "Mis-tagged: Starcore International Mines (TSX: SAM), not Boston Beer. Ignore it, like the earlier BBY (Balfour Beatty), MSM (Metalsource), CLX (Calnex) and SMG (Swiss Marketplace) tags. Balfour Beatty shows up under BBY again today."
+    },
+    {
+      "symbol": "TLT",
+      "headline": "No rates, Fed, Treasury, crypto or ETF-tagged headline in the 72-hour window",
+      "read": "A quiet tape for the ETF and crypto sleeves is a finding, but here it is mostly a blind spot. The 12-09 FOMC has passed, and nothing in my inputs says what the Fed did, so the TLT sleeve's macro risk can't be read from the news file. The Market Analyst's figures are the better guide today."
+    }
+  ]
+}

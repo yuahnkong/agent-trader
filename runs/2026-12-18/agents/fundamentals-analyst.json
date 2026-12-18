@@ -1,0 +1,173 @@
+{
+  "summary": "The 12-15 menu has 44 names. The strongest pass every test that rests on reported cash, with complete F-score data: VRSN (F9/9, CFO $1,091M vs NI $826M), CARG (top of Technology, CFO $295M vs NI $156M) and AAPL (F9/9, the freshest fiscal year on the menu). Main concerns: ONC's amended filing; CLX's data, which still comes from the FY ending 2025-06-30; DORM's CFO at about half of net income; and two acquisition targets (CART and RRC) whose prices now follow their deals, not their fundamentals. No lesson in learning.json names the fundamentals analyst, and I have no graded calls, so neither shaped this ranking. I kept the L3 caveat (the SIC label is not the business) in the label flags because the PM and Proposer use it.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "F-score 9 of 9 computable tests. Gross profitability 1.10 at the 99.3rd percentile of Technology. CFO $1,091M is above net income of $826M, and NI is about half of its $1,657M revenue. The 252-day vol of 0.286 is among the calmest on the menu.",
+      "concerns": "FY ended 2025-12-31, so the numbers are about a year old; the FY2026 10-K is due around February. A rank claim like this goes stale, so it should not be stored as thesis text (L6)."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 2,
+      "why": "Top of Technology (gp_sector_pct 1.0, gross profitability 1.27). CFO of $295M is nearly double the $156M of net income. F8 of 9 computable tests, and the only miss is current_ratio_improved.",
+      "concerns": "Its vol of 0.413 is close to the 0.455 cutoff, so it could leave the calmer half. FY2025 data is about a year old. The SIC code reads data processing, and the business is an online auto marketplace, so the Technology label is loose."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 3,
+      "why": "F9 of 9 on the freshest fiscal year on the menu (FY ended 2026-09-26, known since 11-03). CFO $145.1B is above NI $132.2B. It has the lowest vol on the menu (0.253) and the deepest liquidity.",
+      "concerns": "At 0.891 its in-sector percentile is lower than the names above it. Gross profitability of 0.58 is good but well short of VRSN or CARG."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 4,
+      "why": "F9 of 9. Gross profitability 0.54 at the 94.5th percentile of Industrials. CFO of $416M against NI of $255M is strong cash backing.",
+      "concerns": "Vol 0.422 is near the cutoff. News memory says an 8-K 5.02 filed 11-12 aged out unread; read it before any proposal. The home-warranty business is a loose fit for Industrials."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 5,
+      "why": "F8 of 9. Gross profitability 0.79 at the 93.9th percentile of Health Care. CFO $1,182M is above NI $1,059M, and NI is about a quarter of revenue.",
+      "concerns": "CFO is only modestly above NI, so the cash cushion is thinner than VRSN's or CARG's. FY2025 data."
+    },
+    {
+      "symbol": "NYT",
+      "rank": 6,
+      "why": "F9 of 9. CFO $584M against NI $344M. Vol 0.331.",
+      "concerns": "Lower in-sector rank (0.833) and gross profitability of 0.48. FY2025 data."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 7,
+      "why": "F8 of 9 on a FY ended 2026-06-27. Gross profitability 0.93 at the 94.3rd percentile of Consumer Discretionary. CFO $1,979M against NI $1,528M.",
+      "concerns": "Vol 0.414 is near the cutoff."
+    },
+    {
+      "symbol": "MSM",
+      "rank": 8,
+      "why": "F9 of 9 on a recent fiscal year (ended 2026-08-29, known since 10-22). CFO of $306.5M is above NI of $222.6M, and vol is 0.333.",
+      "concerns": "Labeled Consumer Discretionary, but the business is industrial MRO distribution. Its 0.822 percentile is measured against the wrong peers, so treat it as an Industrials name. The 10-27 MSM buy graded wrong at 20 sessions on overlap with FAST (L3 evidence), and FAST is also on the menu."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 9,
+      "why": "F8 of 9 with complete data, and CFO of $792M is above NI of $602M. Gross profitability of 1.15 is the highest on the menu after CARG.",
+      "concerns": "The 1.0 Consumer Staples percentile is an artifact of the 'Wholesale-Groceries' SIC code. DPZ is a restaurant franchisor, and its small asset base inflates gross profitability. It fails leverage_not_up. Ranked on absolute cash quality, not on the sector rank."
+    },
+    {
+      "symbol": "INCY",
+      "rank": 10,
+      "why": "F8 of 9. Gross profitability 0.69 at the 90.1st percentile of Health Care. CFO of $1,413M is above NI of $1,287M. Vol is 0.333.",
+      "concerns": "The SIC code reads 'commercial research', but INCY is a commercial-stage drug company. Revenue concentration and pipeline risk don't appear in these tests. Treat it as one Health Care sleeve with IDXX."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "ONC",
+      "flag": "Pre-computed flag: amended 10-K/10-Q in the last two years (possible restatement). It also fails no_dilution and leverage_not_up. NI of $287M is small against $5.3B of revenue, and CFO of $1,128M is far above it, so the reported earnings may not tell the whole story.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "Stale fiscal year. fy_end is 2025-06-30, known since 2025-08-08, so the FY2026 10-K (year ended June 2026) is not in the data, and the F7 and the 0.817 percentile rest on numbers about 17 months old. Do not use until refreshed. It also fails leverage_not_up and current_ratio_improved.",
+      "severity": "high"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO of $113.6M is only about 56% of NI of $204.2M (fails cfo_exceeds_net_income). These are earnings without cash behind them, likely working capital or inventory. It is also labeled Industrials, though the business is auto parts.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CART",
+      "flag": "News memory says DoorDash agreed to acquire it at $65 (8-K 1.01, 10-29), with a DOJ review open. At a $56.44 close the price tracks the deal spread and antitrust odds, not fundamentals. The Industrials label is also wrong for a grocery-delivery platform.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "Pending all-stock acquisition by EQT (8-K 1.01, 10-26, per news memory), so the price follows EQT. It also fails leverage_not_up and gross_margin_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Thin earnings: NI of $1.77B on $402B of revenue, with CFO of $10.6B far above it. It fails roa_improved and no_dilution. The Consumer Staples label hides a health-insurance and PBM business under open Medicare Advantage rule proposals (news memory 11-20 and 11-23).",
+      "severity": "medium"
+    },
+    {
+      "symbol": "DPZ",
+      "flag": "The sector label is an artifact: 'Wholesale-Groceries' SIC under Consumer Staples, while the business is a restaurant franchisor. It fails leverage_not_up, and its asset-light balance sheet inflates gross profitability.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO of $755.4M is slightly below NI of $765.2M (fails cfo_exceeds_net_income), a mild accrual signal. It also fails asset_turnover_improved.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO of $1,633M is slightly below NI of $1,664M (fails cfo_exceeds_net_income). It is labeled Industrials, but much of the business is consumer electronics.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable is 8 because no_dilution has no data, so its F7 is out of 8, not 9. Vol of 0.433 is the closest on the menu to the cutoff. News memory (11-25) notes an S&P SmallCap 600 addition at an all-time high, which is a flow effect, not a fundamental one.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CALX",
+      "flag": "Thin earnings: NI of $17.9M on $1.0B of revenue, so most of the F-score rests on small numbers, though CFO of $135M backs them. The Communication label is loose for a telecom equipment and software supplier.",
+      "severity": "low"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Thin earnings (NI of $84M on $31.2B of revenue). It fails no_dilution, and vol of 0.427 is near the cutoff.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Labeled Industrials, but the business is financial data and indexes (same SIC artifact as MCO, per L3). It fails leverage_not_up.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MCO",
+      "flag": "Labeled Industrials, but the business is credit ratings and data. It fails leverage_not_up, and with MSCI it forms one financial-data sleeve.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Labeled Consumer Discretionary (retail SIC), but the business is industrial MRO distribution, the same business as MSM.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Labeled Technology, but the business is lighting and building equipment. The up-to-$400M delayed-draw term loan from 11-20 (news memory) is not in the FY2026 figures.",
+      "severity": "low"
+    },
+    {
+      "symbol": "HWM",
+      "flag": "Labeled Materials on its SIC code, but the business is aerospace components (Industrials).",
+      "severity": "low"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "FY ended 2025-11-28. FY2026 has just closed and its 10-K is not in the data yet, so the figures are about to be superseded. It fails leverage_not_up.",
+      "severity": "low"
+    },
+    {
+      "symbol": "ULS",
+      "flag": "Fails no_dilution and roa_improved.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GPOR",
+      "flag": "Fails no_dilution and leverage_not_up.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "IEF",
+      "note": "IEF is a Treasury ETF, so it can never pass a stock screen built on SEC filings and F-scores. Its absence from the menu says nothing about it and is not a reason to review or sell. Judge it on its rates role (Market Analyst) and its stored clauses. Learning.json records IEF as sold on 11-13, so if it is held now it is a later re-entry. Check that its thesis and stop come from that new fill (L6)."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.4,
+  "summary": "SPY bounced 2.22% in five sessions but is still 1.98% under its 200-day (716.80 vs 731.28). The bounce was narrow: it came from Technology (+7.32%) and QQQ (+5.50%), while equal-weight RSP gained only 0.15% and defensives sold off. Realized volatility is 30.4%, about twice the one-year 15.8%, so a 5-day move of more than 1% either way is the likely outcome. I lean toward this tech-led relief rally failing below the 200-day rather than breaking through it. Keep equity appetite small, and if adding anything, prefer intermediate Treasuries over long duration, gold or crypto. This is a low-confidence call because volatility and credit point the other way.",
+  "reasons": [
+    "Regime: SPY closed at 716.80, 1.98% below its 200-day of 731.28 (above_sma200 false). The 21-day return is -1.82% and the 63-day is -5.59%, so the 5-day +2.22% is a bounce inside a downtrend, not a trend change.",
+    "Breadth does not confirm. Over 5 days RSP returned +0.15% and IWM +0.71%, against SPY +2.22%, QQQ +5.50% and XLK +7.32%. XLK is still 4.23% below its 200-day with a 63-day return of -12.62%, and IWM is 4.77% below its 200-day.",
+    "Volatility is high. SPY's 20-day realized vol is 30.41% against 15.81% over 252 days. Below the 200-day at that level, the most likely 5-day outcome is a move of more than 1%, so I am not taking neutral as a safe default.",
+    "Track record: my 5-day stance record is 13 right and 9 wrong (0.591). That beats always-risk-off at 0.545 and always-neutral at 0.364, but only narrowly. My risk-on calls on 11-10, 11-11 and 11-16 all came after bounces below or near the 200-day, and all were wrong (SPY -2.33%, -3.90%, -2.39%). Today has the same setup, and that history weighs toward risk-off.",
+    "Counter-evidence, and the reason confidence is only 0.4: VIXY fell 11.59% over 5 days and 7.38% over 21 days, and HYG rose 0.41% over 5 days and 0.04% over 21 days. Volatility is easing and high-yield credit is not under stress. Both fit a rally that keeps going.",
+    "The defensive rotation is real. Over 5 days XLP fell 2.10%, XLV 1.02% and XLU 0.37% while XLK rose 7.32%. XLP's 21-day return is now -3.76%, so Staples has lost its earlier lead, although it is still 4.02% above its 200-day.",
+    "Strong dollar, cyclicals and real assets falling: UUP is up 2.71% over 21 days and 6.87% over 63 days and sits 6.97% above its 200-day. Over 21 days XLE fell 7.37% and XLB 4.66%. GLD is down 15.45% over 63 days and BTC 45.49%. That is a liquidation and tightening backdrop, not an expansion.",
+    "Duration moved against stocks this week: TLT fell 1.19% and IEF 0.37% over 5 days while SPY rose 2.22%. Over 21 days TLT is +1.70% and IEF +1.18%, and TLT is 1.56% under its 200-day (inside 4%). SPY's 5-day return is positive, so a relative test that only applies when SPY's 5-day return is negative does not apply today."
+  ],
+  "sector_tilts": {
+    "favor": ["Communication", "Real Estate"],
+    "avoid": ["Energy", "Materials", "Financials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "The regime filter is off. VOO is 1.98% and VTI 1.88% below their 200-day, with 21-day returns of -1.82% and -1.52%. VNQ is the only equity sleeve above its 200-day (+1.91%), with a 21-day return of +1.07%, a 63-day return of +4.13% and the lowest volatility of the equity sleeves at 14.5%. It is the most attractive equity sleeve once the filter allows equities. International is weaker than the US: VXUS is down 8.56% over 63 days and 5.39% below its 200-day, VWO down 10.17% and 6.66% below. QQQ's +1.59% over 21 days is a 5-day bounce in a fund still 2.71% under its 200-day, with 24.5% volatility. Prefer US core over international, and VNQ over QQQ.",
+    "bonds_gold": "Intermediate Treasuries look best: IEF is up 1.18% over 21 days and 1.44% over 63 days, sits 0.39% below its 200-day and has 5.3% volatility. BND is +0.84% over 21 days and 0.14% below its 200-day. TLT is up 1.70% over 21 days but fell 1.19% this week as long yields rose into the equity bounce. It is 1.56% under its 200-day with 10.1% volatility. TLT is the riskier way to hold duration, and I would not add to it on this week's move. SHY is steady (+0.36% over 21 days). Avoid gold: GLD is down 15.45% over 63 days and 3.77% over 21 days, 13.94% below its 200-day with 30.4% volatility, and the dollar is strong. It has not been working as a hedge.",
+    "crypto": "Avoid. BTC is down 26.0% over 21 days and 45.49% over 63 days, 35.23% below its 200-day with 49.3% volatility. ETH is down 14.94% over 21 days and 41.16% over 63 days, 29.76% below its 200-day with 61.7% volatility. Both are still falling while equities bounce, and there is no sign of a bottom in the packet."
+  },
+  "watch": [
+    "An SPY close above its 200-day (731.28), about 2.0% above today's close, would flip me to risk-on.",
+    "RSP's and IWM's 5-day returns catching up with SPY's would mean the rally is broadening, which argues for risk-on.",
+    "VIXY rising again after its 11.59% 5-day drop, or HYG's 21-day return (+0.04%) turning negative, would strengthen risk-off.",
+    "If SPY's 5-day return turns negative while TLT and IEF also fall, bonds are not hedging, and that would argue for less duration.",
+    "XLP's 21-day return is now -3.76%. If Staples keeps falling while SPY rises, the defensive leadership of November is over.",
+    "Data caveat: learning.json is stale. Its graded calls run to 11-18 and its lessons and news memory to 11-25, so nothing between then and this 12-18 run has been reviewed. No current lesson applies to the Market Analyst."
+  ]
+}

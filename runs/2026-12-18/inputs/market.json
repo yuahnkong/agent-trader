@@ -1,0 +1,380 @@
+{
+ "regime": {
+  "as_of": "2026-12-17",
+  "spy_close": 716.8,
+  "sma200": 731.28,
+  "above_sma200": false,
+  "pct_from_sma200": -0.0198
+ },
+ "spy_realized_vol_20d": 0.3041,
+ "spy_realized_vol_252d": 0.1581168673855616,
+ "broad": [
+  {
+   "symbol": "SPY",
+   "label": "S&P 500",
+   "as_of": "2026-12-17",
+   "close": 716.8,
+   "ret_5d": 0.0222,
+   "ret_21d": -0.0182,
+   "ret_63d": -0.0559,
+   "pct_from_sma200": -0.0198
+  },
+  {
+   "symbol": "QQQ",
+   "label": "Nasdaq 100",
+   "as_of": "2026-12-17",
+   "close": 667.39,
+   "ret_5d": 0.055,
+   "ret_21d": 0.0159,
+   "ret_63d": -0.074,
+   "pct_from_sma200": -0.0271
+  },
+  {
+   "symbol": "IWM",
+   "label": "Russell 2000 (small caps)",
+   "as_of": "2026-12-17",
+   "close": 264.92,
+   "ret_5d": 0.0071,
+   "ret_21d": -0.0113,
+   "ret_63d": -0.0637,
+   "pct_from_sma200": -0.0477
+  },
+  {
+   "symbol": "RSP",
+   "label": "S&P 500 equal weight (breadth)",
+   "as_of": "2026-12-17",
+   "close": 212.57,
+   "ret_5d": 0.0015,
+   "ret_21d": -0.0148,
+   "ret_63d": 0.0051,
+   "pct_from_sma200": 0.0149
+  },
+  {
+   "symbol": "VIXY",
+   "label": "short-term VIX futures (volatility proxy; decays over time)",
+   "as_of": "2026-12-17",
+   "close": 19.46,
+   "ret_5d": -0.1159,
+   "ret_21d": -0.0738,
+   "ret_63d": 0.1387,
+   "pct_from_sma200": -0.1385
+  },
+  {
+   "symbol": "SHY",
+   "label": "1-3y Treasuries",
+   "as_of": "2026-12-17",
+   "close": 81.09,
+   "ret_5d": 0.0005,
+   "ret_21d": 0.0036,
+   "ret_63d": 0.0107,
+   "pct_from_sma200": 0.0079
+  },
+  {
+   "symbol": "IEF",
+   "label": "7-10y Treasuries",
+   "as_of": "2026-12-17",
+   "close": 90.84,
+   "ret_5d": -0.0037,
+   "ret_21d": 0.0118,
+   "ret_63d": 0.0144,
+   "pct_from_sma200": -0.0039
+  },
+  {
+   "symbol": "TLT",
+   "label": "20y+ Treasuries",
+   "as_of": "2026-12-17",
+   "close": 80.25,
+   "ret_5d": -0.0119,
+   "ret_21d": 0.017,
+   "ret_63d": 0.0039,
+   "pct_from_sma200": -0.0156
+  },
+  {
+   "symbol": "HYG",
+   "label": "high-yield credit",
+   "as_of": "2026-12-17",
+   "close": 75.84,
+   "ret_5d": 0.0041,
+   "ret_21d": 0.0004,
+   "ret_63d": -0.0144,
+   "pct_from_sma200": -0.0097
+  },
+  {
+   "symbol": "LQD",
+   "label": "investment-grade credit",
+   "as_of": "2026-12-17",
+   "close": 102.99,
+   "ret_5d": -0.0029,
+   "ret_21d": 0.0112,
+   "ret_63d": 0.0004,
+   "pct_from_sma200": -0.0098
+  },
+  {
+   "symbol": "GLD",
+   "label": "gold",
+   "as_of": "2026-12-17",
+   "close": 339.19,
+   "ret_5d": 0.0031,
+   "ret_21d": -0.0377,
+   "ret_63d": -0.1545,
+   "pct_from_sma200": -0.1394
+  },
+  {
+   "symbol": "UUP",
+   "label": "US dollar",
+   "as_of": "2026-12-17",
+   "close": 30.34,
+   "ret_5d": 0.0023,
+   "ret_21d": 0.0271,
+   "ret_63d": 0.0687,
+   "pct_from_sma200": 0.0697
+  }
+ ],
+ "sectors": [
+  {
+   "symbol": "XLC",
+   "label": "Communication",
+   "as_of": "2026-12-17",
+   "close": 111.12,
+   "ret_5d": 0.0145,
+   "ret_21d": 0.0557,
+   "ret_63d": 0.0061,
+   "pct_from_sma200": 0.0015
+  },
+  {
+   "symbol": "XLRE",
+   "label": "Real Estate",
+   "as_of": "2026-12-17",
+   "close": 44.21,
+   "ret_5d": 0.0194,
+   "ret_21d": 0.0142,
+   "ret_63d": 0.0481,
+   "pct_from_sma200": 0.0239
+  },
+  {
+   "symbol": "XLK",
+   "label": "Technology",
+   "as_of": "2026-12-17",
+   "close": 165.48,
+   "ret_5d": 0.0732,
+   "ret_21d": 0.0136,
+   "ret_63d": -0.1262,
+   "pct_from_sma200": -0.0423
+  },
+  {
+   "symbol": "XLI",
+   "label": "Industrials",
+   "as_of": "2026-12-17",
+   "close": 163.64,
+   "ret_5d": 0.0073,
+   "ret_21d": -0.0067,
+   "ret_63d": -0.0334,
+   "pct_from_sma200": -0.0481
+  },
+  {
+   "symbol": "XLY",
+   "label": "Consumer Discretionary",
+   "as_of": "2026-12-17",
+   "close": 115.36,
+   "ret_5d": 0.0087,
+   "ret_21d": -0.0149,
+   "ret_63d": 0.0412,
+   "pct_from_sma200": 0.0018
+  },
+  {
+   "symbol": "XLU",
+   "label": "Utilities",
+   "as_of": "2026-12-17",
+   "close": 42.72,
+   "ret_5d": -0.0037,
+   "ret_21d": -0.0161,
+   "ret_63d": 0.0471,
+   "pct_from_sma200": -0.0233
+  },
+  {
+   "symbol": "XLP",
+   "label": "Consumer Staples",
+   "as_of": "2026-12-17",
+   "close": 88.02,
+   "ret_5d": -0.021,
+   "ret_21d": -0.0376,
+   "ret_63d": 0.07,
+   "pct_from_sma200": 0.0402
+  },
+  {
+   "symbol": "XLV",
+   "label": "Health Care",
+   "as_of": "2026-12-17",
+   "close": 177.8,
+   "ret_5d": -0.0102,
+   "ret_21d": -0.0402,
+   "ret_63d": 0.0599,
+   "pct_from_sma200": 0.095
+  },
+  {
+   "symbol": "XLB",
+   "label": "Materials",
+   "as_of": "2026-12-17",
+   "close": 48.47,
+   "ret_5d": -0.0257,
+   "ret_21d": -0.0466,
+   "ret_63d": -0.0259,
+   "pct_from_sma200": -0.0457
+  },
+  {
+   "symbol": "XLF",
+   "label": "Financials",
+   "as_of": "2026-12-17",
+   "close": 54.25,
+   "ret_5d": -0.0077,
+   "ret_21d": -0.0494,
+   "ret_63d": -0.0253,
+   "pct_from_sma200": 0.0025
+  },
+  {
+   "symbol": "XLE",
+   "label": "Energy",
+   "as_of": "2026-12-17",
+   "close": 58.69,
+   "ret_5d": -0.0502,
+   "ret_21d": -0.0737,
+   "ret_63d": -0.082,
+   "pct_from_sma200": -0.0197
+  }
+ ],
+ "sleeves": [
+  {
+   "symbol": "VOO",
+   "name": "S&P 500",
+   "asset_class": "etf",
+   "kind": "equity",
+   "close": 660.95,
+   "vol_252d": 0.15636345030366913,
+   "ret_21d": -0.0182,
+   "ret_63d": -0.0558,
+   "pct_from_sma200": -0.0198
+  },
+  {
+   "symbol": "VTI",
+   "name": "Total US stock market",
+   "asset_class": "etf",
+   "kind": "equity",
+   "close": 354.71,
+   "vol_252d": 0.15783021206677236,
+   "ret_21d": -0.0152,
+   "ret_63d": -0.0528,
+   "pct_from_sma200": -0.0188
+  },
+  {
+   "symbol": "QQQ",
+   "name": "Nasdaq 100",
+   "asset_class": "etf",
+   "kind": "equity",
+   "close": 667.39,
+   "vol_252d": 0.24467328420010317,
+   "ret_21d": 0.0159,
+   "ret_63d": -0.074,
+   "pct_from_sma200": -0.0271
+  },
+  {
+   "symbol": "VXUS",
+   "name": "International developed + emerging stocks",
+   "asset_class": "etf",
+   "kind": "equity",
+   "close": 77.0,
+   "vol_252d": 0.19156332878329502,
+   "ret_21d": -0.0197,
+   "ret_63d": -0.0856,
+   "pct_from_sma200": -0.0539
+  },
+  {
+   "symbol": "VWO",
+   "name": "Emerging-market stocks",
+   "asset_class": "etf",
+   "kind": "equity",
+   "close": 52.84,
+   "vol_252d": 0.20555705382408754,
+   "ret_21d": -0.0073,
+   "ret_63d": -0.1017,
+   "pct_from_sma200": -0.0666
+  },
+  {
+   "symbol": "VNQ",
+   "name": "US real estate (REITs)",
+   "asset_class": "etf",
+   "kind": "equity",
+   "close": 95.91,
+   "vol_252d": 0.14465434309910696,
+   "ret_21d": 0.0107,
+   "ret_63d": 0.0413,
+   "pct_from_sma200": 0.0191
+  },
+  {
+   "symbol": "BND",
+   "name": "Total US bond market",
+   "asset_class": "etf",
+   "kind": "defensive",
+   "close": 70.79,
+   "vol_252d": 0.04166362420520406,
+   "ret_21d": 0.0084,
+   "ret_63d": 0.0087,
+   "pct_from_sma200": -0.0014
+  },
+  {
+   "symbol": "IEF",
+   "name": "7-10 year Treasuries",
+   "asset_class": "etf",
+   "kind": "defensive",
+   "close": 90.84,
+   "vol_252d": 0.053292232488339066,
+   "ret_21d": 0.0118,
+   "ret_63d": 0.0144,
+   "pct_from_sma200": -0.0039
+  },
+  {
+   "symbol": "TLT",
+   "name": "20+ year Treasuries",
+   "asset_class": "etf",
+   "kind": "defensive",
+   "close": 80.25,
+   "vol_252d": 0.10053824957216496,
+   "ret_21d": 0.017,
+   "ret_63d": 0.0039,
+   "pct_from_sma200": -0.0156
+  },
+  {
+   "symbol": "GLD",
+   "name": "Gold",
+   "asset_class": "etf",
+   "kind": "defensive",
+   "close": 339.19,
+   "vol_252d": 0.3036845442563397,
+   "ret_21d": -0.0377,
+   "ret_63d": -0.1545,
+   "pct_from_sma200": -0.1394
+  },
+  {
+   "symbol": "BTC/USD",
+   "name": "Bitcoin",
+   "asset_class": "crypto",
+   "kind": "crypto",
+   "close": 44770.005,
+   "vol_252d": 0.49297263699036425,
+   "ret_21d": -0.26,
+   "ret_63d": -0.4549,
+   "pct_from_sma200": -0.3523
+  },
+  {
+   "symbol": "ETH/USD",
+   "name": "Ether",
+   "asset_class": "crypto",
+   "kind": "crypto",
+   "close": 1435.41,
+   "vol_252d": 0.6166182246586581,
+   "ret_21d": -0.1494,
+   "ret_63d": -0.4116,
+   "pct_from_sma200": -0.2976
+  }
+ ],
+ "note": "Yields, VIX and credit spreads are ETF proxies; TLT down = long yields up. The regime filter (SPY vs 200-day SMA) is enforced in code regardless of stance; when it is off, only the defensive ETFs (kind 'defensive') can be bought. `sleeves` are the ETFs and crypto the agents may buy besides screened stocks; crypto vol is annualized over 365 days."
+}

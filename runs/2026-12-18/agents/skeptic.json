@@ -1,0 +1,33 @@
+{
+  "summary": "There are no proposals and no holdings_review entries. I checked the Proposer's figures against market.json and portfolio.json and they all match: SPY is 1.98% under its 200-day, XLI 21d is -0.67% vs SPY -1.82%, IEF is 2.07% and TTEK 2.63% above their stops, and DPZ is 8.18% of equity. Standing aside is defensible, and the case against it (an IEF top-up) is weak. Under L7 I name TTEK and FTDR as the weakest holds. My own record (2 right, 19 wrong at 20 sessions; 7-21 at 5) says my direction objections should get little weight, so every challenge below is rated minor. learning.json stops at 11-25 and has no graded calls after 11-18, so none of its lessons cover the December positions.",
+  "challenges": [
+    {
+      "proposal_id": "NONE",
+      "case_against": "Standing aside may be the wrong call on duration. The Market Analyst's same-day note says 'if adding anything, prefer intermediate Treasuries' and calls IEF the best of the bond sleeves (21d +1.18%, 63d +1.44%, 0.39% under its 200-day, 5.3% vol). IEF is 4.88% of equity against its stored 7.5% target, about 46.84% of the account is cash, and the regime filter has kept equities off since 11-19 with no sign of lifting (SPY needs about +2% to clear 731.28). The staged-add trigger (a down-SPY week with IEF's 5-day positive) is a rule the PM set for itself, not a Market Analyst condition. If the analyst's risk-off lean is right, that week arrives with IEF already higher, so waiting means buying after the move. The case is weak, for three reasons. (1) No new evidence exists: this week's IEF -0.37% against SPY +2.22% is not the hedge confirmation the plan asks for, and L4 says evidence already counted for an earlier add is not new. (2) IEF is NEAR its $89 stop (+2.07%) and is -1.06% on the 12-14 fill, so adding now raises the stake in a position that is losing and close to its exit. (3) The Proposer was right that BND would only route around the same plan.",
+      "severity": "minor",
+      "about": "timing",
+      "what_would_change_my_mind": "If IEF's 5-day return turns positive in a week when SPY's is negative, the staged trigger is met and the add should come at that run. If the next run shows IEF up while SPY is up too, the hedge premise is not tested and I'd keep standing aside."
+    },
+    {
+      "proposal_id": "HOLD-TTEK",
+      "case_against": "TTEK is the weakest hold in the book. It is -6.58% on the 12-02 fill after 16 days, and the 34.38 mark is only 2.63% above the $33.50 stop. With 0.347 annual vol (about 2.2% a day), that stop is roughly one ordinary session away, so a close-based stop protects little against a gap. The stored relative clause is unmet, but the margin is shrinking: XLI still leads SPY over 21 days (-0.67% vs -1.82%, about 1.15 points), yet over 5 days it lagged by about 1.49 points (+0.73% vs +2.22%). XLI is 4.81% under its 200-day. The Market Analyst calls the bounce a narrow, tech-led move with equal-weight RSP at +0.15%. If that rally continues, SPY's 21-day return catches up and the clause trips. If it fails, as he leans, a name already 6.6% under cost is the one most likely to hit its stop. Either way, a trim today exits ahead of the price stop instead of at it. What weakens this: no clause has tripped, Industrials is off today's avoid list (Energy, Materials, Financials), beta is 0.38, and the next print (2027-01-27) is outside the window.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "TTEK closing back above about $36 (nearer cost), or XLI's 5-day return catching up with SPY's so the 21-day lead widens again."
+    },
+    {
+      "proposal_id": "HOLD-FTDR",
+      "case_against": "FTDR was bought on 12-03 even though the News Analyst had said since 11-24 to 'read [the 11-12 8-K 5.02] before any FTDR proposal'. It is still unread. The Proposer repeats that today, and FTDR's stored thesis says 'the officer change is unknown'. So a held name has an unexplained officer or director change, and nobody has looked at it. The position is -6.19% on the $95.06 fill after 15 days and sits 4.24% above the $85.55 stop. Its 0.624 beta is the second-highest among the single stocks (only IDXX's 0.658 is higher), and its own thesis calls that the weak point, held while the Market Analyst's stance is risk-off. At 3.08% of equity, the unread filing is the main unresolved risk, more than the size. What weakens this: F9 with full data, CFO $416M against NI $255M, no headline in the window, the next print is 2027-02-25, and the 5.02 is five weeks old with no follow-up, which suggests a routine change.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "A headline or filing text identifying the 11-12 5.02 as a routine director or plan item, or FTDR recovering toward its fill."
+    },
+    {
+      "proposal_id": "HOLD-MSCI",
+      "case_against": "Financials is on the Market Analyst's avoid list today, and MSCI is the book's only Financials-bucket name. The Proposer answers that with the thesis's line that the case rests on 'quality and low beta'. But the stored beta is out of date: the thesis says 'about 0.37' and the packet's betas_252d shows 0.423, so the low-beta leg is weaker than the text says (L6). MSCI also fails leverage_not_up, and its next print (2027-01-27) is the nearest among the holdings, tied with TTEK. This is a request to restate the thesis text, not a call that the price will lag.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "A thesis_update restating MSCI's beta from the packet (about 0.42) that still argues the hold on quality."
+    }
+  ]
+}
