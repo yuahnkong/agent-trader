@@ -1,0 +1,855 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 148160177,
+   "created_at": "2026-12-19T00:01:37Z",
+   "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
+   "summary": "A federal judge in Delaware has significantly reduced a $110.7 million patent infringement damages award against Apple to $2, citing a lack of evidence regarding the specific value of the infringed patent.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/gsvzpnq/"
+  },
+  {
+   "id": 148076624,
+   "created_at": "2026-12-18T23:03:01Z",
+   "headline": "Domino's Pizza Insider Discloses Stock Sale",
+   "summary": "A recent SEC filing reveals that an insider at Domino's Pizza, Inc. sold shares of the company's stock valued at approximately $453,569.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/dominos-pizza-insider-sold-shares-worth-453-569-according-to-a-recent-sec-filing-ce7850d2dd8af326"
+  },
+  {
+   "id": 148034074,
+   "created_at": "2026-12-18T22:32:04Z",
+   "headline": "CVS Health Expands Virtual Weight-Management Services",
+   "summary": "CVS Health has launched a \"Beyond the Scale\" initiative, expanding access to virtual weight-management visits through its MinuteClinic division across 47 states and Washington, D.C.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1555589msn/cvs-health-beyond-the-scale-a-comprehensive-approach-to-weight-management-and-cardiometabolic-health"
+  },
+  {
+   "id": 148034072,
+   "created_at": "2026-12-18T22:32:02Z",
+   "headline": "IDEXX Laboratories Mentioned in Bovine Tuberculosis Diagnosis Market Report",
+   "summary": "A new market research report identifies IDEXX Laboratories as a leading participant in the bovine tuberculosis diagnosis market, highlighting its M. bovis Ab Test product.",
+   "symbols": [
+    "IDXX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424527/28124/en/bovine-tuberculosis-diagnosis-market-size-shares-and-forecast-2026-2035-diva-testing-and-asia-pacific-expansion-drive-6-3-cagr-towards-usd-589-5-million.html"
+  },
+  {
+   "id": 148032764,
+   "created_at": "2026-12-18T22:31:55Z",
+   "headline": "Moody's Revises Volkswagen's Rating Outlook to Negative",
+   "summary": "Moody's has affirmed Volkswagen's 'Baa1' credit rating but lowered its outlook from stable to negative, citing concerns over long-term profitability and cash flow.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70428384-moody-s-senkt-ausblick-fuer-volkswagen-auf-negativ-015.htm"
+  },
+  {
+   "id": 147768297,
+   "created_at": "2026-12-18T19:02:19Z",
+   "headline": "BofA Securities Adjusts Clorox Price Target to $108 From $96",
+   "summary": "BofA Securities has updated its price target for The Clorox Company, raising it to $108 from the previous $96 while maintaining a Neutral rating.",
+   "symbols": [
+    "CLX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-clorox-price-target-to-108-from-96-maintains-neutral-rating-ce7850d2d880f12d"
+  },
+  {
+   "id": 147574814,
+   "created_at": "2026-12-18T16:02:18Z",
+   "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
+   "summary": "Mizuho Securities has revised its price target for CVS Health Corporation, increasing it from $256 to $262.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-cvs-health-price-target-to-262-from-256-ce7850d2db8ff227"
+  },
+  {
+   "id": 147492824,
+   "created_at": "2026-12-18T14:34:12Z",
+   "headline": "Mizuho Securities Downgrades Gulfport Energy to Neutral",
+   "summary": "Mizuho Securities has downgraded its rating for Gulfport Energy from 'outperform' to 'neutral'.",
+   "symbols": [
+    "GPOR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1008053234"
+  },
+  {
+   "id": 147490920,
+   "created_at": "2026-12-18T14:32:29Z",
+   "headline": "Mizuho Downgrades Range Resources to Neutral",
+   "summary": "Mizuho has downgraded Range Resources Corporation from Outperform to Neutral, setting a price target of $55.",
+   "symbols": [
+    "RRC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-downgrades-range-resources-to-neutral-from-outperform-price-target-is-55-ce7850d2d881f02d"
+  },
+  {
+   "id": 147490890,
+   "created_at": "2026-12-18T14:32:17Z",
+   "headline": "Moody's Ratings Upgrades Notes Issued by National RMBS Trust",
+   "summary": "Moody's Ratings has announced a rating upgrade for notes issued by the National RMBS Trust.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ratings.moodys.com/ratings-news"
+  },
+  {
+   "id": 147490881,
+   "created_at": "2026-12-18T14:32:11Z",
+   "headline": "Wells Fargo Adjusts Adobe Price Target",
+   "summary": "Wells Fargo has revised its price target for Adobe Inc. to $180.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1008037335/adobe-inc-wells-fargo-cuts-target-price-to-180-from"
+  },
+  {
+   "id": 147466874,
+   "created_at": "2026-12-18T14:01:30Z",
+   "headline": "Balfour Beatty Appoints Whittaker as Managing Director of Living Places",
+   "summary": "Balfour Beatty has appointed a new Managing Director to lead its Living Places division.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten/nachrichten-alle.htm"
+  },
+  {
+   "id": 147435423,
+   "created_at": "2026-12-18T13:01:22Z",
+   "headline": "Apple Inc. Legal Proceedings Regarding iOS 26 Leaks",
+   "summary": "Apple is involved in a legal dispute regarding the unauthorized disclosure of information related to iOS 26, with recent filings addressing the timeline for evidence collection.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://digitalmore.co/jon-prosser-delay-apple-ios-26-leak-lawsuit/"
+  },
+  {
+   "id": 147422385,
+   "created_at": "2026-12-18T12:31:30Z",
+   "headline": "00x Expands Research Farm Using Apple Mac mini M4 Computers",
+   "summary": "Trading technology platform 00x has scaled its in-house research farm by adding hundreds of Apple Mac mini M4 computers to increase its daily AI-driven strategy backtesting capacity.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424238/0/en/00x-expands-its-mac-mini-research-farm-to-hundreds-of-machines.html"
+  },
+  {
+   "id": 147402889,
+   "created_at": "2026-12-18T11:32:24Z",
+   "headline": "Garmin Insider Sold Shares Worth $1,449,902",
+   "summary": "A Garmin insider has sold company shares valued at approximately $1.45 million, according to a recent SEC filing.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/garmin-insider-sold-shares-worth-1-449-902-according-to-a-recent-sec-filing-ce7850ddd18ef421"
+  },
+  {
+   "id": 147329250,
+   "created_at": "2026-12-18T00:01:58Z",
+   "headline": "CVS Health Confirms Closure of Somerset Distribution Center",
+   "summary": "CVS Health has confirmed plans to close its distribution center located in Somerset, with the facility expected to cease operations in 2027.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ajaib.co.id/saham-amerika/aset/CVS/news"
+  },
+  {
+   "id": 147217824,
+   "created_at": "2026-12-17T23:02:09Z",
+   "headline": "EceFiber Invests in Calix Platform to Drive Growth and Customer Metrics",
+   "summary": "Broadband provider EceFiber has expanded its investment in the Calix platform and agent workforce to improve operational efficiency and subscriber value.",
+   "symbols": [
+    "CALX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/flash/1007941922/ece-fiber-invests-in-calix-agent-workforce-to-accelerate-growth"
+  },
+  {
+   "id": 147217821,
+   "created_at": "2026-12-17T23:02:08Z",
+   "headline": "Multi-Unit Franchise Data Platform Used by Domino's Franchisees Achieves Privacy Certification",
+   "summary": "A data platform utilized by a significant portion of U.S. Domino's franchisees has completed two independent privacy assessments with BBB National Programs.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/963320445/wizardline-earns-global-privacy-recognition-for-processors-certification-and-bbb-national-programs-verification"
+  },
+  {
+   "id": 147217804,
+   "created_at": "2026-12-17T23:02:01Z",
+   "headline": "UNFI Partners with Wholesome Wave Georgia to Distribute Fresh Produce",
+   "summary": "United Natural Foods, Inc. (UNFI) collaborated with Wholesome Wave Georgia to provide over 1,100 pounds of fresh produce to older adults at a residential community in Atlanta.",
+   "symbols": [
+    "UNFI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://metroatlantaceo.com/news/2026/12/wholesome-wave-georgia-and-unfi-distribute-healthy-produce-older-adults/"
+  },
+  {
+   "id": 147063603,
+   "created_at": "2026-12-17T21:31:58Z",
+   "headline": "CVS Health Reports Growth in MinuteClinic Virtual Care Services",
+   "summary": "CVS Health highlighted the continued expansion of its MinuteClinic Virtual Care platform, noting 30% organic growth between 2025 and 2026.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1555000msn/cvs-health-virtual-care-that-fits-real-life"
+  },
+  {
+   "id": 146823198,
+   "created_at": "2026-12-17T19:02:57Z",
+   "headline": "EXL Named a Leader in Everest Group's BFS Agentic Business Operations PEAK Matrix Assessment 2026",
+   "summary": "EXL has been recognized as a Leader in the Everest Group's 2026 assessment of agentic business operations within the banking and financial services sector.",
+   "symbols": [
+    "EXLS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9898207/exl-recognized-as-a-leader-in-the-everest-group-bfs-agentic-business-operations-peak-matrix-assessment-2026"
+  },
+  {
+   "id": 146823168,
+   "created_at": "2026-12-17T19:02:34Z",
+   "headline": "The Kroger Co. Reports Nearly $2 Billion in 2026 Capital Investment",
+   "summary": "Kroger announced a total of nearly $2 billion in capital investments for 2026, encompassing 34 major store projects and 250 remodels while creating 6,800 new jobs.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/kroger-builds-stronger-communities-across-the-us-302970919.html"
+  },
+  {
+   "id": 146823167,
+   "created_at": "2026-12-17T19:02:34Z",
+   "headline": "Smithfield Foods and Kroger Partner for Holiday Meal Distribution",
+   "summary": "Smithfield Foods and Kroger partnered to provide 1,000 holiday meals to families in the Hampton Roads region facing food insecurity.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/globe-newswire/9898291/smithfield-foods-and-kroger-provide-1000-holiday-meals-to-hampton-roads-families"
+  },
+  {
+   "id": 146823131,
+   "created_at": "2026-12-17T19:02:05Z",
+   "headline": "CVS Health Foundation Recognized for Community Health Initiatives in Hartford",
+   "summary": "The CVS Health Foundation was named 2026 Corporate Partner of the Year by the Hispanic Health Council for its community health investments in Hartford.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70415874-cvs-health-helping-hartford-residents-connect-with-the-health-care-and-resources-they-need-200.htm"
+  },
+  {
+   "id": 146823129,
+   "created_at": "2026-12-17T19:02:04Z",
+   "headline": "MSCI Releases Annual ESG Rating Results",
+   "summary": "MSCI has published its latest annual Environmental, Social and Governance (ESG) rating results, which assess the ESG performance of companies globally.",
+   "symbols": [
+    "MSCI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://caribbeannewsglobal.com/category/latest-articles/page/834/"
+  },
+  {
+   "id": 146821621,
+   "created_at": "2026-12-17T19:01:42Z",
+   "headline": "Apple Launches Self Service Repair Program in India",
+   "summary": "Apple has expanded its Self Service Repair program to India, allowing customers to access genuine parts, tools, and manuals for device repairs.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/ytg44h8/"
+  },
+  {
+   "id": 146569761,
+   "created_at": "2026-12-17T16:02:02Z",
+   "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
+   "summary": "CVS Pharmacy has become the exclusive retail partner for a new line of Disney and Pixar-themed collectibles inspired by the Blockbuster VHS era.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html"
+  },
+  {
+   "id": 146568457,
+   "created_at": "2026-12-17T16:01:44Z",
+   "headline": "Adobe Photoshop Named 2027 AI Image Editing Pick by Expert Consumers",
+   "summary": "Expert Consumers has recognized Adobe Photoshop as its top choice for AI-powered image editing in marketing and social content for 2027.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/best-ai-image-editor-for-marketing-and-social-content-2027-adobe-photoshop-recognised-for-ai-powered-editing-and-professional-creative-workflows-by-expert-consumers-302970339.html"
+  },
+  {
+   "id": 146530280,
+   "created_at": "2026-12-17T15:31:47Z",
+   "headline": "BeOne Medicines Announces Public Funding for TEVIMBRA in Ontario",
+   "summary": "BeOne Medicines announced that TEVIMBRA (tislelizumab) is now publicly funded in Ontario for the first-line treatment of recurrent or metastatic nasopharyngeal carcinoma.",
+   "symbols": [
+    "ONC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.ca/fr/news-releases/tevimbra-md-est-maintenant-rembourse-par-le-regime-public-en-ontario-pour-le-traitement-de-premiere-intention-du-carcinome-nasopharynge-recurrent-ou-metastatique-832959084.html"
+  },
+  {
+   "id": 146456063,
+   "created_at": "2026-12-17T14:32:35Z",
+   "headline": "UL Solutions Launches Safety Certification Program for Exoskeletons",
+   "summary": "UL Solutions has introduced a new safety certification program specifically designed for exoskeleton technology.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ul-solutions-launches-safety-certification-program-for-exoskeletons-ce7850ddd88ff12c"
+  },
+  {
+   "id": 146455987,
+   "created_at": "2026-12-17T14:32:08Z",
+   "headline": "Elizabeth Warren Investigates DoorDash's Billion-Dollar Bid for Instacart",
+   "summary": "Senator Elizabeth Warren has initiated an inquiry into DoorDash's reported multi-billion dollar acquisition bid for Instacart.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Fnyheter%2Fki-lagkonjunkturen-ar-over-hojer-bnp-prognosen-2026-12-17"
+  },
+  {
+   "id": 146454817,
+   "created_at": "2026-12-17T14:31:44Z",
+   "headline": "Ellipsis Health Raises $70 Million Series B Co-Led by CVS Health Ventures",
+   "summary": "Ellipsis Health, a clinical AI infrastructure company, secured $70 million in Series B funding in a round co-led by CVS Health Ventures and Salesforce.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health"
+  },
+  {
+   "id": 146454816,
+   "created_at": "2026-12-17T14:31:43Z",
+   "headline": "Garmin Launches Varia RearVue 820 Smart Tail Light",
+   "summary": "Garmin has introduced the Varia RearVue 820, a new smart tail light featuring enhanced vehicle tracking capabilities and increased brightness.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://endurance.biz/category/industry-news/"
+  },
+  {
+   "id": 146384530,
+   "created_at": "2026-12-17T13:02:09Z",
+   "headline": "Garmin Announces Major Investment in Tainan, Taiwan",
+   "summary": "Garmin is investing 9 billion in Tainan to expand its manufacturing and operational footprint, aiming to generate over 50 billion in annual output and create nearly 3,000 jobs.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://news.pchome.com.tw/keyword/%E9%9B%BB%E8%A6%96"
+  },
+  {
+   "id": 146368515,
+   "created_at": "2026-12-17T12:32:23Z",
+   "headline": "Dropbox Appoints Ashraf Alkarmi as CEO and Adds Two New Board Members",
+   "summary": "Dropbox has announced the appointment of Ashraf Alkarmi as its sole CEO and the addition of two new members to its board of directors.",
+   "symbols": [
+    "DBX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_abf1c837-9621-4ee8-a679-fc666a47c19b"
+  },
+  {
+   "id": 146367990,
+   "created_at": "2026-12-17T12:31:24Z",
+   "headline": "Researchers Identify New iOS Malware Targeting Keychain and Apple Notes",
+   "summary": "Cybersecurity firm ESET has discovered a new iOS malware family, DarkSwordBroker, designed to compromise keychain data and Apple Notes.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423302/0/en/ghostbroker-roots-android-devices-and-darkswordbroker-targets-ios-eset-research-discovers.html"
+  },
+  {
+   "id": 146244491,
+   "created_at": "2026-12-17T03:02:53Z",
+   "headline": "Garmin Collaborates with Vuzix on Next-Generation Display Systems",
+   "summary": "Garmin has entered into a collaboration with Vuzix to develop nano-imprinted waveguide display systems utilizing microLED technology.",
+   "symbols": [
+    "GRMN"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanzen.net/nachrichten/unternehmen/vuzix?intpagenr=2"
+  },
+  {
+   "id": 146244421,
+   "created_at": "2026-12-17T03:01:51Z",
+   "headline": "Adobe Recognized in Constellation Research's 2026 Enterprise Awards",
+   "summary": "Adobe received top honors in Constellation Research's 2026 Enterprise Awards, including recognition for Adobe Firefly Studio and Adobe MAX.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/anthropic-palo-alto-networks-adobe-servicenow-and-databricks-lead-top-honors-in-constellation-researchs-2026-enterprise-awards-302968891.html"
+  },
+  {
+   "id": 146244414,
+   "created_at": "2026-12-17T03:01:40Z",
+   "headline": "Howmet Aerospace Announces $120 Million Investment in Muskegon County Facility",
+   "summary": "Howmet Aerospace is investing over $120 million in its Muskegon County operations, supported by $2 million in funding from the Michigan Economic Development Corporation.",
+   "symbols": [
+    "HWM"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einnews.com/pr_news/963060425/snyder-commends-howmet-aerospace-s-muskegon-county-expansion-announcement"
+  },
+  {
+   "id": 146144909,
+   "created_at": "2026-12-16T23:02:27Z",
+   "headline": "UL Solutions Certifies Eaton's NeoCore Solid-State Transformer",
+   "summary": "UL Solutions has certified Eaton's new NeoCore medium-voltage solid-state transformer platform to the sixth edition of the UL 2877 safety standard.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/ul-solutions-certifies-eaton-s-solid-state-transformer-for-ai-data-centers-ce7850dcd98ef027"
+  },
+  {
+   "id": 146099169,
+   "created_at": "2026-12-16T22:31:44Z",
+   "headline": "Research Highlights Walmart's AI Agent Strategy",
+   "summary": "New research from BrightEdge examines Walmart's approach to 'agentic commerce' and its performance in AI shopping agent citations.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html"
+  },
+  {
+   "id": 145817492,
+   "created_at": "2026-12-16T19:02:59Z",
+   "headline": "Dropbox Appoints Ashraf Alkarmi as CEO and Drew Houston as Executive Chairman",
+   "summary": "Dropbox has announced a leadership transition, naming Ashraf Alkarmi as the company's sole CEO, while co-founder Drew Houston moves to the role of Executive Chairman.",
+   "symbols": [
+    "DBX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/dropbox-names-drew-houston-as-executive-chairman-ashraf-alkarmi-as-ceo-ce7850dcdb89f321"
+  },
+  {
+   "id": 145817428,
+   "created_at": "2026-12-16T19:02:15Z",
+   "headline": "Barclays Adjusts Price Target on Fastenal to $52 From $46",
+   "summary": "Barclays has updated its price target for Fastenal Company, increasing it from $46 to $52.",
+   "symbols": [
+    "FAST"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-fastenal-to-52-from-46-ce7850dcda8af525"
+  },
+  {
+   "id": 145816168,
+   "created_at": "2026-12-16T19:01:38Z",
+   "headline": "Wet Brush and Goody Launch Limited-Edition Hair Collection Exclusively at Walmart",
+   "summary": "Beauty By Imagination has partnered with Vera Bradley to release a new limited-edition hair care collection available exclusively at Walmart stores.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/wet-brush-and-goody-partner-with-vera-bradley-facilitated-by-vera-bradleys-licensing-agency-img-licensing-for-a-limited-edition-walmart-exclusive-hair-collection-302968624.html"
+  },
+  {
+   "id": 145611676,
+   "created_at": "2026-12-16T16:02:21Z",
+   "headline": "Moody's Ratings Upgrades First Horizon Corporation's Long-Term Issuer Rating",
+   "summary": "Moody's Ratings has upgraded the long-term issuer rating of First Horizon Corporation to Baa2 from Baa3, with a stable outlook.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/first-horizon-s-long-term-issuer-rating-earns-moody-s-upgrade-ce7850dfde8eff27"
+  },
+  {
+   "id": 145610630,
+   "created_at": "2026-12-16T16:01:46Z",
+   "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
+   "summary": "CVS Health has published a new report titled 'A Woman's Heart Through Every Stage of Life,' detailing the connection between reproductive health and cardiovascular risk.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449"
+  },
+  {
+   "id": 145610623,
+   "created_at": "2026-12-16T16:01:38Z",
+   "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
+   "summary": "Apple and Micron Technology have entered into a strategic partnership involving approximately $8.5 billion in commitments to produce advanced memory for Apple's in-house 5G cellular modems in Virginia.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia"
+  },
+  {
+   "id": 145521970,
+   "created_at": "2026-12-16T14:32:54Z",
+   "headline": "BofA Securities Adjusts Price Target on Incyte to $169",
+   "summary": "BofA Securities has updated its price target for Incyte Corporation, raising it from $168 to $169 while maintaining a Buy rating.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-incyte-to-169-from-168-maintains-buy-rating-ce7850dcd88bf124"
+  },
+  {
+   "id": 145521945,
+   "created_at": "2026-12-16T14:32:30Z",
+   "headline": "Adobe Launches New Tools for Personal AI Agent Engagement",
+   "summary": "Adobe has introduced new capabilities designed to help brands optimize their digital presence for personal artificial intelligence agents.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/adobe-unveils-new-tools-to-help-brands-engage-personal-ai-agents-ce7850dcd88dfe22"
+  },
+  {
+   "id": 145521875,
+   "created_at": "2026-12-16T14:31:59Z",
+   "headline": "UL Solutions Certifies Eaton's Solid-State Transformer for AI Data Centers",
+   "summary": "UL Solutions has certified Eaton's medium-voltage solid-state transformer platform, marking the first certification under its new program for AI data center power distribution equipment.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/energy"
+  },
+  {
+   "id": 145521874,
+   "created_at": "2026-12-16T14:31:59Z",
+   "headline": "UL Solutions Grants First UL 3700 System-Level Certification for Plug-In Solar",
+   "summary": "UL Solutions has issued the first UL 3700 system-level certification for a plug-in solar solution in the United States to Hoymiles.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us-302969000.html"
+  },
+  {
+   "id": 145521869,
+   "created_at": "2026-12-16T14:31:57Z",
+   "headline": "Best Buy Leads U.S. Holiday Ad Awareness Surge",
+   "summary": "Best Buy recorded the largest increase in U.S. holiday advertising awareness among major brands, according to YouGov BrandIndex data.",
+   "symbols": [
+    "BBY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://tickernews.co/best-buy-leads-in-holiday-ad-awareness-surge/"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 40
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-11",
+   "days_to_earnings": 82
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 68
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 19
+  },
+  "BBY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 73
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 67
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 39
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 61
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 54
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 45
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 52
+  },
+  "DBX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "5.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/dbx-20261210.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 61
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 40
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 67
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 65
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 23
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 66
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 31
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 68
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 46
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 66
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 24
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 60
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 54
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 44
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 52
+  },
+  "KR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 75
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 38
+  },
+  "LRN": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-14",
+     "items": "5.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157408/000110465926136945/tm2631779d1_8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 38
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 60
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 45
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 39
+  },
+  "MSM": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-15",
+     "items": "7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1003078/000100307826000145/msm-20261215.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 18
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 45
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 46
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 68
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 47
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 32
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 66
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 51
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 47
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 39
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 47
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 61
+  },
+  "UNFI": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "5.02,5.03,5.07,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000042/unfi-20261215.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 80
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 47
+  },
+  "WDFC": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-15",
+     "items": "5.07,8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/wdfc-20261209.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 19
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 61
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
