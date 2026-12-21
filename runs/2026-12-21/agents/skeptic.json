@@ -1,0 +1,26 @@
+{
+  "summary": "P1 (BND $30) is the only proposal. Its cited figures check out against market.json and portfolio.json. Its weak point is sizing, not data: it takes the duration sleeve from 4.84% to about 9.7% by quietly turning IEF's stated 7.5% sleeve target into a 12.5% target, on a week when IEF's own add condition failed, and it gives BND looser exit clauses than IEF has for the same rates bet. My graded record (2 right, 19 wrong at 20 sessions) shaped this: I tag the main objection as sizing and keep the direction objection minor. The holdings_review is empty. Checked per L7: no stored clause is met today (IEF's relative clause needs a negative SPY 5d, which is +3.47%; TTEK's XLI 21d +0.80% vs SPY -0.06%), so no sale was owed.",
+  "challenges": [
+    {
+      "proposal_id": "P1",
+      "case_against": "This moves the target, which L4 says not to do. IEF's stored thesis (set 12-15) treats IEF as the rebuild of 'the duration sleeve', with 'Target about 7.5% of equity' and the rest added 'only if a later run shows a second down-SPY week with IEF's 5-day return positive'. Today that condition failed: SPY 5d +3.47%, IEF 5d -0.48%. The proposer agrees it failed. P1 then relabels the 7.5% as 'IEF's existing target' and adds a new 5% BND tranche on top, for a 12.5% sleeve. BND and IEF are the same rate factor, as the proposal's own L3 note says. So this is the IEF add the stored rule just refused, made through a sibling fund and stacked above the old ceiling. The evidence also points the wrong way for growing the bet: the Market Analyst says 'Rate pressure has not eased' (TLT 5d -1.36% while SPY rose, UUP 21d +2.94%), the 12-09 FOMC outcome is unverified per the News Analyst, and IEF is already NEAR its stop ($90.95 vs $89.00, +2.2%). The 'prefer short and intermediate duration' line is the same Treasury preference IEF was bought on 12-14, so it is not new evidence (L4: 'evidence already counted for an earlier add is not new'). If any duration is added, it should go toward the original 7.5% sleeve total, which is about $16 of BND, not $30.",
+      "severity": "serious",
+      "about": "sizing",
+      "what_would_change_my_mind": "A sleeve target restated once with a reason that wasn't counted on 12-14, and the ticket sized toward it. Or a later run where IEF's stored add condition is met (SPY 5d negative, IEF 5d positive). I'd also drop this if the PM sizes the ticket so IEF plus BND stays near 7.5% of equity (BND about $16)."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "The exit rules don't match for what the proposal calls 'one rates bet sized as one sleeve'. IEF exits on a $89 stop (2.2% away) or on 'duration falling with stocks' (SPY 5d negative and IEF 5d negative). BND gets neither. Its stop is 3.0% under $70.87, and its trend clause needs BND more than 2% under its 200-day. With BND vol at 4.2% a year (about 1.2% over a month), the trend clause would take months to trip, and today it is only 0.02% under the line. So a rates-driven selloff with stocks falling would sell IEF under its clause and leave BND, the same exposure, still held. That is the opposite of 'sized as one sleeve' (L9 in spirit, L10 on relative tests). BND also holds about a quarter corporate credit. LQD is 0.76% under its 200-day with 63d -0.13%, so 'Treasury preference' doesn't fully describe what is being bought.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "BND's invalidation adds IEF's relative clause (at a run where SPY's 5d is negative, BND's 5d also negative), or the PM writes that a trip of either fund's duration clause sells both."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "The direction case is weak, and I state it as weak. If SPY closes 0.57% higher it reclaims its 200-day, and the Market Analyst says he would flip to risk-on. The forces he lists against equities are a rising dollar and rising long yields, and those also hurt bond prices. In a 'stocks up, yields up' week like the one just ended (SPY +3.47%, IEF -0.48%, TLT -1.36%), BND trails SPY by several points. Against my objection: he is risk-off (confidence 0.4), SPY's realized vol is 30%, credit is calm and BND's beta is 0.046, so in most risk-off paths BND beats SPY. My own direction record (2 of 21 right at 20 sessions) says not to lean on this.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "SPY staying under its 200-day with VIXY rising again, or TLT and IEF recovering while UUP pauses, would make BND's relative case good. I'd withdraw this objection then."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-21",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "BND",
+   "side": "buy",
+   "requested_usd": 16.0,
+   "approved": true,
+   "reasons": [],
+   "notional": 16.0,
+   "qty": null,
+   "resized": false,
+   "order_id": "144ce1bd-8e22-4633-a208-05390ebf234e",
+   "client_order_id": "at-20261221True-BND-buy",
+   "order_status": "accepted"
+  }
+ ]
+}

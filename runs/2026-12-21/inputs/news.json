@@ -1,0 +1,437 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 148801397,
+   "created_at": "2026-12-21T12:32:25Z",
+   "headline": "Samsung Display's QD-OLED Technology Receives UL Solutions 'QuantumChroma\u2122' Verification",
+   "summary": "Samsung Display has successfully passed the 'QuantumChroma\u2122' verification from UL Solutions for its proprietary QD-OLED self-emissive technology.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.kipost.net/news/articleList.html?page=1575&total=31484&box_idxno=&view_type=sm"
+  },
+  {
+   "id": 148678018,
+   "created_at": "2026-12-20T14:01:31Z",
+   "headline": "CVS Health Celebrates Passage of Legislation Expanding Pharmacist-Provided Care",
+   "summary": "CVS Health announced its support for the bipartisan passage of the Equitable Community Access to Pharmacist Services Act, which aims to expand Medicare coverage for pharmacist-provided testing and treatment services.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/cvs-health-celebrates-passage-of-legislation-expanding-access-to-pharmacist-provided-care-302972315.html"
+  },
+  {
+   "id": 148631416,
+   "created_at": "2026-12-20T02:01:58Z",
+   "headline": "Instacart and Other Tech Firms Reported as Donors Opposing New York Surveillance Pricing Bill",
+   "summary": "Instacart, along with other major technology companies, was identified as a significant donor to political coalitions and super PACs that lobbied against a New York surveillance pricing bill.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.commondreams.org/news/hochul-vetoes-surveillance-pricing-ban"
+  },
+  {
+   "id": 148160177,
+   "created_at": "2026-12-19T00:01:37Z",
+   "headline": "Federal Judge Reduces Apple's Patent Damages Award to $2",
+   "summary": "A federal judge in Delaware has significantly reduced a $110.7 million patent infringement damages award against Apple to $2, citing a lack of evidence regarding the specific value of the infringed patent.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/gsvzpnq/"
+  },
+  {
+   "id": 148076624,
+   "created_at": "2026-12-18T23:03:01Z",
+   "headline": "Domino's Pizza Insider Discloses Stock Sale",
+   "summary": "A recent SEC filing reveals that an insider at Domino's Pizza, Inc. sold shares of the company's stock valued at approximately $453,569.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/dominos-pizza-insider-sold-shares-worth-453-569-according-to-a-recent-sec-filing-ce7850d2dd8af326"
+  },
+  {
+   "id": 148034074,
+   "created_at": "2026-12-18T22:32:04Z",
+   "headline": "CVS Health Expands Virtual Weight-Management Services",
+   "summary": "CVS Health has launched a \"Beyond the Scale\" initiative, expanding access to virtual weight-management visits through its MinuteClinic division across 47 states and Washington, D.C.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.morningstar.com/news/accesswire/1555589msn/cvs-health-beyond-the-scale-a-comprehensive-approach-to-weight-management-and-cardiometabolic-health"
+  },
+  {
+   "id": 148034072,
+   "created_at": "2026-12-18T22:32:02Z",
+   "headline": "IDEXX Laboratories Mentioned in Bovine Tuberculosis Diagnosis Market Report",
+   "summary": "A new market research report identifies IDEXX Laboratories as a leading participant in the bovine tuberculosis diagnosis market, highlighting its M. bovis Ab Test product.",
+   "symbols": [
+    "IDXX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424527/28124/en/bovine-tuberculosis-diagnosis-market-size-shares-and-forecast-2026-2035-diva-testing-and-asia-pacific-expansion-drive-6-3-cagr-towards-usd-589-5-million.html"
+  },
+  {
+   "id": 148032764,
+   "created_at": "2026-12-18T22:31:55Z",
+   "headline": "Moody's Revises Volkswagen's Rating Outlook to Negative",
+   "summary": "Moody's has affirmed Volkswagen's 'Baa1' credit rating but lowered its outlook from stable to negative, citing concerns over long-term profitability and cash flow.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70428384-moody-s-senkt-ausblick-fuer-volkswagen-auf-negativ-015.htm"
+  },
+  {
+   "id": 147768297,
+   "created_at": "2026-12-18T19:02:19Z",
+   "headline": "BofA Securities Adjusts Clorox Price Target to $108 From $96",
+   "summary": "BofA Securities has updated its price target for The Clorox Company, raising it to $108 from the previous $96 while maintaining a Neutral rating.",
+   "symbols": [
+    "CLX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-clorox-price-target-to-108-from-96-maintains-neutral-rating-ce7850d2d880f12d"
+  },
+  {
+   "id": 147574814,
+   "created_at": "2026-12-18T16:02:18Z",
+   "headline": "Mizuho Securities Adjusts CVS Health Price Target to $262",
+   "summary": "Mizuho Securities has revised its price target for CVS Health Corporation, increasing it from $256 to $262.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-securities-adjusts-cvs-health-price-target-to-262-from-256-ce7850d2db8ff227"
+  },
+  {
+   "id": 147492824,
+   "created_at": "2026-12-18T14:34:12Z",
+   "headline": "Mizuho Securities Downgrades Gulfport Energy to Neutral",
+   "summary": "Mizuho Securities has downgraded its rating for Gulfport Energy from 'outperform' to 'neutral'.",
+   "symbols": [
+    "GPOR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1008053234"
+  },
+  {
+   "id": 147490920,
+   "created_at": "2026-12-18T14:32:29Z",
+   "headline": "Mizuho Downgrades Range Resources to Neutral",
+   "summary": "Mizuho has downgraded Range Resources Corporation from Outperform to Neutral, setting a price target of $55.",
+   "symbols": [
+    "RRC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/mizuho-downgrades-range-resources-to-neutral-from-outperform-price-target-is-55-ce7850d2d881f02d"
+  },
+  {
+   "id": 147490890,
+   "created_at": "2026-12-18T14:32:17Z",
+   "headline": "Moody's Ratings Upgrades Notes Issued by National RMBS Trust",
+   "summary": "Moody's Ratings has announced a rating upgrade for notes issued by the National RMBS Trust.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ratings.moodys.com/ratings-news"
+  },
+  {
+   "id": 147490881,
+   "created_at": "2026-12-18T14:32:11Z",
+   "headline": "Wells Fargo Adjusts Adobe Price Target",
+   "summary": "Wells Fargo has revised its price target for Adobe Inc. to $180.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hans/news/flash/1008037335/adobe-inc-wells-fargo-cuts-target-price-to-180-from"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 38
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-11",
+   "days_to_earnings": 80
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 66
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 17
+  },
+  "BBY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 71
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 65
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 37
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 59
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 52
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 43
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 50
+  },
+  "DBX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "5.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/dbx-20261210.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 59
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 38
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 65
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 63
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 21
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 64
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 29
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 66
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 44
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 64
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 22
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 58
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 52
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 42
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 50
+  },
+  "KR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 73
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 36
+  },
+  "LRN": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-14",
+     "items": "5.07",
+     "url": "https://www.sec.gov/Archives/edgar/data/1157408/000110465926136945/tm2631779d1_8k.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 36
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 58
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 43
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 37
+  },
+  "MSM": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-15",
+     "items": "7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1003078/000100307826000145/msm-20261215.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 16
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 43
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 44
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 66
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 45
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 30
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 64
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 49
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 45
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 37
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 45
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 59
+  },
+  "UNFI": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "5.02,5.03,5.07,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000042/unfi-20261215.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 78
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 45
+  },
+  "WDFC": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-15",
+     "items": "5.07,8.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/105132/000010513226000134/wdfc-20261209.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 17
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 59
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
