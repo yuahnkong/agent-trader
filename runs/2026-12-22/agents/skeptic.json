@@ -1,0 +1,26 @@
+{
+  "summary": "There are no proposals and holdings_review is empty (holdings_review_due is false), so I test the decision to stand aside. Making no buys was right because the regime filter leaves nothing worth buying. The weak spots are INCY, where the price quoted as comfort predates the trial release, and the IEF/BND sleeve, whose duration clause cannot trip while stocks rise.",
+  "challenges": [
+    {
+      "proposal_id": "NONE",
+      "case_against": "Case that standing aside on buys was wrong: the Market Analyst is risk-on (confidence 0.45), SPY is up 5.22% over 5 days, and the account holds 43.8% cash. The packet's 10% market-drop stress loses only $7.18 on $613.48, about 1.2% of equity, so the book would also capture little of a continued rally. The case is weak because code blocks every equity buy while SPY (731.48) is under its 200-day (731.88). That leaves four funds: TLT is wash-sale blocked, the Market Analyst says avoid GLD (-17.19% over 63 days), and IEF plus BND are at 7.43% of equity against a stated target of about 7.5%. Adding to them would break L4 and his 'not a reason to stretch into bonds or gold'. I found no better legal buy. One gap remains: SPY is 0.05% below the line, yet the redeployment plan gives no first names, sizes or pace, so the next run could start from nothing if the filter turns on.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "The PM writing down the first two or three names and ticket sizes to propose if SPY closes above its 200-day. A close back well below the line would make the gap moot."
+    },
+    {
+      "proposal_id": "NONE",
+      "case_against": "INCY, held with no sale offered. The Proposer supports the hold with 'the mark (116.26) is 5.7% above the $110 stop'. The TRuE-HS headline is stamped 2026-12-21 23:01Z, after the 12-21 regular close, and 116.26 appears to be that close, so it cannot reflect the result. The packet's market_value (14.47171 on 0.12557594 shares) implies about $115.24, which is about 4.8% above the stop. That looks like a later quote, though the packet does not timestamp it. The stored clause covers a failed pivotal trial only if an 8-K reports it, so a failure announced by press release would not trip it. The Proposer says a sale would then be owed at the next run, but it offered no conditional sale today, and the PM cannot originate one. A close-based stop does not protect against a gap. The Canaccord upgrade is also quoted without its target cut to $151 from $152. Against my own case: an implied fall of only about 0.9% and an upgrade the next morning both argue against a clear failure, and the position is only 2.4% of equity. I am not claiming the stock will lag; the objection is that the outcome is unverified.",
+      "severity": "serious",
+      "about": "data",
+      "what_would_change_my_mind": "The release text showing the primary endpoints were met, or a timestamped price from after the release holding near $115 or higher. A failed primary endpoint would make a full sale the right call."
+    },
+    {
+      "proposal_id": "NONE",
+      "case_against": "IEF and BND, 7.43% of equity as one rate bet, held with no sale or trim offered. The Market Analyst is risk-on and calls bonds 'a hedge with a cost, not a source of return'. IEF fell 1.06% over 5 days while SPY rose 5.22%, and it is 1.9% above its stop. The Proposer is right that the duration clause is unmet, but only because the clause applies when SPY's 5-day return is negative. It is silent when yields and stocks rise together, which is what happened last week. That is the gap L10 describes, and the retired TLT position had a separate 200-day trend test to cover it. Only the price stops protect this sleeve now. In addition, BND's 5-day return is not in market.json or the Market Analyst's note, so BND's half of the clause cannot be checked (L6), and calling 'both funds' weak rests on IEF's figure alone. The case for selling today is limited: no clause is met, IEF is only 0.49% and BND 0.23% below their 200-day averages, both are up over 21 days, and BND was bought yesterday, so a sale now would be churn.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "A trend test added for the sleeve (for example, IEF closing a stated percentage below its 200-day), the BND 5-day leg dropped or sourced, and BND's $68.75 stop restated from the $70.72 fill (about 2.8% under it), which its stored text says is due this run."
+    }
+  ]
+}

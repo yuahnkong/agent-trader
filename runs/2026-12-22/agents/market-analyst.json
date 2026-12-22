@@ -1,0 +1,32 @@
+{
+  "stance": "risk-on",
+  "confidence": 0.45,
+  "summary": "Momentum, volatility and high-yield credit all turned up together last week: SPY +5.22% over 5 days, VIXY -16.77%, HYG +0.63%. I lean risk-on, but with low conviction, because SPY closed at 731.48, just under its 200-day average of 731.88, and the rebound follows a 5.11% loss over 63 days. The regime filter is off as of the 12-21 close, so only defensive ETFs can be bought today; treat this as readiness to add equity once SPY closes back above the line, not a reason to stretch into bonds or gold.",
+  "reasons": [
+    "SPY is up 5.22% over 5 days and 2.51% over 21 days, and sits 0.05% below its 200-day average (731.48 vs 731.88). The rebound has reached the line but has not cleared it.",
+    "Volatility is falling: VIXY is down 16.77% over 5 days and 20.59% over 21 days. I read its short-term move, not its level, because the fund decays.",
+    "Credit does not contradict the rally: HYG is up 0.63% over 5 days and 0.59% over 21 days, though it is still 0.56% below its 200-day average.",
+    "Participation is broad in direction: 10 of 11 sector ETFs rose over 5 days, and only Consumer Staples fell (-1.02%). Equal-weight RSP is 2.85% above its 200-day average and up 1.32% over 63 days, while SPY is down 5.11%.",
+    "Money is leaving defensives: over 5 days TLT fell 2.48%, IEF 1.06%, GLD 1.21% and XLP 1.02%, while QQQ rose 7.50% and XLK 10.22%.",
+    "Against the call: leadership is narrow and stretched. RSP rose 2.55% and IWM 2.97% over 5 days against QQQ's 7.50%, and XLK is still down 13.97% over 63 days and 2.45% below its 200-day average, so this could be a bear-market bounce that fails at the 200-day line.",
+    "Against the call: long yields rose with stocks (TLT -2.48% over 5 days) and the dollar is firm (UUP +2.59% over 21 days, +6.76% over 63 days). Both can cap a rally.",
+    "SPY's 20-day realized volatility is 26.44% against 15.83% over 252 days. With swings this large, a 5-session move of 1% or less looks less likely than usual, which argues against neutral.",
+    "Track record: I am 13 right and 9 wrong (59.1%) against 54.5% for always risk-off and 9.1% for always risk-on. The three risk-on calls in the graded list (11-10, 11-11, 11-16) were all wrong. That lowers my confidence, but today differs from that list's falling market: price, volatility and high-yield credit are all improving. No active lesson names the Market Analyst, so none shaped this call. The learning file's latest lesson and news entries are dated 11-25, so I have no recorded context for December."
+  ],
+  "sector_tilts": {
+    "favor": ["Communication", "Real Estate", "Industrials"],
+    "avoid": ["Consumer Staples", "Materials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Prefer US core (VOO +2.52% over 21 days, 0.04% below its 200-day; VTI +2.70%, 0.03% above it) over international (VXUS -9.56% over 63 days and 4.67% below its 200-day; VWO -11.64% and 6.51% below). VNQ is the steadiest equity sleeve: +2.96% over 21 days, +3.68% over 63 days, 2.21% above its 200-day, 14.46% volatility. QQQ has the strongest rebound (+5.29% over 21 days) but is still 1.10% below its 200-day with 24.40% volatility. All equity ETFs are blocked while the filter is off.",
+    "bonds_gold": "Bonds are slipping as stocks rally, so they are acting as a hedge with a cost, not a source of return. TLT is the riskiest: -2.48% over 5 days and 1.83% below its 200-day. If a defensive holding is needed, shorter duration looks better: IEF is 0.49% and BND 0.23% below their 200-day averages, with volatility of 5.33% and 4.17% against TLT's 10.05%. Avoid gold: GLD is down 17.19% over 63 days, 15.65% below its 200-day, with 30.40% volatility.",
+    "crypto": "Avoid. BTC is down 24.43% over 21 days and 45.02% over 63 days, 34.52% below its 200-day; ETH is down 10.69% and 38.23%, 27.06% below. Neither shows a recovery over 21 days while equities do."
+  },
+  "watch": [
+    "SPY's close against its 200-day average (731.88 as of 12-21): a close above it turns the regime filter on and supports the stance; a rejection that gives back much of the 5.22% weekly gain would move me to risk-off.",
+    "VIXY turning up over 5 days, or HYG's 5-day return turning negative, would remove two of the main supports.",
+    "TLT falling further (already -2.48% over 5 days): a continued rise in long yields would threaten the rebound, especially Technology and Real Estate.",
+    "Breadth: RSP and IWM need to keep rising. A rally carried only by QQQ and XLK would lower my confidence.",
+    "Holiday-week trading can be thin, which can exaggerate moves in either direction."
+  ]
+}

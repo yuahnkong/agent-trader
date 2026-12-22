@@ -1,0 +1,5 @@
+{
+  "summary": "No proposals, so no trade changes concentration, taxes or wash-sale status, and the estimated loss in a 10% market drop stays at $7.18 (about 1.2% of equity). That figure is flattered by KR's negative beta (a credit of about $1.75, which KR's own thesis calls an artifact); without it the loss is about $8.93. The largest name is DPZ at 8.3% against the 15% cap, the largest bucket is Communication at 9.7%, bonds are 7.4%, crypto and US index ETFs are 0%, and cash is 43.8%. The main structural point is IEF and BND: both are NEAR their stops and share one exit, so one trip sells 7.4% of equity at a small short-term loss and would block rebuying the sold funds for 30 days, while TLT is already blocked from its 2026-12-02 loss sale. No active lesson names the Implicator.",
+  "checks": [],
+  "stress_10pct_drop": {"before_usd": -7.18, "after_usd": -7.18}
+}
