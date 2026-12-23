@@ -1,0 +1,40 @@
+{
+  "summary": "P1 (sell INCY) breaks no stop and no stored clause; it sells on a missing fact that a public press release would settle, and it leans on a sector reason INCY's own thesis disclaims. Among the holds, KR and the IEF/BND pair are weakest because the Proposer expects them to beat SPY only if the rally the Market Analyst leans toward fails; TTEK's supporting clause is close to flipping.",
+  "challenges": [
+    {
+      "proposal_id": "P1",
+      "case_against": "The sale rests on not knowing the TRuE-HS result, not on evidence that it was bad. No stored clause is met: the mark of 114.06 is 3.7% above the $110 stop, INCY has no filing in the 7-day list, and the failed-trial clause needs a report that an endpoint failed. The PM's 12-22 thesis asked for a verdict 'based on the release', and the release has been public since 12-21; this proposal gives a verdict without it. The supporting reasons are thin. (1) The 1.9% drop from 116.26 to 114.06 is within one ordinary day's move for a stock with 0.336 annual volatility (about 2.1% a day), and it is a mark, not a close. (2) The inputs do not contain INCY's price before the readout, so the 12-22 reaction, the best available clue, is never measured. (3) Citing Health Care's 5-day lag conflicts with the stored thesis, which says the case is 'not a sector tilt' (L8), and leaves out that XLV is up 6.20% over 63 days against SPY -4.78% and is 10.12% above its 200-day, the largest margin of any sector. IDXX is held in the same sector. (4) The only directional item after the readout is Canaccord's upgrade to Buy, though its target was cut by $1. The cost of being wrong is a 30-day rebuy block that covers the J.P. Morgan conference in January, and the proceeds join roughly 44% cash that the filter keeps out of stocks. Holding to the stop risks about $0.51 more at the current mark, barring a gap. Where this case is weak: the position is only 2.4% of equity, the Proposer disclosed most of these points, a neutral headline on a topline release is not reassuring, a gap could go through the stop, and I have no evidence that the trial succeeded. This is therefore an objection to the evidence, not a call that INCY will beat SPY.",
+      "severity": "serious",
+      "about": "data",
+      "what_would_change_my_mind": "The release or any report showing that TRuE-HS missed a primary endpoint, a close at or below $110, or INCY's pre-readout close showing a clearly abnormal fall on 12-22. If nobody can obtain the result this run, a sale as a deliberate choice not to hold an unknown is defensible, but the decision should say that and drop the sector argument."
+    },
+    {
+      "proposal_id": "HOLD-KR",
+      "case_against": "Sell or trim today. The Proposer calls KR its lowest-conviction hold and expects it to beat SPY only if the rebound stalls, while the Market Analyst leans risk-on (confidence 0.45) and lists Consumer Staples first among sectors to avoid. XLP is the only sector down over 21 days (-1.79% vs SPY +5.98%) and the weakest over 5 days (+1.08% vs +6.17%). The quality case is the thinnest among the held stocks along with TTEK's: F7 is the screen's minimum, roa_improved and current_ratio_improved both fail, and one more failed test removes it from the menu. The verdict cites the 12-03 beat, raised outlook and buyback, which come from the stored thesis; the News Analyst says that report is not in today's input. It omits negatives stored in the same thesis: insider sales of about $12.16M (12-08) and the Labor Department's 12-11 suspension of labor-certification processing. At 5.9% of equity it is the third-largest position, a large weight for the lowest conviction. Against my case: no clause is met, the stop is 10.9% away, XLP is up 7.78% over 63 days, the stored thesis says the case does not rest on the sector tilt, and SPY could fail at its 200-day.",
+      "severity": "serious",
+      "about": "direction",
+      "what_would_change_my_mind": "SPY failing again at its 200-day (732.17) with XLP's 5-day return back above SPY's, or a stated reason to expect KR to beat SPY that does not depend on the rally stalling."
+    },
+    {
+      "proposal_id": "HOLD-IEF",
+      "case_against": "Sell IEF, and BND with it, since the stored theses treat them as one rate bet that exits together (7.4% of equity). The Proposer's lead evidence is the 63-day return (+2.03% vs SPY -4.78%), but the recent record is negative: IEF is down 1.17% over 5 days and 0.27% over 21 days, and is 0.43% below its 200-day. The Market Analyst says duration is losing, long yields are rising and nobody should add for return. The Proposer expects IEF to beat SPY only if the rally fails. The duration clause trips only when SPY's 5-day return is negative, so it cannot respond to the current pattern of bonds falling while stocks rise; only the $89.00 stop covers that, 1.98% away and already NEAR. Another 5-day move like the last would use more than half of that distance. SPY is 0.47% below its 200-day, so the event that forces a fresh verdict on this pair could come within a day. Including DPZ, VRSN and KR, about 28% of equity, or half the invested book, sits in holds the Proposer says are likely to win only if SPY stalls, and nobody has stated that as one combined bet. Against my case: the expected loss is small (vol about 5%), nothing has tripped, the Market Analyst sees a possible hedging role if the rally fails, a sale realizes a small loss and blocks a rebuy for 30 days in one of the few assets the filter allows, and the proceeds would sit in cash.",
+      "severity": "serious",
+      "about": "direction",
+      "what_would_change_my_mind": "IEF closing back above its 200-day, or IEF rising in a week when SPY falls, which would show the hedging role is working."
+    },
+    {
+      "proposal_id": "HOLD-TTEK",
+      "case_against": "Sell or trim before the clause trips. The stored relative clause is unmet by only 0.81 points (XLI 21d +6.79% vs SPY +5.98%), and the latest week runs against it: XLI gained 4.90% over 5 days while SPY gained 6.17%. Another week like that would probably flip it. Industrials was on the Market Analyst's favored list on 12-22 and is not on today's. TTEK is 5.6% below its $36.80 fill and 3.7% above its $33.50 stop, less than two ordinary days' moves at 0.353 volatility. The verdict leads with gross profitability in the 99th sector percentile but does not mention that the F-score is only 7, with leverage_not_up and asset_turnover_improved failing, and the Fundamentals Analyst left TTEK out of its top ten. Against my case: the clause is not met today, so no sale is owed under L7; the mark of 34.75 is 1.5% above the 12-22 close of 34.23; and the annual data is recent (fiscal year ended 2026-09-27).",
+      "severity": "serious",
+      "about": "direction",
+      "what_would_change_my_mind": "XLI's 21-day lead over SPY widening again, or TTEK closing back above its $36.80 fill."
+    },
+    {
+      "proposal_id": "HOLD-MSCI",
+      "case_against": "The hold verdict calls the 2027-01-27 print 'the main event inside the grading window'. By my count that date is about 22 sessions after 12-23 (markets closed 12-25, 01-01 and 01-18), so it falls just outside the 20-session window used to grade calls. The News Analyst's count of 8 trading days to 2027-01-06 gives the same result. The date is also only a file estimate. The verdict's expectation that MSCI keeps pace with or beats SPY therefore cannot lean on that print. The verdict also omits that MSCI fails leverage_not_up, which the Fundamentals Analyst flags. This is a weak case against the position itself: the stop is 15.4% away, F8 and cash flow above net income check out in the inputs, and Financials is favored today.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "A company-confirmed earnings date on or before 2027-01-25, or the verdict restated without the event."
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 150120279,
+   "created_at": "2026-12-23T11:31:50Z",
+   "headline": "Citic Securities Adjusts Price Target on Walmart to $125 From $120",
+   "summary": "Citic Securities has updated its price target for Walmart Inc., raising it from $120 to $125.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-walmart-to-125-from-120-ce7959dadd81f227"
+  },
+  {
+   "id": 150120273,
+   "created_at": "2026-12-23T11:31:44Z",
+   "headline": "Moody's Affirms Credit Ratings of Freedom Holding's Insurance Subsidiaries",
+   "summary": "Moody's Ratings affirmed the insurance financial strength ratings for Freedom Life JSC and Freedom Finance Insurance JSC, maintaining stable outlooks for both entities.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/moodys-affirms-credit-ratings-of-freedom-holdings-insurance-subsidiaries-with-stable-outlooks-302974273.html"
+  },
+  {
+   "id": 149948323,
+   "created_at": "2026-12-22T23:01:49Z",
+   "headline": "The New York Times Appoints Vivian Wang to Business Desk",
+   "summary": "The New York Times has announced that veteran foreign correspondent Vivian Wang will join its Business desk to cover health technology.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.editorandpublisher.com/stories/a-new-york-times-veteran-joins-business-desk,265068"
+  },
+  {
+   "id": 149948310,
+   "created_at": "2026-12-22T23:01:31Z",
+   "headline": "Wizardline Named Food and Beverage Tech Review's Top QSR Franchise Data Platform 2026",
+   "summary": "Wizardline Technologies, Inc., a data platform used by nearly 90% of U.S. Domino's franchisees, has been recognized as the Top QSR Franchise Data Platform for 2026.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/964121898/wizardline-named-food-and-beverage-tech-review-s-top-qsr-franchise-data-platform-2026"
+  },
+  {
+   "id": 149915593,
+   "created_at": "2026-12-22T22:32:09Z",
+   "headline": "Chicago Pacific Founders' Pet Fund Announces Exit from CoVetAI Following Acquisition by IDEXX Laboratories",
+   "summary": "Chicago Pacific Founders' pet-focused investment fund has completed its exit from CoVetAI, a veterinary artificial intelligence company, following its acquisition by IDEXX Laboratories.",
+   "symbols": [
+    "IDXX"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ajaib.co.id/saham-amerika/aset/IDXX/news?page=4"
+  },
+  {
+   "id": 149914457,
+   "created_at": "2026-12-22T22:31:49Z",
+   "headline": "DBS Bank Downgrades Adobe Inc. to Neutral",
+   "summary": "DBS Bank analyst Andy Yu has downgraded Adobe Inc. (ADBE) to Neutral and lowered the price target from $660 to $220.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/ja/news/post/1008320580/dbs-downgrades-adobe-adbeus-to-hold-rating-cuts-target-price"
+  },
+  {
+   "id": 149914443,
+   "created_at": "2026-12-22T22:31:41Z",
+   "headline": "Apple Posts Government-Mandated Notice on South Korean App Store Violations",
+   "summary": "Apple has published a government-mandated notice on its South Korean App Store regarding a corrective order for violating the Telecommunications Business Act.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/wire/snu06wi/"
+  },
+  {
+   "id": 149696999,
+   "created_at": "2026-12-22T19:01:56Z",
+   "headline": "The Kroger Co. Announces 2026 Charitable Giving and Food Rescue Contributions",
+   "summary": "The Kroger Co. and its foundations directed nearly $25 million in 2026 toward initiatives aimed at ending hunger, reducing waste, and supporting community recovery.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F39_17c4c69b-e777-4185-ab94-539975ace65c"
+  },
+  {
+   "id": 149696998,
+   "created_at": "2026-12-22T19:01:55Z",
+   "headline": "Domino's Pizza, Inc. Franchisees Transitioning to PULSE 4.0 Point-of-Sale System",
+   "summary": "Domino's Pizza, Inc. franchise locations are currently migrating to the new PULSE 4.0 point-of-sale system to enhance operational efficiency.",
+   "symbols": [
+    "DPZ"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/964121898/wizardline-named-food-and-beverage-tech-review-s-top-qsr-franchise-data-platform-2026"
+  },
+  {
+   "id": 149696984,
+   "created_at": "2026-12-22T19:01:48Z",
+   "headline": "DOJ Issues Second Request Regarding DoorDash's Acquisition of Instacart",
+   "summary": "The U.S. Department of Justice has issued a 'second request' for additional information concerning DoorDash's proposed $17 billion acquisition of Instacart, extending the regulatory review process.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/flash/1008313855/doordash-has-received-a-so-called-second-request-seeking-additional"
+  },
+  {
+   "id": 149696954,
+   "created_at": "2026-12-22T19:01:25Z",
+   "headline": "Apple Releases Security Updates for iOS and iPadOS",
+   "summary": "Apple has released software updates for its operating systems to address a critical security vulnerability that has been actively exploited.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70449287-angriffe-auf-iphones-apple-schliesst-mit-ios-27-3-1-eine-bereits-ausgenutzte-luecke-397.htm"
+  },
+  {
+   "id": 149534679,
+   "created_at": "2026-12-22T16:01:45Z",
+   "headline": "Moody's Ratings Downgrades Landal to Caa1",
+   "summary": "Moody's Ratings has downgraded the credit rating of Landal to Caa1 and assigned a negative outlook.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://ratings.moodys.com/ratings-news"
+  },
+  {
+   "id": 149534674,
+   "created_at": "2026-12-22T16:01:38Z",
+   "headline": "CVS Pharmacy Opens 24-Hour Store in Beverly Hills",
+   "summary": "CVS Health has opened a new 24-hour retail pharmacy location in the Golden Triangle area of Beverly Hills, California.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-cvs-pharmacy-opens-24-hour-store-in-beverly-hills-golden-triangl-1563530"
+  },
+  {
+   "id": 149465986,
+   "created_at": "2026-12-22T14:32:20Z",
+   "headline": "BofA Securities Adjusts Price Target on The New York Times Company",
+   "summary": "BofA Securities has updated its price target for The New York Times Company, raising it from $75 to $82 while maintaining a Neutral rating.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/bofa-securities-adjusts-price-target-on-new-york-times-to-82-from-75-maintains-neutral-rating-ce7850d3d08df224"
+  },
+  {
+   "id": 149465954,
+   "created_at": "2026-12-22T14:32:00Z",
+   "headline": "Moody's Ratings Affirms Northwestern Mutual's 'Aa1' Rating",
+   "summary": "Moody's Ratings has affirmed the 'Aa1' insurance financial strength rating of Northwestern Mutual, citing the company's strong market position and resilient balance sheet.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/for-36th-consecutive-year-northwestern-mutual-earns-the-highest-available-financial-strength-ratings-from-all-four-major-agencies-302973012.html"
+  },
+  {
+   "id": 149465229,
+   "created_at": "2026-12-22T14:31:52Z",
+   "headline": "Incyte to Present at Upcoming Investor Conference",
+   "summary": "Incyte Corporation announced it will participate in the 45th Annual J.P. Morgan Healthcare Conference in January 2027.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  },
+  {
+   "id": 149465221,
+   "created_at": "2026-12-22T14:31:46Z",
+   "headline": "Cheniere Energy, Inc. Added to S&P 500 Index",
+   "summary": "Cheniere Energy, Inc. has been added to the S&P 500 index, marking a significant milestone for the company.",
+   "symbols": [
+    "LNG"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/apac/news-releases/cheniere-energy-shares-gain-nearly-3-in-sp-500-debut-nyse-content-update-302973670.html"
+  },
+  {
+   "id": 149465205,
+   "created_at": "2026-12-22T14:31:24Z",
+   "headline": "Walmart Expands Retail Distribution of AXIL Brands Products",
+   "summary": "Walmart is expanding its in-store selection of AXIL Brands' hearing protection and enhancement products to approximately 424 additional locations.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425895/0/en/axil-brands-expands-walmart-distribution-of-mx-lt-passive-mx-lt-pro-and-gs-all-in-one-ear-buds-to-approximately-424-additional-stores.html"
+  },
+  {
+   "id": 149419097,
+   "created_at": "2026-12-22T13:01:55Z",
+   "headline": "BeOne Medicines to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "BeOne Medicines Ltd. announced it will participate in the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027.",
+   "symbols": [
+    "ONC"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  },
+  {
+   "id": 149408341,
+   "created_at": "2026-12-22T12:32:42Z",
+   "headline": "Canaccord Genuity Adjusts Price Target and Rating on Incyte",
+   "summary": "Canaccord Genuity has updated its outlook on Incyte Corporation, adjusting the price target to $151 from $152 and upgrading the stock rating to Buy from Neutral.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.marketscreener.com/news/canaccord-genuity-adjusts-price-target-on-incyte-to-151-from-152-ce7850d3de81f527"
+  },
+  {
+   "id": 149408296,
+   "created_at": "2026-12-22T12:32:07Z",
+   "headline": "Deutsche Asset Management Releases 2027 Market Outlook",
+   "summary": "Deutsche Asset Management's global investment leadership published a 2027 market outlook, providing performance forecasts for various indices including the MSCI World Index and MSCI Japan Index.",
+   "symbols": [
+    "MSCI"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1008285356"
+  },
+  {
+   "id": 149324724,
+   "created_at": "2026-12-22T03:01:22Z",
+   "headline": "Apple Releases Security Updates for watchOS, visionOS, and tvOS",
+   "summary": "Apple has rolled out security-focused software updates for watchOS, visionOS, and tvOS devices.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-watchos-27-3-1-visionos-27-3-1-tvos-27-3-1-and-more-to-the-public/"
+  },
+  {
+   "id": 149320154,
+   "created_at": "2026-12-22T01:01:33Z",
+   "headline": "Apple Siri Settlement Claims Open for iPhone Owners",
+   "summary": "iPhone owners are now eligible to file claims as part of a $250 million settlement related to Apple's Siri voice assistant.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.finanznachrichten.de/nachrichten-aktien/apple-inc.htm"
+  },
+  {
+   "id": 149320153,
+   "created_at": "2026-12-22T01:01:33Z",
+   "headline": "Apple Releases macOS Security Updates",
+   "summary": "Apple has rolled out several macOS updates, including versions 27.3.1, 26.7.5, and 15.8.5, to address security vulnerabilities.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/21/apple-rolls-out-macos-27-3-1-macos-26-7-5-macos-15-8-5-and-more/"
+  },
+  {
+   "id": 149256955,
+   "created_at": "2026-12-21T23:02:03Z",
+   "headline": "The New York Times Appoints New Editor for Community Team",
+   "summary": "The New York Times has appointed Dan S\u00e1nchez as the new editor for the Community team within its Audience department.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.editorandpublisher.com/stories/the-new-york-times-welcomes-new-leader-on-the-community-team,265049"
+  },
+  {
+   "id": 149255929,
+   "created_at": "2026-12-21T23:01:54Z",
+   "headline": "Incyte Reports Topline Results from Phase 3 TRuE-HS Program Evaluating Ruxolitinib Cream (Opzelura\u00ae) in Patients with Hidradenitis Suppurativa",
+   "summary": "Incyte announced topline results from its Phase 3 TRuE-HS clinical trial program evaluating the efficacy and safety of ruxolitinib cream (Opzelura\u00ae) for the treatment of hidradenitis suppurativa.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/biotechnology"
+  },
+  {
+   "id": 149092241,
+   "created_at": "2026-12-21T20:01:32Z",
+   "headline": "Apple Expands AirPods Hearing Aid Support to Mexico",
+   "summary": "Apple has announced the expansion of its Hearing Aid feature for AirPods Pro 2 and AirPods Pro 3 to users in Mexico.",
+   "symbols": [
+    "AAPL"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://appleosophy.com/2026/12/21/apple-expands-airpods-pro-hearing-aid-support-to-mexico/"
+  },
+  {
+   "id": 149040547,
+   "created_at": "2026-12-21T19:02:23Z",
+   "headline": "The New York Times Company Establishes New 'Deadline' Newsroom Team",
+   "summary": "The New York Times Company is launching a new team of New York-based correspondents dedicated to breaking news and global storytelling to enhance its international coverage.",
+   "symbols": [
+    "NYT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.editorandpublisher.com/stories/the-new-york-times-a-duo-to-lead-new-team-of-international-correspondents,265047"
+  },
+  {
+   "id": 149040536,
+   "created_at": "2026-12-21T19:02:10Z",
+   "headline": "Kroger Announces Senior Leadership Appointments",
+   "summary": "The Kroger Co. has appointed Mary Ellen Adcock as Executive Vice President and Chief Commercial Officer and named Andrea Albright as Executive Vice President and Chief Merchandising Officer.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/kroger-announces-senior-leadership-appointments-302972801.html"
+  },
+  {
+   "id": 148903368,
+   "created_at": "2026-12-21T16:01:36Z",
+   "headline": "GROWNSY Expands Baby-Care Lineup to Walmart Stores",
+   "summary": "Baby-care brand GROWNSY has launched three feeding and hygiene products at Walmart, including two Walmart-exclusive items.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425182/0/en/grownsy-debuts-three-walmart-exclusive-feeding-products-to-walmart-with-bottle-washer-in-813-stores.html"
+  },
+  {
+   "id": 148903367,
+   "created_at": "2026-12-21T16:01:36Z",
+   "headline": "FCL-X Fire & Safety Inc. Expands Online Distribution to Walmart Marketplace",
+   "summary": "FCL-X Fire & Safety Inc. has launched its lithium-ion battery fire extinguishing products on Walmart Marketplace to reach a broader consumer base.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/fcl-x-fire--safety-now-selling-its-proprietary-lithium-ion-battery-fire-extinguisher-line-on-walmart-marketplace-302972750.html"
+  },
+  {
+   "id": 148846279,
+   "created_at": "2026-12-21T14:32:07Z",
+   "headline": "Cheniere Energy to Ring the Opening Bell at the New York Stock Exchange",
+   "summary": "Cheniere Energy, Inc. is scheduled to ring the opening bell at the New York Stock Exchange on December 21, 2026.",
+   "symbols": [
+    "LNG"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/energy/oil-gas"
+  },
+  {
+   "id": 148845684,
+   "created_at": "2026-12-21T14:31:45Z",
+   "headline": "Adobe Launches New Tools for Retailers to Manage AI Shopping Agents",
+   "summary": "Adobe has introduced new capabilities within Adobe CX Enterprise that allow online retailers to identify and manage AI shopping agents interacting with their websites.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.varindia.com/news/adobe-launches-new-tools-to-help-retailers-manage-ai-shopping-agents"
+  },
+  {
+   "id": 148845674,
+   "created_at": "2026-12-21T14:31:33Z",
+   "headline": "SellCord Announces Partnership with Vibe.co for Walmart Connect CTV Advertising",
+   "summary": "SellCord has integrated its Dashna platform with Vibe.co to enable brands to manage connected TV (CTV) advertising campaigns targeting Walmart audiences.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425087/0/en/sellcord-partners-with-vibe-co-to-bring-connected-tv-advertising-to-walmart-brands-of-all-sizes.html"
+  },
+  {
+   "id": 148801397,
+   "created_at": "2026-12-21T12:32:25Z",
+   "headline": "Samsung Display's QD-OLED Technology Receives UL Solutions 'QuantumChroma\u2122' Verification",
+   "summary": "Samsung Display has successfully passed the 'QuantumChroma\u2122' verification from UL Solutions for its proprietary QD-OLED self-emissive technology.",
+   "symbols": [
+    "ULS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.kipost.net/news/articleList.html?page=1575&total=31484&box_idxno=&view_type=sm"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 36
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-11",
+   "days_to_earnings": 78
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 64
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 15
+  },
+  "BBY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 69
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 63
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 35
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 57
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 50
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 41
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 48
+  },
+  "DBX": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "5.02,7.01,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/dbx-20261210.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 57
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 36
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 63
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 61
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 19
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 62
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 27
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 64
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 42
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 62
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 20
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 56
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 50
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 40
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 48
+  },
+  "KR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 71
+  },
+  "LNG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 64
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 34
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 34
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 56
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 41
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 35
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 14
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 41
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 42
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 64
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 43
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 28
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 62
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 47
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 43
+  },
+  "TTC": {
+   "filings_7d": [
+    {
+     "form": "10-K",
+     "filed": "2026-12-16",
+     "items": "",
+     "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000069/ttc-20261031.htm"
+    },
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "2.02,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc-20261216.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 71
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 35
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 43
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 57
+  },
+  "UNFI": {
+   "filings_7d": [
+    {
+     "form": "8-K",
+     "filed": "2026-12-16",
+     "items": "5.02,5.03,5.07,9.01",
+     "url": "https://www.sec.gov/Archives/edgar/data/1020859/000102085926000042/unfi-20261215.htm"
+    }
+   ],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 76
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 43
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 15
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 57
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}

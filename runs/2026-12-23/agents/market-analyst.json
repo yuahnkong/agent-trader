@@ -1,0 +1,33 @@
+{
+  "stance": "risk-on",
+  "confidence": 0.45,
+  "summary": "SPY rose 6.17% in 5 sessions with all 11 sectors up, cyclicals and tech ahead of staples, and volatility falling, so the evidence leans toward further gains. The lean is modest: SPY is still 0.47% below its 200-day average (728.70 vs 732.17), realized volatility is high and credit has barely joined in. The regime filter is off as of the 12-22 close, so this argues for having an equity re-entry list ready for a close above the 200-day and against adding duration or gold now.",
+  "reasons": [
+    "Momentum: SPY 5d +6.17% and QQQ 5d +7.00%. SPY's 21d return is +5.98%, so essentially the whole monthly gain came in the last week. That is a strong push, but a young one.",
+    "Breadth is good: RSP is up 3.80% over both 5 and 21 days, up 1.90% over 63 days, and 2.67% above its 200-day average while SPY is still below its own. All 11 sectors are positive over 5 days.",
+    "Leadership is risk-seeking: Technology 5d +8.55%, Communication +7.96%, Energy +8.61%, Financials +5.02% and Industrials +4.90%, against Consumer Staples +1.08% and Health Care +1.92%. Staples is the only sector down over 21 days (-1.79%).",
+    "Volatility is easing: VIXY 5d -17.70% and 21d -29.21%. Some of the 21-day fall is normal futures decay, but the 5-day move is too large to be only that.",
+    "Money is leaving havens: TLT 5d -2.59%, IEF -1.17% and GLD -2.79% while stocks rallied. It also means long yields are rising, which could cap the rally.",
+    "Against the call: SPY is 0.47% under its 200-day, QQQ 2.43% under and IWM 4.62% under. SPY's 63d return is still -4.78% and QQQ's -9.56%, so this could be a rebound inside a downtrend that stalls at the average.",
+    "Against the call: credit confirms only weakly. HYG is up 0.62% over 5 days and sits 0.61% below its 200-day; LQD is down 0.67% over 5 days. The dollar is firm (UUP 21d +2.59%, 63d +6.08%).",
+    "Against the call: SPY's 20-day realized volatility is 21.08% vs 15.81% over 252 days, so a move of more than 1% in either direction is likely over 5 sessions. That argues against neutral as well as against high confidence.",
+    "Track record: 13 of 22 stances graded right (0.591) vs 0.545 for always risk-off, a thin edge. All three risk-on calls in the graded list (11-10, 11-11, 11-16) were wrong, and always risk-on scored only 0.091. Those came as SPY was falling; today it has just risen 6.17% in a week, so I follow today's evidence but hold confidence down.",
+    "No active lesson names the Market Analyst, so none shaped this call. The lessons were last confirmed on 11-25 and news_memory also ends then, so neither covers the past four weeks."
+  ],
+  "sector_tilts": {
+    "favor": ["Communication", "Consumer Discretionary", "Financials"],
+    "avoid": ["Consumer Staples", "Materials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Attractive but blocked while the regime filter is off. US core (VOO 21d +5.74%, 0.46% below its 200-day; VTI +5.95%, 0.47% below) is one modest up day from its average and is preferred to international (VXUS 63d -7.95%, 4.73% below; VWO 63d -11.17%, 7.50% below). QQQ has the strongest bounce (21d +10.17%) with much higher volatility (24.41%) and is still 2.43% below. VNQ has the best trend of the equity sleeves (63d +5.92%, 2.84% above its 200-day) at 14.47% volatility, though rising long yields are a risk to it.",
+    "bonds_gold": "Duration is losing: TLT 5d -2.59%, 21d -1.14%, 1.91% below its 200-day, falling while stocks rise. Do not add to it for return; it still has a possible hedging role if the equity rally fails. BND is the calmest choice (21d -0.10%, 0.19% below its 200-day, 4.17% volatility) but has no momentum. Gold is risky: 63d -16.09%, 15.90% below its 200-day, 30.40% volatility, and falling again over 5 days (-2.79%).",
+    "crypto": "Avoid. BTC is down 19.55% over 21 days and 42.16% over 63 days and is 30.12% below its 200-day; ETH is down 7.03% and 36.86% and is 24.14% below. Neither has shared the 21-day equity rebound."
+  },
+  "watch": [
+    "SPY closing above its 200-day (732.17 as of 12-22) would support the stance and turn the regime filter on. Repeated failure there would move me to neutral.",
+    "SPY giving back a large part of its 6.17% 5-day gain while VIXY turns up would move me to risk-off.",
+    "HYG: a 5-day return turning negative while stocks hold up would be a credit warning. A close back above its 200-day (now 0.61% below) would raise confidence.",
+    "TLT falling faster (5d -2.59% now) with stocks falling alongside it would mean rising yields are hurting equities.",
+    "RSP losing its 200-day (2.67% above now), or Staples and Health Care retaking 5-day leadership, would show the breadth case has failed."
+  ]
+}
