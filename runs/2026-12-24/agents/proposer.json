@@ -1,0 +1,50 @@
+{
+  "summary": "The regime filter is on again with 43.7% cash, so I propose four stepped buys totalling $128 (VNQ, AAPL, TTC, LNG), each with its own stop. Together they would take cash to about 22.9%. I leave out VOO/VTI today: SPY is only 0.27% above its 200-day, so a stop on that line sits inside daily noise (L4, L9), and the Market Analyst prefers names with their own stops. I would propose a broad US ETF, sized as one position, once SPY has a clearer margin. Crypto and gold are skipped on his note. No sells: no price stop has tripped and no stored clause is shown to be met. Owed verdict on IEF and BND: HOLD. Their clause needs a negative SPY 5-day return and SPY is +5.84%. Their old role (a holding while the filter blocks equities) has lapsed, so it should be restated as the account's modest bond allocation, not as a hedge. Selling would only add to cash, and a loss sale of IEF would block rebuying it if the filter turns off. Both are NEAR their stops, and if either trips both should go. Owed verdict on KR: HOLD, but still first to sell. The 12-03 report beat, raised the outlook and added a $2B buyback, KR is about 11% above its stop, and the proceeds would only sit in cash today. I expect it to lag SPY if the rally continues, so a sale should come once cash is near the 10% buffer. TTEK: hold, XLI's 21-day return of +4.09% is above SPY's +2.01%. INCY: hold, the TRuE-HS outcome is still unverified, with no stated failure and the mark 3.9% above the $110 stop; I cannot check the 12-21 to 12-22 price move from my inputs. DPZ is 8.3% of equity, inside its band.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "VNQ",
+      "side": "buy",
+      "notional_usd": 43.0,
+      "fraction": null,
+      "thesis": "US REIT ETF. The Market Analyst favors Real Estate and calls VNQ the cleanest trend among the ETFs: +4.35% over 21 days, +7.21% over 63 days, 3.73% above its 200-day, with volatility of 14.48% (figures of 12-23). It adds an asset class the account does not hold, but the case rests on that stated tilt and trend, not on diversification alone (L4). It has its own stop, separate from SPY's 200-day line. Target weight is about 7% of equity, reached with this one buy; no further adds planned. The main risk is rising long yields: TLT is 1.87% below its 200-day. VNQ was sold on 11-13 when its TLT clause tripped; since then its own trend has strengthened, and it is not wash-sale blocked. The News Analyst has no headline on it. ETF, so no earnings date; the 12-09 FOMC outcome is not in the inputs.",
+      "invalidation": "VNQ closes at or below $91.50 (about 5.6% under the $96.93 close of 12-23, to be restated from the actual fill at the next run), or TLT closes more than 4% below its 200-day average, or VNQ closes below its own 200-day average while its 21-day return is also below SPY's.",
+      "stop_price": 91.5,
+      "sources": ["market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P2",
+      "symbol": "AAPL",
+      "side": "buy",
+      "notional_usd": 35.0,
+      "fraction": null,
+      "thesis": "Quality large cap, ranked 7th by the Fundamentals Analyst: F-score 9 with all nine tests computable, on a recent fiscal year (ended 2026-09-26), CFO $145.1B against net income $132.2B, volatility 0.254 and a 252-day beta of about 0.58. It gives US large-cap exposure with its own stop, which fits the Market Analyst's advice to add equity in steps without a large position tied to SPY's 200-day. Overlap (L3): it joins VRSN in the Technology bucket, with a different business. Technology is neither favored nor avoided: it rose 6.72% over 5 days but is still down 14.2% over 63 days, so this is not a sector call. Weak points are a modest cash cushion over net income and possible failure of the technology bounce. The News Analyst rates event risk low; next earnings about 2027-01-28 (file estimate). Target about 5.5 to 6% of equity, reached with this buy. If VOO, VTI or QQQ is bought later, count the overlap.",
+      "invalidation": "AAPL closes at or below $307.50 (about 10% under the $342.01 menu close of 12-22, to be restated from the actual fill at the next run), or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops AAPL from the menu.",
+      "stop_price": 307.5,
+      "sources": ["fundamentals-analyst", "market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P3",
+      "symbol": "TTC",
+      "side": "buy",
+      "notional_usd": 28.0,
+      "fraction": null,
+      "thesis": "Toro has the freshest annual report on the menu (year ended 2026-10-31, known since 2026-12-16) and the Fundamentals Analyst ranks it 5th: F-score 8 of 9, gp_sector_pct 0.914, CFO $716.5M against net income $385.9M, and the lowest volatility on the menu at 0.241. The 252-day beta is about 0.44. Overlap (L3): it joins TTEK and FTDR in the Industrials bucket, taking it from 7.7% to about 12.2% of equity, which is why it is held to $28 against a $92.18 cap. The drivers differ (turf and grounds equipment, engineering services, home warranties). Industrials is neither favored nor avoided by the Market Analyst, so the case rests on quality and low volatility. Weak points: the current ratio did not improve, and gross profitability of 0.470 is below the names ranked above it. No news or filings in the 7-day window; next earnings about 2027-03-04 (file estimate). Target about 4.5% of equity, reached with this buy.",
+      "invalidation": "TTC closes at or below $83.00 (about 8.6% under the $90.77 menu close of 12-22, to be restated from the actual fill at the next run), or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops TTC from the menu.",
+      "stop_price": 83.0,
+      "sources": ["fundamentals-analyst", "market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P4",
+      "symbol": "LNG",
+      "side": "buy",
+      "notional_usd": 22.0,
+      "fraction": null,
+      "thesis": "Cheniere gives the account its first Energy holding, a sector the Market Analyst favors (XLE +8.33% over 5 days, +3.48% over 21 days, 3.27% above its 200-day on 12-23). F-score 8 of 9, failing only current_ratio_improved, with none of the red flags the Fundamentals Analyst puts on the other Energy names (GPOR failed leverage and dilution; RRC has a pending takeover). This is the lowest-conviction buy, so it is the smallest: the Fundamentals Analyst does not rank it in the top ten, gp_sector_pct of 0.805 is close to the screen cutoff, CFO of $5,539M only just exceeds net income of $5,330M, and the News Analyst warns that S&P 500 index demand has already been filled, so the price may give some back. Its negative 252-day beta is treated as a statistical artifact, not a hedge. Next earnings about 2027-02-25 (file estimate); no filings in the 7-day window. Target about 3.5% of equity, reached with this buy.",
+      "invalidation": "LNG closes at or below $283.50 (about 10% under the $315.28 menu close of 12-22, to be restated from the actual fill at the next run), or XLE closes below its 200-day average while its 21-day return is also below SPY's, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops LNG from the menu.",
+      "stop_price": 283.5,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}

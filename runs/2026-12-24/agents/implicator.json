@@ -1,0 +1,38 @@
+{
+  "summary": "The four buys ($128, 20.8% of equity) take cash from 43.7% to about 22.9% and breach no cap: the largest new weight is VNQ at about 7.0% and the largest position stays DPZ at 8.3%. The main concerns are that the beta-based loss in a 10% market drop rises from $7.15 to $11.21 (about $13.51 if the positive credits for KR and LNG are ignored), and that VNQ on top of IEF and BND puts about 14.4% of equity in rate-sensitive holdings. No lesson in learning.json names the Implicator; L3 (check sector overlap by business) was used as a guide.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "VNQ goes from 0% to about 7.0% of equity ($43), against the 15% cap and a $92.18 buy cap. It would be the second-largest position after DPZ (8.3%). Real Estate becomes a new 7.0% bucket and VNQ the only equity ETF held. After all four buys the mix is about 62.7% single stocks, 7.0% equity ETF, 7.4% bond ETFs, 0% gold and crypto, and 22.9% cash.",
+      "overlap": "No held REIT and no broad index ETF, so no look-through overlap. There is a shared driver: VNQ, IEF (4.8%) and BND (2.6%) can all be hurt by rising long yields, together about 14.4% of equity. IEF is only 2.0% and BND 2.9% above their stops, and VNQ's own invalidation includes a TLT clause, so one rates-up move could trigger exits in all three. This sector is new, but it is not independent of the bond sleeve.",
+      "tax": "Buy only; no lots sold. The new lot would be short-term for a year.",
+      "wash_sale": "none. VNQ was sold at an $0.08 loss on 2026-11-13, 41 days ago, outside the 30-day window, and it is not in buy_blocked.",
+      "summary": "Fits the caps, but size it together with IEF and BND as a rate-sensitive group of about 14.4%, not as a stand-alone diversifier."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "AAPL goes from 0% to about 5.7% of equity ($35), against the 15% cap and a $92.18 buy cap. The Technology bucket rises from 6.6% to about 12.2%, level with Industrials as the largest sector if P3 also executes.",
+      "overlap": "Shares the Technology bucket with VRSN (6.5%), a different business. No VOO, VTI or QQQ is held, so there is no ETF overlap today; any later purchase of those would add to AAPL indirectly. ",
+      "tax": "Buy only; no lots sold. The new lot would be short-term for a year.",
+      "wash_sale": "none. No AAPL sale in recent_realized and not in buy_blocked.",
+      "summary": "Acceptable on weight; it is the largest single addition to market risk, $2.03 of the $4.06 net increase in stress loss."
+    },
+    {
+      "proposal_id": "P3",
+      "concentration": "TTC goes from 0% to about 4.6% of equity ($28), against the 15% cap and a $92.18 buy cap. The Industrials bucket rises from 7.7% to about 12.2%, matching the Proposer's figure.",
+      "overlap": "Third name in the Industrials bucket with TTEK (4.6%) and FTDR (3.0%). By business the overlap is modest: FTDR sells home warranties and TTEK engineering services. TTC and FTDR both lean partly on homeowners' spending, which is an inference from their business descriptions. FTDR is 3.7% and TTEK 4.0% above their stops, so the account would add to a bucket whose two existing names are both at a loss and close to exit levels.",
+      "tax": "Buy only; no lots sold. The new lot would be short-term for a year.",
+      "wash_sale": "none. No TTC sale in recent_realized and not in buy_blocked.",
+      "summary": "Within limits and the overlap is disclosed; no more Industrials after this without an exit from TTEK or FTDR."
+    },
+    {
+      "proposal_id": "P4",
+      "concentration": "LNG goes from 0% to about 3.6% of equity ($22), against the 15% cap and a $74.82 buy cap. Energy becomes a new 3.6% bucket.",
+      "overlap": "No Energy name is held, so this is the least overlapping of the four by sector.",
+      "tax": "Buy only; no lots sold. The new lot would be short-term for a year.",
+      "wash_sale": "none. No LNG sale in recent_realized and not in buy_blocked.",
+      "summary": "Small and adds a new sector, but the stress model credits it with a $0.56 gain in a 10% drop because its beta is -0.254; do not count that as a hedge, given 32% annual volatility."
+    }
+  ],
+  "stress_10pct_drop": {"before_usd": -7.15, "after_usd": -11.21}
+}

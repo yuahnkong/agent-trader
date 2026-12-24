@@ -1,0 +1,182 @@
+{
+  "summary": "VRSN, CARG and FTDR lead the 2026-12-22 menu: each has a high in-sector gross profitability rank, all nine F-score tests computable and operating cash flow well above net income. The cleanest fresh report is TTC (fiscal year ended 2026-10-31, known since 12-16), while CLX's data is still fiscal 2025 and should not be relied on. No active lesson names this role and I have no graded calls of my own; the news memory in learning.json stops at 2026-11-25, so any news point carried from it is a month old and marked as such.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "F-score 9 of 9 computable, gp_sector_pct 0.993, gross profitability 1.10. CFO $1,091.1M against net income $825.7M on revenue $1,656.6M. Volatility 0.287 is low for the menu.",
+      "concerns": "Annual data is for fiscal 2025 (ended 2025-12-31), so it is almost a year old. The small asset base ($1,325.9M) flatters gross profit over assets."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 2,
+      "why": "Top of its sector (gp_sector_pct 1.0, gross profitability 1.27), F-score 8 of 9. CFO $295.3M against net income $155.9M, with ROA, gross margin and asset turnover all improved.",
+      "concerns": "Current ratio did not improve. Volatility 0.417 is toward the high end of the menu. Fiscal 2025 data."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 3,
+      "why": "F-score 9 of 9 computable, gp_sector_pct 0.946. CFO $416M against net income $255M on revenue $2,093M.",
+      "concerns": "Volatility 0.422. Fiscal 2025 data. News memory says an 8-K 5.02 (officer or director change) filed 11-12 aged out unread and should be read before any proposal."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 4,
+      "why": "F-score 8 of 9, gross profitability 1.15. CFO $792.1M against net income $601.7M, with ROA, gross margin and asset turnover improved. Volatility 0.314.",
+      "concerns": "The leverage test failed. Its gp_sector_pct of 1.0 is measured against Consumer Staples because of a wholesale-groceries SIC code, so I rank it on absolute quality, not the sector rank."
+    },
+    {
+      "symbol": "TTC",
+      "rank": 5,
+      "why": "Freshest annual report on the menu (year ended 2026-10-31, known since 2026-12-16). F-score 8 of 9, gp_sector_pct 0.914, CFO $716.5M against net income $385.9M, and the lowest volatility on the menu at 0.241.",
+      "concerns": "Current ratio did not improve. Gross profitability 0.470 is well below the names above it."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 6,
+      "why": "F-score 8 of 9, gp_sector_pct 0.939, gross profitability 0.794. Net income $1,059.5M on revenue $4,303.7M, with ROA, gross margin and asset turnover improved.",
+      "concerns": "CFO $1,181.8M exceeds net income by a narrower margin than at the names above. Current ratio did not improve. Fiscal 2025 data."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 7,
+      "why": "F-score 9 of 9 computable on a recent year (ended 2026-09-26, known since 2026-11-03). CFO $145.1B against net income $132.2B. Volatility 0.254.",
+      "concerns": "gp_sector_pct 0.892 is lower than the leaders, and the cash flow cushion over net income is modest."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 8,
+      "why": "F-score 8 of 9, gp_sector_pct 0.944, gross profitability 0.931. CFO $1,978.5M against net income $1,527.7M for the year ended 2026-06-27.",
+      "concerns": "Current ratio did not improve. Volatility 0.415."
+    },
+    {
+      "symbol": "NYT",
+      "rank": 9,
+      "why": "F-score 9 of 9 computable. CFO $584.5M against net income $344.0M on revenue $2,824.9M. Volatility 0.333.",
+      "concerns": "gp_sector_pct 0.875 and gross profitability 0.479 are mid-menu. Fiscal 2025 data."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 10,
+      "why": "F-score 8 of 9, gp_sector_pct 0.957, gross profitability 0.798. CFO $270.2M against net income $108.5M, with ROA and gross margin improved.",
+      "concerns": "Net income is thin on revenue of $1,965.0M. Current ratio did not improve. Fiscal 2025 data, which predates the November CEO handover recorded in news memory."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "ONC",
+      "flag": "The only pre-computed flag on the menu: an amended 10-K/10-Q in the last two years (possible restatement; the input does not say why it was amended). It also failed the dilution and leverage tests.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CLX",
+      "flag": "Stale annual data: fiscal year ended 2025-06-30, known since 2025-08-08. The fiscal 2026 year ended about six months ago and its 10-K is not in this input, so the F-score of 7 describes an old year. Leverage and current ratio tests also failed.",
+      "severity": "high"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Earnings not backed by cash: CFO $113.6M against net income $204.2M, the widest shortfall on the menu. The F-score of 8 hides this because only one test captures it.",
+      "severity": "high"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO $755.4M is slightly below net income $765.2M, so it fails the accruals test. Small gap.",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO $1,633.4M is slightly below net income $1,663.9M, so it fails the accruals test. Small gap.",
+      "severity": "low"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Net income of $1,768M on revenue of $402,067M, ROA fell and the share count rose. CFO of $10,639M is far above net income, which suggests large non-cash charges or working-capital moves the input does not explain.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Very thin earnings: net income $84M on revenue of $31,152M. Shares were diluted and current ratio did not improve.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CALX",
+      "flag": "gp_sector_pct of 1.0 sits on little profit: net income $17.9M on revenue of $1,000.0M. CFO of $135.0M is much larger, and the input does not show what bridges the two.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "KR",
+      "flag": "ROA fell and net income is $1,016M on revenue of $147,642M, against CFO of $7,311M. The input does not explain the gap. Current ratio also did not improve.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "Only 8 of 9 tests were computable: the dilution test has no data and scored 0. The F-score of 7 is therefore incomplete, not a clear failure on dilution.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "Annual data is for the year ended 2025-11-28. A newer fiscal year has likely closed, and last year's 10-K became known on 2026-01-15, so these figures should be replaced soon. Leverage and current ratio tests failed.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "News memory (to 2026-11-25) records a pending all-stock acquisition by EQT, so standalone fundamentals may not drive the price. Current deal status is not in my inputs. Leverage and gross margin tests failed.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CART",
+      "flag": "News memory (to 2026-11-25) records a pending $65 DoorDash acquisition under DOJ review, so this is a deal position, not a quality one; the close here is $56.27. Current status is not in my inputs. The Industrials label also does not fit an online grocery business.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GPOR",
+      "flag": "Failed both the leverage and dilution tests.",
+      "severity": "low"
+    },
+    {
+      "symbol": "ULS",
+      "flag": "ROA did not improve and shares were diluted, though CFO of $600M is well above net income of $325M.",
+      "severity": "low"
+    },
+    {
+      "symbol": "DPZ",
+      "flag": "Sector label is wrong for the business: a restaurant franchisor filed as Consumer Staples through a wholesale-groceries SIC code. Its sector rank is not comparable.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Labelled Industrials but it is a financial-data business, so gp_sector_pct 0.905 compares it with the wrong peers. The leverage test failed.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MCO",
+      "flag": "Labelled Industrials but it is a credit-rating and financial-data business. The leverage test failed, as at MSCI.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Labelled Consumer Discretionary but it is an industrial distributor, so its sector rank is unreliable. CFO of $1,295.9M only just exceeds net income of $1,258.4M, and gross margin did not improve.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSM",
+      "flag": "Labelled Consumer Discretionary but it is an industrial distributor. The F-score of 9 stands, but gp_sector_pct 0.819 compares it with the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Labelled Technology, but its SIC code is electric lighting and wiring equipment, so the sector rank is unreliable.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "BND",
+      "note": "A bond ETF. It has no company fundamentals and can never appear on this stock screen, so being off the menu carries no signal. Nothing in my inputs argues for or against it; judge it on its stored thesis and the Market Analyst's rates view."
+    },
+    {
+      "symbol": "IEF",
+      "note": "A Treasury ETF, off the menu for the same structural reason as BND, so this is not a deterioration. If both are held they overlap as bond exposure and are best reviewed together against the Market Analyst's rates view."
+    }
+  ]
+}

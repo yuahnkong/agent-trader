@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-24",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "VNQ",
+   "side": "buy",
+   "requested_usd": 28.0,
+   "approved": true,
+   "reasons": [],
+   "notional": 28.0,
+   "qty": null,
+   "resized": false,
+   "order_id": "8a38208b-584c-429f-96f8-365d1e05ade4",
+   "client_order_id": "at-20261224True-VNQ-buy",
+   "order_status": "accepted"
+  },
+  {
+   "symbol": "AAPL",
+   "side": "buy",
+   "requested_usd": 35.0,
+   "approved": true,
+   "reasons": [],
+   "notional": 35.0,
+   "qty": null,
+   "resized": false,
+   "order_id": "58fae897-cf9f-4e12-bdc2-229815ba86bc",
+   "client_order_id": "at-20261224True-AAPL-buy",
+   "order_status": "accepted"
+  },
+  {
+   "symbol": "TTC",
+   "side": "buy",
+   "requested_usd": 28.0,
+   "approved": true,
+   "reasons": [],
+   "notional": 28.0,
+   "qty": null,
+   "resized": false,
+   "order_id": "27753f0e-7709-4115-9dc0-2b336c2a6502",
+   "client_order_id": "at-20261224True-TTC-buy",
+   "order_status": "accepted"
+  }
+ ]
+}
