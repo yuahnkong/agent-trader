@@ -880,5 +880,19 @@
   "agent_invested_pct": 0.7125,
   "shadow_invested_pct": 0.8814,
   "version": "6"
+ },
+ {
+  "date": "2026-12-26",
+  "agent_equity": 618.32,
+  "shadow_value": 608.85,
+  "spy_value": 579.45,
+  "agent_return": 0.03053,
+  "shadow_return": 0.01474,
+  "spy_return": -0.03425,
+  "agent_invested_return": 0.041822,
+  "shadow_invested_return": 0.018849,
+  "agent_invested_pct": 0.7125,
+  "shadow_invested_pct": 0.8814,
+  "version": "6"
  }
 ]
