@@ -1,0 +1,368 @@
+{
+ "window_hours": 72,
+ "headlines": [
+  {
+   "id": 151355311,
+   "created_at": "2026-12-25T21:31:21Z",
+   "headline": "The Beanie Factory Expands Retail Presence to Over 1,200 Walmart Stores",
+   "summary": "The Beanie Factory, a veteran-owned manufacturer based in Ohio, has announced that its knit beanies are now available in more than 1,200 Walmart locations nationwide.",
+   "symbols": [
+    "WMT"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://news.marketersmedia.com/the-beanie-factory-brings-cleveland-knit-winter-hats-to-more-than-1200-walmart-stores-nationwide/89214312"
+  },
+  {
+   "id": 151225288,
+   "created_at": "2026-12-25T14:31:55Z",
+   "headline": "Moody's Ratings Affirms Freedom Bank's Deposit Ratings",
+   "summary": "Moody's Ratings has affirmed the deposit ratings of Freedom Bank, a subsidiary of Freedom Holding Corp., maintaining a stable outlook.",
+   "symbols": [
+    "MCO"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/25/3427405/0/en/moody-s-affirms-freedom-holding-corp-bank-s-rating.html"
+  },
+  {
+   "id": 150903204,
+   "created_at": "2026-12-24T14:31:55Z",
+   "headline": "DD.NYC\u00ae Designs New Corporate Website for Match Group",
+   "summary": "Match Group, the parent company of platforms including Tinder and Hinge, has launched a new corporate website designed by creative agency DD.NYC\u00ae.",
+   "symbols": [
+    "MTCH"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.prnewswire.com/news-releases/business-technology-latest-news/business-technology-latest-news-list/"
+  },
+  {
+   "id": 150871769,
+   "created_at": "2026-12-24T12:31:51Z",
+   "headline": "Incyte Japan Announces Approval of Niktimvo (axatilimab) for the Treatment of Chronic Graft-Versus-Host Disease",
+   "summary": "Incyte Japan has received regulatory approval for Niktimvo (axatilimab) to treat patients with chronic graft-versus-host disease (GVHD) in Japan.",
+   "symbols": [
+    "INCY"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical"
+  },
+  {
+   "id": 150640040,
+   "created_at": "2026-12-23T21:31:44Z",
+   "headline": "Omnicom's Adobe Practice Releases Report on AI and Operating Models in Insurance",
+   "summary": "Omnicom's Adobe Practice published a new article examining the limitations of AI in insurance marketing and the necessity of redesigning operating models.",
+   "symbols": [
+    "ADBE"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.einpresswire.com/article/964618346/omnicom-adobe-practice-examines-the-time-tax-slowing-insurance-marketers-down"
+  },
+  {
+   "id": 150479520,
+   "created_at": "2026-12-23T19:02:02Z",
+   "headline": "CVS Health Reports Significant Operational Efficiency Gains from AI Integration",
+   "summary": "CVS Health announced that its AI and automation initiatives now support 85% of prescriptions and have saved over 1 million pharmacist hours annually, while also accelerating Aetna claims processing.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/"
+  },
+  {
+   "id": 150299816,
+   "created_at": "2026-12-23T16:01:36Z",
+   "headline": "CVS Health Issues Public Health Update on Respiratory Virus Season",
+   "summary": "CVS Health released a public health advisory on December 23, 2026, regarding rising COVID-19 and seasonal flu activity, encouraging vaccination and preventive measures.",
+   "symbols": [
+    "CVS"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-covid-19-and-flu-are-spreading.-heres-how-to-protect-yours-1563993"
+  },
+  {
+   "id": 150218303,
+   "created_at": "2026-12-23T14:32:25Z",
+   "headline": "Citi Maintains Buy Rating on Cheniere Energy, Adjusts Price Target",
+   "summary": "Citi has reaffirmed its Buy rating on Cheniere Energy while revising its price target for the company's stock.",
+   "symbols": [
+    "LNG"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/stock/LNG-US?chain_id=Name1K9-3FXPhg.1lin3cg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FPBF-US%22%7D"
+  },
+  {
+   "id": 150218300,
+   "created_at": "2026-12-23T14:32:22Z",
+   "headline": "Instacart Confirms Abandonment of Price Sensitivity Patent Application",
+   "summary": "Maplebear Inc. (Instacart) has confirmed it abandoned a 2024 patent application related to tracking user price sensitivity for product recommendations.",
+   "symbols": [
+    "CART"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/news/post/1008417676/retailers-are-patenting-tech-that-could-use-your-data-to"
+  },
+  {
+   "id": 150218299,
+   "created_at": "2026-12-23T14:32:21Z",
+   "headline": "Kroger Receives Patent for Location-Tracking Shopping Cart Technology",
+   "summary": "The U.S. Patent and Trademark Office approved a patent for Kroger Co. involving shopping carts equipped with devices to track customer movement and measure the effectiveness of in-store advertisements.",
+   "symbols": [
+    "KR"
+   ],
+   "source": "fiscal.ai",
+   "url": "https://www.moomoo.com/hant/news/post/1008417676/retailers-are-patenting-tech-that-could-use-your-data-to"
+  }
+ ],
+ "events": {
+  "AAPL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 33
+  },
+  "ADBE": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-11",
+   "days_to_earnings": 75
+  },
+  "ADSK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 61
+  },
+  "AYI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 12
+  },
+  "BBY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-02",
+   "days_to_earnings": 66
+  },
+  "BJRI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 60
+  },
+  "CALX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 32
+  },
+  "CARG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 54
+  },
+  "CART": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 47
+  },
+  "CLX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 38
+  },
+  "CVS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 45
+  },
+  "DBX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 54
+  },
+  "DECK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-28",
+   "days_to_earnings": 33
+  },
+  "DORM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-24",
+   "days_to_earnings": 60
+  },
+  "DPZ": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-22",
+   "days_to_earnings": 58
+  },
+  "EXEL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-11",
+   "days_to_earnings": 16
+  },
+  "EXLS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 59
+  },
+  "FAST": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-19",
+   "days_to_earnings": 24
+  },
+  "FTDR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 61
+  },
+  "GLD": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 39
+  },
+  "GPOR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 59
+  },
+  "GRDN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-12",
+   "days_to_earnings": 17
+  },
+  "GRMN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 53
+  },
+  "HWM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-11",
+   "days_to_earnings": 47
+  },
+  "IDXX": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-01",
+   "days_to_earnings": 37
+  },
+  "INCY": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-09",
+   "days_to_earnings": 45
+  },
+  "KR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 68
+  },
+  "LNG": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 61
+  },
+  "LOGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 31
+  },
+  "LRN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-26",
+   "days_to_earnings": 31
+  },
+  "MCO": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-17",
+   "days_to_earnings": 53
+  },
+  "MLI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 38
+  },
+  "MSCI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 32
+  },
+  "MSM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-06",
+   "days_to_earnings": 11
+  },
+  "MTCH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-02",
+   "days_to_earnings": 38
+  },
+  "NYT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-03",
+   "days_to_earnings": 39
+  },
+  "ONC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-25",
+   "days_to_earnings": 61
+  },
+  "RL": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 40
+  },
+  "RRC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-20",
+   "days_to_earnings": 25
+  },
+  "SAM": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-23",
+   "days_to_earnings": 59
+  },
+  "SBH": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-08",
+   "days_to_earnings": 44
+  },
+  "TPR": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 40
+  },
+  "TTC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-04",
+   "days_to_earnings": 68
+  },
+  "TTEK": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-27",
+   "days_to_earnings": 32
+  },
+  "UGI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 40
+  },
+  "ULS": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 54
+  },
+  "UNFI": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-03-09",
+   "days_to_earnings": 73
+  },
+  "VRSN": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-04",
+   "days_to_earnings": 40
+  },
+  "WDFC": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-01-07",
+   "days_to_earnings": 12
+  },
+  "WMT": {
+   "filings_7d": [],
+   "next_earnings_estimate": "2027-02-18",
+   "days_to_earnings": 54
+  }
+ },
+ "note": "next_earnings_estimate is last year's results date + 364 days, not a confirmed date. 8-K items: 2.02 results, 5.02 officer changes, 1.01 material agreements, 4.01 auditor change, 4.02 non-reliance on prior financials."
+}
