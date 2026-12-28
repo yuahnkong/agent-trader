@@ -1,0 +1,42 @@
+{
+  "summary": "All three trades fit the limits: no position nears the 15% cap, no wash sale is triggered by the buys, and cash falls from 28.7% to about 19.5% of equity ($121). The main effect is more market risk: the estimated loss in a 10% market drop rises from $11.51 to $18.62 (1.9% to 3.0% of equity), about $6.13 of it from VOO, and the real figure is probably a little higher because the negative betas of KR and LNG are artifacts.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "Removes the third-largest holding (KR, 5.9% of equity). The Consumer Staples bucket goes from 5.9% to 0%. If only this sale filled, cash would be about 34.5% of equity ($214). The two buys do not need its proceeds: $93 of buys against $177.79 cash would leave about 13.7% cash without the sale.",
+      "overlap": "Reduces nothing else, since KR is the only holding in its bucket. DPZ's Consumer Staples label is an SIC artifact (bucket: Consumer Discretionary), so it does not replace the lost Staples exposure. If P2 fills, VOO brings back a small indirect amount.",
+      "tax": "FIFO, full sale, so both lots go and both are short-term. The packet carries two prices: market_value implies about $69.66 and the stop block marks $69.17. Lot 1 (10-22, cost $64.88) gains about $1.47 at $69.66 or $1.32 at $69.17. Lot 2 (11-13, cost $70.198) loses about $0.11 or $0.22. Net short-term gain is about $1.36 or $1.10. The long-term dates are 2027-10-23 and 2027-11-14, 299 and 321 days away, so waiting is not a realistic tax reason to hold. The sales listed in recent_realized net to about -$6.65 short-term, which more than covers this gain.",
+      "wash_sale": "risk: lot 2 sells at a small loss unless the fill is $70.20 or higher, which would block a KR rebuy for 30 days, through about 2027-01-27. No current loss is disallowed: it is a full exit and the latest remaining KR lot was bought 45 days ago, outside the 30-day window.",
+      "summary": "Clean exit with a negligible tax cost. It removes a modeled +$1.76 stress offset, but that comes from a -0.483 beta the stored thesis calls an artifact, so little real protection is lost."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "VOO goes from 0% to about 10.0% of equity ($62), under the 15% cap ($93) and the largest single position, ahead of DPZ at 8.4%. The US index ETF share goes from 0% to 10.0%. The stated 14% target (about $87) also fits the cap but leaves only about 1 point of room for drift.",
+      "overlap": "VOO plus the direct AAPL holding is about 15.7% of equity, matching the proposal's 'about 16%', and about 19.7% at the 14% target. The proposal names only AAPL, but from general knowledge (not in the inputs) VOO also holds DPZ, VRSN, MSCI, IDXX and INCY, each at a very small weight. The larger look-through effect is Technology, already the biggest bucket at 12.5%: VOO's own technology weight (not in the inputs) would raise it by a few points. By bucket it stays 12.5%.",
+      "tax": "Buy, so no realized gain. The new lot turns long-term on about 2027-12-29.",
+      "wash_sale": "none: the last VOO and VTI loss sales were on 2026-11-20, 38 days ago, and VOO is not in buy_blocked.",
+      "summary": "Within limits, but this is the trade that changes the portfolio's risk: 10% of equity would carry about a third of the modeled loss after the trades ($6.13 of $18.62)."
+    },
+    {
+      "proposal_id": "P3",
+      "concentration": "LNG goes from 0% to about 5.0% of equity ($31), under the 15% cap and its $75.49 buy cap. The Energy bucket goes from 0% to 5.0%, all in one name.",
+      "overlap": "No direct overlap: no Energy name is held. If P2 fills, VOO adds a small indirect Energy weight. The new bucket roughly replaces the Staples weight sold in P1 (5.9%), swapping a defensive sector for a commodity-linked one.",
+      "tax": "Buy, so no realized gain. The new lot turns long-term on about 2027-12-29.",
+      "wash_sale": "none: LNG is not in buy_blocked and has no sale in recent_realized.",
+      "summary": "Adds a new sector at a moderate size. The stress model credits it with a $0.78 gain in a market drop from a -0.251 beta. That should not be counted as a hedge: its 252-day volatility is 0.323, slightly above KR's 0.303."
+    }
+  ],
+  "stress_10pct_drop": {"before_usd": -11.51, "after_usd": -18.62},
+  "stress_detail": {
+    "arithmetic": "-11.51 (current) - 1.76 (KR sold: $36.34 at +4.83 per $100) - 6.13 (VOO: $62 at -9.89 per $100) + 0.78 (LNG: $31 at +2.51 per $100) = -18.62",
+    "without_negative_beta_credit": "Giving KR and LNG no credit, the loss goes from about $13.27 to about $19.40 (2.1% to 3.1% of equity).",
+    "kill_switch": "A $18.62 loss from today's $620.01 would put equity near $601.39, about 5.5% below the $636.18 peak, against a 15% trip level.",
+    "limit": "The figures use 252-day betas, so they do not capture single-stock gaps (INCY, FTDR, TTEK) or correlations rising in a selloff."
+  },
+  "portfolio_after": {
+    "asset_mix_pct_of_equity": {"stocks": 58.5, "equity_etfs_incl_vnq": 14.6, "bond_etfs": 7.4, "crypto": 0.0, "cash": 19.5},
+    "buckets_pct_of_equity": {"Technology": 12.5, "Industrials": 12.2, "US index ETFs": 10.0, "Communication": 9.6, "Consumer Discretionary": 8.4, "Bonds": 7.4, "Health Care": 6.5, "Energy": 5.0, "Real Estate": 4.6, "Financials": 4.3, "Consumer Staples": 0.0},
+    "standing_note": "The rate-sensitive group (IEF, BND, VNQ) is unchanged at about 11.9% of equity, right at its stored ceiling of about 12%. IEF and BND are both NEAR their stops and exit together (7.4% of equity). No crypto is held or proposed. Three trades use three of the five allowed today."
+  },
+  "lessons_note": "No active lesson names the Implicator and graded_calls holds no Implicator calls. L3 (use bucket, state overlaps) shaped the KR/DPZ and VOO/AAPL checks. L9 was checked: VOO's stop is on its own price and no other holding shares it."
+}

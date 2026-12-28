@@ -1,0 +1,39 @@
+{
+  "summary": "Sell KR (the sale owed since 12-24), start a VOO position at about 10% of equity and add LNG at about 5%, which leaves cash near 19-20% and the account about 80% invested. No stored clause or stop has tripped: TTEK's XLI test is unmet (XLI 21d +5.33% vs SPY +3.32%), the IEF/BND duration clause needs a negative SPY 5-day return and it is +3.27% (both are NEAR their stops, not through them), VNQ's TLT clause is unmet (TLT 2.12% under its 200-day vs 4%), and DPZ at 8.43% is inside its band. INCY stays held because no input states a TRuE-HS failure and its $114.94 mark is only about 1.1% under the 12-22 menu close; the readout is still unverified. The IEF/BND sleeve stays because cash is well above the 10% buffer.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "KR",
+      "side": "sell",
+      "notional_usd": null,
+      "fraction": 1.0,
+      "thesis": "This is the sale the stored thesis says I owe (L8), and I have no company-specific reason to expect KR to beat SPY from here. The fundamentals-analyst flags it: net income of $1.0B on $147.6B of revenue, roa_improved and current_ratio_improved both failing, and an F-score of 7, the screen's minimum. The market-analyst has Consumer Staples on the avoid list and as the weakest sector over 21 days (XLP -2.14% vs SPY +3.32%). The best case for keeping it is the 12-03 report recorded in the stored thesis (beat, raised full-year adjusted EPS outlook, $2B buyback). That news is over three weeks old. No stored invalidation clause has tripped, so this is a judgment sale, not a forced one. I considered a partial sale, but half of a 5.9% position with no positive case would just be a smaller version of the same problem. Tax: both lots are short-term until late 2027, so waiting gains nothing soon. The position shows a small net gain, but the 11-13 lot (cost $70.198) is slightly under water at the $69.17 mark, so a rebuy may be blocked for 30 days. The sale leaves no Consumer Staples bucket holding and does not depend on P2 or P3.",
+      "invalidation": "The sale was wrong if KR beats SPY over the 20 sessions after the sale.",
+      "stop_price": null,
+      "sources": ["fundamentals-analyst", "market-analyst"]
+    },
+    {
+      "id": "P2",
+      "symbol": "VOO",
+      "side": "buy",
+      "notional_usd": 62.0,
+      "fraction": null,
+      "thesis": "The market-analyst calls broad US core the most attractive sleeve and is risk-on at 0.5 confidence, with a broad rally (all 11 sectors up over 5 days, RSP 4.15% above its 200-day) confirmed by HYG and falling volatility futures. The account holds no index ETF, has 28.7% cash and a low-beta book, so it is under-exposed if the recovery continues. The analyst advises adding in steps because SPY is only 1.01% above its 200-day. The target is therefore about 14% of equity: about 10% now, and the rest only at a run where SPY is at least 2% above its 200-day. The stop is VOO's own price, not SPY's 200-day line, which sits within one ordinary day's move and would breach L4's rule against stops within daily noise. The consequence is deliberate: VOO could stay held for a time after the regime filter turns off. Overlap (L3): VOO contains AAPL, so with the direct AAPL holding, US large-cap exposure is about 16% of equity. No other holding shares this stop (L9). The news-analyst sees no index or macro headline, but the 12-09 FOMC outcome is not in the inputs. ETF, so no earnings date. The 11-20 loss sale is outside the 30-day wash-sale window and VOO is not in buy_blocked.",
+      "invalidation": "VOO closes at or below $640.00 (about 6% under the $680.68 close of 12-24, to be restated from the actual fill at the next run).",
+      "stop_price": 640.0,
+      "sources": ["market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P3",
+      "symbol": "LNG",
+      "side": "buy",
+      "notional_usd": 31.0,
+      "fraction": null,
+      "thesis": "Cheniere gives the account its first Energy holding, a sector the market-analyst favors (XLE 5d +6.48%, 4.12% above its 200-day). It is the cleanest of the three Energy names on the menu: F-score 8 of 9 with leverage, dilution and gross margin tests all passing, CFO $5,539M vs net income $5,330M, and volatility of 0.323. The fundamentals-analyst flags the other two (RRC for a pending takeover, GPOR for leverage and dilution) and raises no flag on LNG, but does not put it in the top ten either. Weak points: gross profitability of 0.268 is only at the 0.805 sector percentile, cash flow barely exceeds net income, current_ratio_improved fails, and the figures are FY2025. Energy's 21-day lead over SPY is negligible (+3.38% vs +3.32%), so the tilt rests on the last week and the 200-day trend. LNG is a gas exporter, so it may not follow XLE closely, and its own recent trend is not in the notes. Its -0.25 beta is a statistical artifact, not a hedge. Events: the news-analyst finds no filing in the last 7 days and next earnings 2027-02-25 (file estimate), outside the window; the 11-17 8-K 1.01/2.03 was never identified and filings from about 11-26 to 12-20 are unread. Target about 5% of equity, reached with this buy. Own stop (L9).",
+      "invalidation": "LNG closes at or below $284.00 (about 10% under the $315.28 menu close of 12-22, to be restated from the actual fill at the next run), or XLE closes below its 200-day average, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops LNG from the menu.",
+      "stop_price": 284.0,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}
