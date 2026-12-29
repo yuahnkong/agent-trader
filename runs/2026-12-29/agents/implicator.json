@@ -1,0 +1,25 @@
+{
+  "summary": "Both buys fit every limit: invested goes from 75.4% to about 84.0% and cash from 24.6% to about 16.0% ($98.90), with no sales, no tax due and no wash sale. The main concern is MTCH: it adds to a sector already held (Communication 9.6% to about 13.6%, or Technology 12.3% to about 16.4% by its screen label) and causes all of the added stress loss, while the total stress figure looks milder than it should because LNG's negative beta is counted as a gain.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "$28 is about 4.5% of equity, against the 15% cap and a $75.15 buy cap. Energy goes from 0% to about 4.5%. With P2, single stocks go from about 53.4% to 62.0% of equity; equity ETFs (VOO, VNQ) stay at 14.6%, bonds at 7.4% and crypto at 0%, so all the new money goes into single-name risk.",
+      "overlap": "No Energy bucket or Energy holding exists in the exposure packet, so the new-sector claim holds (checked as L3 asks). VOO's constituents are not in the inputs, so any indirect Energy exposure through it is not measured. The stop is LNG's own; no holding shares its price stop or its XLE clause. LNG's estimated earnings date (2027-02-25) is the same as FTDR's.",
+      "tax": "Buy, so nothing is realized. The new lot would be short-term until about 2027-12-30. A fall from the $314.16 close to the $283 stop would lose about $2.78 (0.45% of equity).",
+      "wash_sale": "none: LNG is not in recent_realized or buy_blocked. A partial loss sale within 30 days of this buy (through about 2027-01-28) would raise wash-sale risk.",
+      "summary": "Adds a sector the account does not own at a modest size. Its -0.249 beta gives a +$0.70 stress credit that should not be relied on as a hedge; volatility is 0.323."
+    },
+    {
+      "proposal_id": "P2",
+      "concentration": "$25 is about 4.0% of equity, against the 15% cap and a $69.29 buy cap. The packet gives MTCH no bucket because it is not held. Counted as Communication, that bucket goes from 9.6% to about 13.6% and becomes the largest sector bucket, ahead of Technology (12.3%) and Industrials (12.2%). Counted by its Technology screen label, Technology goes from 12.3% to about 16.4%.",
+      "overlap": "Adds to a sector already held under either label: CARG and NYT in Communication, or AAPL and VRSN in Technology. The Proposer discloses the Communication overlap, as L3 asks, but not the Technology figure. CARG and MTCH are both online consumer marketplaces, so they are closer to each other than to NYT. Estimated earnings on 2027-02-02 fall in the same week as IDXX (02-01), NYT (02-03) and VRSN (02-04); at current weights those four would be about 19.4% of equity.",
+      "tax": "Buy, so nothing is realized. MTCH was sold on 2026-12-07 for a $0.72 short-term gain, which stays taxable; the rebuy starts a new holding period, short-term until about 2027-12-30. A fall from the $43.28 close to the $39 stop would lose about $2.47 (0.40% of equity).",
+      "wash_sale": "none: the 2026-12-07 sale was at a gain and MTCH is not in buy_blocked, so buying back after 22 days is not a wash sale. A partial loss sale within 30 days of this buy (through about 2027-01-28) would raise wash-sale risk.",
+      "summary": "Within limits, but the weaker of the two for the portfolio: it stacks a held sector, its 0.765 beta would be the highest of the held single stocks, and it adds about $1.91 of stress loss for $25."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -19.36,
+    "after_usd": -20.58
+  }
+}

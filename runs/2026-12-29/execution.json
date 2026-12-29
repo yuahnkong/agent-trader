@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "LNG",
+   "side": "buy",
+   "requested_usd": 28.0,
+   "approved": true,
+   "reasons": [],
+   "notional": 28.0,
+   "qty": null,
+   "resized": false,
+   "order_id": "61bd31b6-4365-469a-8c69-8fc939d8fcc0",
+   "client_order_id": "at-20261229True-LNG-buy",
+   "order_status": "pending_new"
+  }
+ ]
+}

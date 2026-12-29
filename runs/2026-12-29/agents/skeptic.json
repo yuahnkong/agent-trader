@@ -1,0 +1,33 @@
+{
+  "summary": "P2 (MTCH) is the weaker proposal: it re-buys a name the account sold three weeks ago without knowing why it was sold, and it needs a sector relabel to claim a favored tilt. P1 (LNG) rests on a one-week sector lead and an unread debt filing. The figures I checked for both match the inputs, so neither objection is fatal. My own record is 2 right and 19 wrong at 20 sessions (0.095), against 25 right and 3 wrong for the Proposer, so my one direction call deserves little weight. L7 check: from today's packet I found no price stop or measurable sector/macro clause met on any holding, so I agree that no sale is owed. INCY's TRuE-HS result and TTC's December guidance are still unknown, not cleared. L6 housekeeping: VOO's stop text still cites the $680.68 close; $640 is about 5.5% under the $677.30 fill.",
+  "challenges": [
+    {
+      "proposal_id": "P2",
+      "case_against": "The account has already owned and sold MTCH this month, and nobody in this run knows why. recent_realized shows it closed on 2026-12-07 for +$0.72. It was not among the names marked held in the 11-25 news memory, so it was apparently held for under two weeks. The Proposer admits the reason is missing and passes the check to the Portfolio Manager. Its case (F-score 8, CFO $1,080M against net income $613M) uses FY2025 data known since 2026-02-26, so the same facts were available when MTCH was sold. The thesis names nothing about MTCH that has changed since. The one newer argument is the Communication tilt, and it is borrowed: the screen labels MTCH Technology, which the Market Analyst does not favor (XLK -0.40% over 5 days, 3.49% below its 200-day). XLC's +11.39% over 21 days is the sector's return, and MTCH's own trend is not in the inputs, so we cannot tell whether it took part. The Fundamentals Analyst did not rank it either: every ranked name is already held or wash-sale blocked, so this buy goes below that list to use cash. In its favor, no earnings are due for 35 days, no analyst flagged it, and the thesis discloses most of these gaps.",
+      "severity": "serious",
+      "about": "data",
+      "what_would_change_my_mind": "The 12-07 decision record showing a reason that no longer applies (for example a regime or sector clause that has since reversed), plus MTCH's own 21-day return showing it took part in the Communication rally."
+    },
+    {
+      "proposal_id": "P2",
+      "case_against": "If MTCH is counted as Communication, as the thesis asks, that bucket goes from 9.57% to about 13.6% of equity (CARG, NYT and MTCH), making it the largest sector bucket in the book. If it is counted as Technology, that bucket goes from 12.31% to about 16.4%, and the tilt argument disappears. The thesis mentions the overlap but gives neither figure. At a beta of 0.765, $25 adds about $1.91 to the $19.36 loss in the 10% market-drop stress, roughly 10% more, while SPY is only 0.73% above its 200-day. This objection is weak on its own: $25 is well under the $69.29 cap, and the three businesses differ.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "A stated ceiling for the Communication bucket that includes MTCH, or a smaller first ticket."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "The quality case leans on LNG's leverage_not_up pass, but that test is FY2025 data, and an 8-K 1.01/2.03 filed 2026-11-17 was never read. By the News Analyst's own inference it was a financing. Item 2.03 reports a new debt obligation, so the unread filing bears directly on the test being cited. The rest of the quality case is thin: CFO is only about 4% above net income and gp_sector_pct is 0.805. The comparison with GPOR is also selective. The thesis cites GPOR's two failed tests but omits that GPOR ranks higher on gross profitability (0.927) and has CFO of $803M against net income of $428M, about 1.9 times. The Fundamentals Analyst did not rank LNG. In its favor, the thesis discloses the unread filing and the thin CFO margin, and a financing for a FERC-approved expansion would not be bad news in itself.",
+      "severity": "serious",
+      "about": "data",
+      "what_would_change_my_mind": "The amount and purpose of the 11-17 obligation, or a 2026 quarterly balance sheet showing that leverage has not risen materially."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "LNG could lag the market from here. The Energy tilt rests on one strong week: XLE is +4.44% over 5 days, but its 21-day return (+2.98%) trails SPY (+3.39%), and its 63-day return (+0.99%) trails equal-weight RSP (+4.20%). Buying after the best week of any sector risks paying for a bounce. The link from XLE to LNG is also assumed: the screen's SIC label for LNG is Natural Gas Distribution, and its own trend is not in the inputs. If the risk-on stance is right, a stock with a 252-day beta of -0.249 has not been one that rises with the market; if the stance is wrong, the thesis itself says not to count on that beta as a hedge. The case against is weak because it relies on the sector's record and an unstable beta, not on any evidence about LNG's own price. XLE is also 4.43% above its 200-day and ahead of SPY over 63 days (-3.22%).",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "XLE's 21-day return moving above SPY's, or LNG's own 21-day and 63-day returns showing that it is leading rather than following a one-week bounce."
+    }
+  ]
+}

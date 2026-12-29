@@ -1,0 +1,28 @@
+{
+  "summary": "Two step-sized stock buys, LNG $28 and MTCH $25, both in sectors the Market Analyst favors, would take the account from 75.4% to about 84.0% invested and leave about $98.90 cash (16.0%); the rest is kept for the second VOO step, which is not due because SPY is only 0.73% above its 200-day against the 2% VOO's thesis requires (VTI would be the same bet). No sale is owed: no stop has tripped. FTDR (2.6% above its stop), IEF (1.9%) and BND (2.9%) are NEAR and I hold all three. IEF/BND's clause needs a negative SPY 5-day return and it is +1.54%, and cash is far above the 10% buffer, so the sleeve does not need to fund anything. TTEK's clause is unmet (XLI 21d +4.46% vs SPY +3.39%); VNQ's are unmet (TLT 2.09% below its 200-day against a 4% limit; VNQ 4.86% above its own). INCY has no headline or filing today, so its TRuE-HS result is still unknown and its $110 stop is untripped at $114.06.",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "LNG",
+      "side": "buy",
+      "notional_usd": 28.0,
+      "fraction": null,
+      "thesis": "Cheniere Energy, held for quality in a sector the account does not own. Fundamentals (inputs/fundamentals.json, FY2025; the Fundamentals Analyst neither ranked nor flagged it): F-score 8 of 9, failing only current_ratio_improved, net income $5,330M, CFO $5,539M, 252-day volatility 0.323. The Market Analyst favors Energy: XLE is +4.44% over 5 days, the best sector, and 4.43% above its 200-day. LNG is preferred to the other Energy names on the menu: RRC has an EQT all-stock acquisition last seen pending, and GPOR fails both leverage_not_up and no_dilution. Weak points: XLE's 21-day return (+2.98%) still trails SPY's (+3.39%), so the lead is one week old; CFO is only about 4% above net income; gp_sector_pct of 0.805 is near the bottom of the menu; and an 8-K 1.01/2.03 filed 2026-11-17 was never read (the News Analyst inferred a financing), so debt may have risen since the FY2025 leverage test. The 252-day beta of -0.25 is not treated as a hedge. LNG's own price trend is not in the inputs. The News Analyst shows no headline or filing in the window; next earnings 2027-02-25 (file estimate). Overlap (L3): no Energy is held. Target about 4.5% of equity, reached with this buy; no adds. Own stop (L9).",
+      "invalidation": "LNG closes at or below $283.00 (about 9.9% under the $314.16 close of 2026-12-28; restate from the actual fill at the next run), or XLE closes below its 200-day average, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops LNG from the menu.",
+      "stop_price": 283.0,
+      "sources": ["market-analyst", "news-analyst"]
+    },
+    {
+      "id": "P2",
+      "symbol": "MTCH",
+      "side": "buy",
+      "notional_usd": 25.0,
+      "fraction": null,
+      "thesis": "Match Group, held for cash-backed quality. Fundamentals (inputs/fundamentals.json, FY2025; the Fundamentals Analyst neither ranked nor flagged it): F-score 8 of 9, failing only current_ratio_improved, CFO $1,080M against net income $613M, no added leverage or dilution, gp_sector_pct 0.887, 252-day volatility 0.350. Its screen label is Technology, but online dating is closer to Communication, the Market Analyst's first favored sector (XLC +11.39% over 21 days and 5.78% above its 200-day). Overlap (L3): counted that way it joins CARG and NYT in Communication, a label overlap across three different businesses, and it is sized below its cap for that. Preferred to CALX, whose net income is only $17.9M, and to adding to CARG or NYT, whose theses say no adds or give no reason for one. Weak points: MTCH was sold on 2026-12-07 at a small gain and the reason for that sale is not in the Proposer's inputs, so the Portfolio Manager should check that it no longer applies; MTCH's own price trend is not in the inputs either; its beta of about 0.77 would be the highest among the held single stocks. The News Analyst shows no headline or filing in the window; next earnings 2027-02-02 (file estimate), outside the 5-day window. The earlier sale was at a gain and MTCH is not in buy_blocked. Target about 4% of equity, reached with this buy; no adds. Own stop (L9).",
+      "invalidation": "MTCH closes at or below $39.00 (about 9.9% under the $43.28 close of 2026-12-28; restate from the actual fill at the next run), or XLC closes below its 200-day average, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops MTCH from the menu.",
+      "stop_price": 39.0,
+      "sources": ["market-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": []
+}
