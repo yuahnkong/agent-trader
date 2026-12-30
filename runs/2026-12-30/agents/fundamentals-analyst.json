@@ -1,0 +1,170 @@
+{
+  "summary": "VRSN, FTDR and AAPL lead: each passes all nine F-score tests with none missing, and operating cash flow exceeds net income. TTC and TPR add newer fiscal-year numbers. Every candidate's `flags` list is empty, but CLX's fiscal year is about 18 months old, DORM's cash flow falls well short of its earnings, and most of the menu still rests on fiscal 2025 10-Ks that should be replaced from late January. No lesson names this role and it has no graded calls. The news memory I cite stops at 2026-11-25, so those items need rechecking.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "F-score 9 of 9, all computable. gp_sector_pct 0.993 with gross profitability 1.10. CFO $1,091.1M against net income $825.7M on revenue of $1,656.6M. Low volatility for this menu (0.287).",
+      "concerns": "Fiscal year ended 2025-12-31, so the numbers are a year old. Next earnings about 2027-02-04 (file estimate, from memory)."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 2,
+      "why": "F-score 9 of 9, all computable. gp_sector_pct 0.945. CFO $416M against net income $255M on revenue of $2,093M.",
+      "concerns": "An 8-K 5.02 (officer or director change) filed 2026-11-12 was never read, per news memory; read it before any proposal. Fiscal year ended 2025-12-31. Volatility 0.422, near the 0.458 cutoff. The Industrials label is a SIC artifact for a home-warranty business."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 3,
+      "why": "F-score 9 of 9, all computable, on a recent fiscal year (ended 2026-09-26, known 2026-11-03). CFO $145.1B against net income $132.2B. Volatility 0.254, among the lowest on the menu.",
+      "concerns": "gp_sector_pct 0.891 is lower than VRSN's or CARG's within Technology. Next earnings about 2027-01-28 (from memory)."
+    },
+    {
+      "symbol": "TTC",
+      "rank": 4,
+      "why": "Newest filing on the menu (fiscal year ended 2026-10-31, known 2026-12-16). F-score 8 of 9. gp_sector_pct 0.913. CFO $716.5M against net income $385.9M. Lowest volatility on the menu (0.240).",
+      "concerns": "Failed current_ratio_improved. Not covered in the news memory, so its event dates are unverified here."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 5,
+      "why": "F-score 8 of 9 on a fiscal year ended 2026-06-27. gp_sector_pct 0.944. CFO $1,978.5M against net income $1,527.7M.",
+      "concerns": "Failed current_ratio_improved. Volatility 0.418 is toward the top of the allowed range."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 6,
+      "why": "Top of its sector (gp_sector_pct 1.0, gross profitability 1.27, the highest on the menu). F-score 8 of 9. CFO $295.3M against net income $155.9M.",
+      "concerns": "Failed current_ratio_improved. Fiscal year ended 2025-12-31. Volatility 0.419."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 7,
+      "why": "Gross profitability 1.15 is among the highest on the menu in absolute terms. F-score 8 of 9. CFO $792.1M against net income $601.7M.",
+      "concerns": "Failed leverage_not_up. The gp_sector_pct of 1.0 is measured against Consumer Staples because of a wholesale-groceries SIC code, so rely on the absolute figure and not the rank. Fiscal year ended 2025-12-28."
+    },
+    {
+      "symbol": "NYT",
+      "rank": 8,
+      "why": "F-score 9 of 9, all computable. CFO $584.5M against net income $344.0M on revenue of $2,824.9M.",
+      "concerns": "gp_sector_pct 0.875 is the lowest of the top eight. Fiscal year ended 2025-12-31."
+    },
+    {
+      "symbol": "MSM",
+      "rank": 9,
+      "why": "F-score 9 of 9, all computable, on a fiscal year ended 2026-08-29. CFO $306.5M against net income $222.6M.",
+      "concerns": "gp_sector_pct 0.820 is close to the screen's floor, and the Consumer Discretionary label is a SIC artifact for an industrial distributor. News memory puts earnings about 2027-01-06, which is imminent. Same business type as FAST."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 10,
+      "why": "F-score 8 of 9. gp_sector_pct 0.958. CFO $270.2M against net income $108.5M.",
+      "concerns": "Failed current_ratio_improved. Fiscal year ended 2025-12-27. News memory records a founder-CEO handover effective 2026-11-23, so the reported year predates current management."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "CLX",
+      "flag": "fy_end is 2025-06-30 (known since 2025-08-08), about 18 months old. A fiscal 2026 10-K would normally have been filed around August 2026 and is not reflected here, so its F-score of 7 and gp_sector_pct of 0.803 describe an outdated year. The input doesn't say whether this is a data gap or a filing problem. Don't propose it on these numbers.",
+      "severity": "high"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO of $113.6M is well below net income of $204.2M, and it fails cfo_exceeds_net_income. This is the widest such shortfall on the menu relative to the size of its earnings.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CART",
+      "flag": "News memory says DoorDash agreed to buy it at $65, with a DOJ review open as of 2026-11-25. The close is $56.35, below that price. If the deal is still pending, returns depend on it closing and not on these fundamentals. Current deal status is unverified.",
+      "severity": "high"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "News memory says an all-stock acquisition by EQT was pending as of 2026-11-25. If so, the shares should follow the deal terms and EQT's price more than RRC's own F-score of 7. Current status is unverified.",
+      "severity": "high"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "fy_end is 2025-11-28, so a newer fiscal year has already ended. News memory estimated its results for about 2026-12-09, and the next 10-K should replace these figures soon. It also fails leverage_not_up and current_ratio_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "KR",
+      "flag": "Net income of $1,016M is thin against revenue of $147.6B and CFO of $7,311M, and roa_improved failed. The gap means large non-cash or one-time charges are possible, but the input doesn't identify them.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Net income of $1,768M on revenue of $402.1B, with CFO of $10,639M. It fails roa_improved and no_dilution. The Consumer Staples drug-store label also misses its insurance business, so its sector rank is unreliable.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Net income of $84M on revenue of $31.2B leaves almost no margin for error, and it fails no_dilution and current_ratio_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CALX",
+      "flag": "Net income of $17.9M on revenue of $1,000.0M and CFO of $135.0M. The F-score of 8 rests on a very small profit.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "fscore_computable is 8: no_dilution had no data and scored 0. Share-count change is unknown, not failed.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GPOR",
+      "flag": "Fails both leverage_not_up and no_dilution.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO of $1,633.4M is slightly below net income of $1,663.9M, so it fails cfo_exceeds_net_income. The shortfall is small.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO of $755.4M is slightly below net income of $765.2M, so it fails cfo_exceeds_net_income. The shortfall is small.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Fails leverage_not_up. It is labelled Industrials by SIC code but is a financial-data business, so its gp_sector_pct of 0.904 compares it with the wrong peers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MCO",
+      "flag": "Same pattern as MSCI: fails leverage_not_up, and it is labelled Industrials although it is a credit-ratings and financial-data business.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Labelled Consumer Discretionary by SIC code, but it is an industrial distributor. Its sector rank of 0.870 is against retailers. CFO of $1,295.9M is only slightly above net income of $1,258.4M.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Labelled Technology by SIC code, but it is mainly a lighting and building-controls manufacturer, so its sector rank is unreliable. News memory puts earnings about 2027-01-07.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "BND",
+      "note": "Bond ETF. It has no company financials, so it can never be on this menu, and its absence is not a quality signal or a reason to sell. News memory records it as sold on 2026-11-16, yet today's file lists it as a holding. It may have been bought back since; the PM should confirm against the portfolio packet."
+    },
+    {
+      "symbol": "IEF",
+      "note": "Treasury ETF, outside the fundamentals screen by design, so its absence says nothing about its merit. News memory records it as sold on 2026-11-13, yet today's file lists it as a holding. Confirm the position and its current thesis."
+    },
+    {
+      "symbol": "VNQ",
+      "note": "Real estate ETF, outside the screen by design, so its absence says nothing about its merit. News memory records it as sold on 2026-11-13, yet today's file lists it as a holding. Confirm the position and its current thesis."
+    },
+    {
+      "symbol": "VOO",
+      "note": "S&P 500 ETF, outside the screen by design, so its absence says nothing about its merit. News memory records it as sold on 2026-11-20, yet today's file lists it as a holding. Confirm the position. If AAPL is proposed, note that VOO already holds it."
+    }
+  ]
+}

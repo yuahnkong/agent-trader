@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-30",
+ "version": "6",
+ "dry_run": false,
+ "notes": [],
+ "verdicts": [
+  {
+   "symbol": "MTCH",
+   "side": "buy",
+   "requested_usd": 17.0,
+   "approved": true,
+   "reasons": [],
+   "notional": 17.0,
+   "qty": null,
+   "resized": false,
+   "order_id": "7637131d-f029-4bf6-9b79-89e28b0d5e67",
+   "client_order_id": "at-20261230True-MTCH-buy",
+   "order_status": "accepted"
+  }
+ ]
+}

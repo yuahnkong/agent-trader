@@ -1,0 +1,18 @@
+{
+  "summary": "The one proposal (P1, buy $25 of MTCH) fits every portfolio limit: about 4.0% of equity, cash falls from 20.0% to about 16.0%, and the estimated loss in a 10% market drop rises from $18.63 to $20.55. The main concern is that it makes Communication the largest single-sector bucket (9.6% to about 13.6%) through a second consumer internet platform beside CARG, and adds a fourth holding with an estimated print between 02-01 and 02-04. No lesson in learning.json names the Implicator and I have no graded calls; I applied L3 (check the bucket against the business) by analogy.",
+  "checks": [
+    {
+      "proposal_id": "P1",
+      "concentration": "MTCH goes from 0% to about 4.0% of equity ($25 of $618.14), against the 15% cap and a $69.33 buy cap. Communication rises from 9.56% to about 13.6% ($84.10), passing Technology (12.36%) and Industrials (12.13%) as the largest sector bucket. MTCH's bucket is not in the portfolio packet: the screen labels it Technology, so if the code files it there, Technology would show about 16.4% and Communication would stay at 9.56%. Either way one sector lands between about 13.6% and 16.4%. Asset mix after the trade: single stocks 58.0% to about 62.1%, equity ETFs (VOO, VNQ) unchanged at 14.6%, bonds 7.4%, crypto 0% (cap 5%), cash 20.0% to about 16.0% ($98.90, about $37 above the 10% buffer).",
+      "overlap": "Adds to a bucket the account already leans on. NYT (news subscriptions) is a different business, but CARG and MTCH are both consumer online marketplaces with closely related SIC descriptions; together they would be about 9.1% of equity, so the 'business drivers differ' claim is stronger for NYT than for CARG. Any index overlap with VOO cannot be checked from the inputs and would be negligible at this size. Earnings cluster: IDXX (02-01), MTCH (about 02-02), NYT (02-03) and VRSN (02-04) are all file estimates within four days, about 19.5% of equity after the trade against about 15.4% before. Own stop, shared with no other holding; the XLC 200-day clause is also MTCH's alone.",
+      "tax": "A buy, so no lots are sold and no tax is realized. The new lot would be short-term until 2027-12-31. MTCH was sold on 2026-12-07 for a $0.72 short-term gain, which stands. A fill near $43.28 stopped at $38.90 would be a short-term loss of about $2.53 (about 0.4% of equity).",
+      "wash_sale": "none now: the 2026-12-07 MTCH sale was a gain (+$0.72) and MTCH is not in buy_blocked, although this is a rebuy 23 days after that sale. Going forward, a partial loss sale within 30 days of this buy would raise wash-sale risk, so any stop-out should sell the whole position; a loss sale would then block rebuying MTCH for 30 days.",
+      "summary": "Acceptable at $25: well inside the caps, at the cost of making Communication the largest sector bucket and adding $1.92 of stress loss; confirm the bucket and add no more Communication or consumer internet names on top."
+    }
+  ],
+  "stress_10pct_drop": {
+    "before_usd": -18.63,
+    "after_usd": -20.55
+  },
+  "stress_notes": "Before is the packet's current_portfolio_loss_usd. After adds MTCH at -$7.67 per $100 x $25 = -$1.92. That is about 3.0% of equity before and 3.3% after. MTCH (beta 0.767) has the highest beta of any holding except VOO (0.989). The estimate is beta-based and probably understates a real selloff: LNG's negative beta contributes a gain of about $0.70, which its own thesis says not to treat as a hedge."
+}

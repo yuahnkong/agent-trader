@@ -1,0 +1,40 @@
+{
+  "summary": "P1 (MTCH) has accurate numbers but a thin case: neither the reason for the 12-07 sale nor any 2026 quarter is known, and it leans on a sector lead that has flattened over 5 days. I object on data and concentration and make no claim that MTCH will lag. Of the holds, IEF (with BND) is weakest because its stated reason conflicts with its own thesis and exit clause; INCY and FTDR follow. I checked the stored clauses I could measure (L7) and agree none is met today.",
+  "challenges": [
+    {
+      "proposal_id": "P1",
+      "case_against": "The cited figures check out against fundamentals.json and market.json (F-score 8, CFO $1,080.4M vs net income $613.5M, vol 0.350, close $43.28, XLC 21d +8.30%). The problem is what is missing. (1) The account sold MTCH on 2026-12-07 for a $0.72 gain, and the Proposer admits the reason is not in the inputs. Buying it back 23 days later without knowing whether that reason still applies risks an unexplained round trip. (2) 'No headline or filing' covers only 72 hours of headlines and 7 days of filings. The News Analyst says five weeks after 11-25 are unseen, and the thesis leaves that caveat out. (3) The fundamentals are FY2025 (known since 2026-02-26). Lesson L2's evidence says MTCH reported on 11-02, but that result is nowhere in the inputs, so the thesis gives no 2026 operating data. (4) The timing argument is XLC, but the thesis omits that XLC is up only 0.69% over 5 days, against SPY's 0.65%. That is second weakest of the eleven sectors; only Technology is worse. MTCH's own trend is not in the inputs, so nothing shows it shared the 21-day sector move. (5) The Fundamentals Analyst did not rank it in the top ten. The unheld names that were ranked (TPR, SAM, MSM) are blocked or near a print, so this looks partly like a second choice made to use cash. Limits of this case: quality is sound, no red flag was raised, earnings are about 02-02, the stop is its own and checkable, and I have no evidence that MTCH will lag.",
+      "severity": "serious",
+      "about": "data",
+      "what_would_change_my_mind": "The PM finds the 12-07 sale reason in its own records and it no longer applies, plus either the 11-02 results and guidance or MTCH's own 21-day return against SPY."
+    },
+    {
+      "proposal_id": "P1",
+      "case_against": "Size and concentration. At $25, Communication goes from 9.56% to about 13.6% of equity and becomes the largest single sector, as the Proposer discloses. If the PM or the code follows the screen's Technology label instead, Technology goes from 12.36% to about 16.4%, in a sector the Market Analyst says to avoid. The bucket is therefore part of the decision, not a detail to confirm later. The thesis also understates the beta: 0.767 is higher than every single stock held (IDXX is next at 0.667), not just 'most'. By the packet's stress figures, $25 adds about $1.92 to an $18.63 loss in a 10% market drop, roughly 10% more, while SPY is only 0.36% above its 200-day. Limits: $25 is well under the $69.33 cap, the three businesses differ, and cash stays near 16%.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "The PM confirms the Communication bucket and accepts about 13.6% there as deliberate, or cuts the order to about $15 to $18 (L4 rules out a token size)."
+    },
+    {
+      "proposal_id": "HOLD-IEF",
+      "case_against": "Sell IEF, and BND with it, since the theses say they exit together. The verdict says Treasuries 'should win if SPY loses its 200-day'. The stored thesis says the sleeve is 'not a reliable hedge' and can fall with stocks, so the hold rests on a reason the thesis disclaims (L8). The exit clause makes this worse: it sells the sleeve at a run where SPY's and IEF's 5-day returns are both negative. IEF's is already -0.23%, and SPY's is only +0.65%, less than one ordinary day at 20.48% annualized volatility (about 1.3%). The equity drop the hold is waiting for could therefore trigger the sale. The original role, being buyable while the regime filter was off, has lapsed by the thesis's own words. The Market Analyst calls bonds unattractive, IEF is down 0.56% over 21 days against SPY's +1.42%, it is 0.66% below its 200-day, and its stop is 1.7% away. The sleeve is 7.4% of equity, and VNQ carries the same rate risk. Limits: no clause is met, the thesis ties a sale to cash nearing the buffer (cash is 20%), the losses are small, IEF is up 2.60% over 63 days while SPY is down 3.34%, and a loss sale blocks rebuying for 30 days.",
+      "severity": "serious",
+      "about": "direction",
+      "what_would_change_my_mind": "TLT and IEF 5-day returns turning positive while SPY's is negative, or a restated role that does not rely on hedging and fits the exit clause."
+    },
+    {
+      "proposal_id": "HOLD-INCY",
+      "case_against": "Trim or sell INCY because its main open question is still unanswered. Topline TRuE-HS Phase 3 results were released on 12-21, and nine days later no input says whether the primary endpoints were met. A stated failure would trip the invalidation, so the account may be holding a position whose exit condition has already happened without knowing it. The verdict expects INCY to 'edge SPY' but offers nothing on the readout to support that. It also cites a favored sector, which the stored thesis says is not the basis for the hold (L8), and XLV is down 0.95% over 21 days against SPY's +1.42%. The mark is $114.51, 4.1% above the $110 stop and 4.6% below the fill, and a close-based stop does not protect against a gap on trial news. Limits: a full sale was rejected on 12-23 for resting on the missing result, and nothing new has appeared since. The position is only 2.3% of equity, so the possible damage is small. Repeating that sale without new evidence would be weak, which is why I tag this as data.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "A company release, 8-K or news report stating that TRuE-HS met its primary endpoints, or a pre-12-21 close showing no abnormal fall after the readout."
+    },
+    {
+      "proposal_id": "HOLD-FTDR",
+      "case_against": "Sell FTDR now instead of waiting for the stop. It is down 8.0% from the 12-03 fill, while SPY is up 1.42% and XLI 2.49% over the last 21 days, so it has clearly lagged. The verdict expects 'a partial recovery' because it is 'about 8% cheaper than our fill with no adverse headline'. Our fill price is not evidence of value, and the headline check covers only 72 hours. The high F-score was already known at purchase and rests on FY2025 numbers, so it does not explain the fall. The 11-12 8-K 5.02 (officer or director change) was never read. The stop is 2.2% away, less than one ordinary day for a stock with 0.42 volatility (about 2.7%). Limits: it ranks second on fundamentals with an F-score of 9, no clause has tripped, and the position is 3.0% of equity. Selling just above a planned stop saves little and starts a 30-day wash-sale block. My 20-session record is 2 right in 21, so give this directional call little weight.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "The 11-12 8-K 5.02 proves routine, or FTDR's own return beats SPY's over the next 5 sessions while it stays above $85.55."
+    }
+  ]
+}

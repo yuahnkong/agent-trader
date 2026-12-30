@@ -1,0 +1,98 @@
+{
+  "summary": "One buy: $25 of MTCH, a cash-backed quality name in Communication, which the Market Analyst favors; it takes the account from about 80% to about 84% invested. No sale is owed: no stop has tripped (IEF, FTDR and BND are NEAR) and every stored clause I could check is unmet: TTEK's (XLI 21-day +2.49% vs SPY +1.42%), VNQ's (TLT 2.34% under its 200-day, inside 4%; VNQ above its own), LNG's (XLE 5.73% above its 200-day), and IEF/BND's (needs a negative SPY 5-day return; it is +0.65%). I am not adding VOO, or VTI as a way around it: the stored rule waits for SPY at 2% above its 200-day and it is at 0.36%. The remaining roughly $37 above the 10% cash buffer waits because the best unheld names are unavailable: SAM and TPR are wash-sale blocked for a few more days, and MSM has an estimated print on 01-06. Lessons used: L2 (earnings dates), L3 (Communication overlap), L4 (target weight), L7 (clause checks), L9 (own stop).",
+  "proposals": [
+    {
+      "id": "P1",
+      "symbol": "MTCH",
+      "side": "buy",
+      "notional_usd": 25.0,
+      "fraction": null,
+      "thesis": "Match Group on quality and cash backing, in a favored sector. From the screen data: F-score 8 of 9 with all nine computable (fails only current_ratio_improved), CFO $1,080.4M against net income $613.5M, no added leverage or dilution, 252-day volatility 0.350. The Market Analyst favors Communication; XLC is up 8.30% over 21 days against SPY's 1.42% and is 4.88% above its 200-day. The screen files MTCH under Technology, which the Market Analyst says to avoid, but its business is online dating, so I treat it as Communication; the PM should confirm the bucket. Weak points: the Fundamentals Analyst neither ranked it in the top ten nor flagged it; the numbers are FY2025; beta is 0.77, higher than most of the held stocks; and MTCH's own price trend is not in the inputs, so XLC's strength may not carry over to it. It was held before and sold on 2026-12-07 at a small gain; the reason is not in my inputs, so the PM should check that this does not reverse it. Overlap (L3): CARG and NYT are already in Communication at 9.56% of equity, so this takes the bucket to about 13.6%, the largest single sector; the business drivers differ, and I sized at $25 against a $69.33 cap for that reason. Target about 4% of equity, reached with this buy; no adds. The News Analyst found no headline or filing; next earnings about 2027-02-02 (file estimate), outside the 5-day window. Own stop (L9).",
+      "invalidation": "MTCH closes at or below $38.90 (about 10% under the $43.28 close of 2026-12-29, to be restated from the actual fill at the next run), or XLC closes below its 200-day average, or an 8-K reports a guidance cut or a negative follow-up, or the fundamentals screen drops MTCH from the menu.",
+      "stop_price": 38.9,
+      "sources": ["market-analyst", "fundamentals-analyst", "news-analyst"]
+    }
+  ],
+  "holdings_review": [
+    {
+      "symbol": "AAPL",
+      "verdict": "hold",
+      "why": "F-score 9 on a September 2026 fiscal year, CFO above net income and 0.254 volatility would justify buying it today despite weak Technology; I expect a modest lead over SPY, with the estimated 01-28 print inside the 20-session window as the main risk."
+    },
+    {
+      "symbol": "BND",
+      "verdict": "hold",
+      "why": "Low conviction, close to a coin flip against SPY: the Market Analyst calls bonds unattractive, but SPY is only 0.36% above its 200-day with 20-day volatility above 20%, and BND (4.2% volatility) should win if that line fails; selling at a loss would also block rebuying it for 30 days, just when the regime filter might allow little else."
+    },
+    {
+      "symbol": "CARG",
+      "verdict": "hold",
+      "why": "Top gross profitability on the menu, CFO about 1.9x net income and a favored, leading sector support buying it at this price; I expect it to beat SPY, with no print due until about 02-18."
+    },
+    {
+      "symbol": "DPZ",
+      "verdict": "hold",
+      "why": "Strong cash-backed profitability and a beta of about 0.12 suit a market sitting on its 200-day line, so I expect it to match or beat SPY; at 8.5% of equity it is inside its 8-9% band, so no trim is owed, but one is if it passes about 9%."
+    },
+    {
+      "symbol": "FTDR",
+      "verdict": "hold",
+      "why": "Second-ranked on fundamentals (F-score 9, CFO $416M against net income $255M) and about 8% cheaper than our fill with no adverse headline this week, so I expect a partial recovery; conviction is low because the November 8-K 5.02 is still unread and the stop is only 2.2% away, and I would let that stop decide."
+    },
+    {
+      "symbol": "IDXX",
+      "verdict": "hold",
+      "why": "The November beat and raised guidance, F-score 8 and a favored Health Care sector (XLV 11.6% above its 200-day) support owning it here; I expect it to beat SPY before the estimated 02-01 print, just outside the window."
+    },
+    {
+      "symbol": "IEF",
+      "verdict": "hold",
+      "why": "Same rate bet as BND and the lowest-conviction hold in the book, near a coin flip against SPY: its trend is down and its stop is 1.7% away, but Treasuries moved opposite to stocks this week and should win if SPY loses its 200-day; cash is still well above the buffer, so there is no better use waiting for the proceeds."
+    },
+    {
+      "symbol": "INCY",
+      "verdict": "hold",
+      "why": "F-score 8, CFO above net income, 0.38 beta and a favored sector support it, and I expect it to edge SPY; the TRuE-HS result is still not in the inputs, so conviction is low, and a stated failure or a close at $110 means sell."
+    },
+    {
+      "symbol": "LNG",
+      "verdict": "hold",
+      "why": "Energy is the strongest sector over 5 days (XLE +4.23%) and is ahead of SPY over 21 days, and LNG has an F-score of 8 with no print until about 02-25; I expect it to beat SPY if the sector lead lasts."
+    },
+    {
+      "symbol": "MSCI",
+      "verdict": "hold",
+      "why": "CFO of $1.59B against net income of $1.20B, F-score 8 and a 0.43 beta justify the price, and Financials are above their 200-day; I expect a small lead over SPY, with the estimated 01-27 print inside the window as the main risk."
+    },
+    {
+      "symbol": "NYT",
+      "verdict": "hold",
+      "why": "F-score 9, CFO of $584M against net income of $344M, a 0.17 beta and a leading sector support buying it today; I expect it to beat SPY before its estimated 02-03 print."
+    },
+    {
+      "symbol": "TTC",
+      "verdict": "hold",
+      "why": "Freshest annual numbers on the menu, CFO nearly twice net income and the lowest volatility among the screened stocks (0.240), with Industrials ahead of SPY over 5 and 21 days; I expect it to beat SPY modestly, though the fiscal 2027 guidance is still unread."
+    },
+    {
+      "symbol": "TTEK",
+      "verdict": "hold",
+      "why": "Its sector clause is comfortably unmet (XLI 21-day +2.49% vs SPY +1.42%) and gross profitability is near the top of its sector, so I expect it to keep pace with or edge SPY; it is the weakest of the three Industrials (F-score 7) with an estimated 01-27 print, so sell it first if XLI falls behind."
+    },
+    {
+      "symbol": "VNQ",
+      "verdict": "hold",
+      "why": "Real Estate is favored and VNQ leads SPY over 21 days (+2.10% vs +1.42%) and 63 days (+8.53% vs -3.35% for VOO) at lower volatility; I expect it to beat SPY unless long yields rise sharply."
+    },
+    {
+      "symbol": "VOO",
+      "verdict": "hold",
+      "why": "It is the core index exposure, with breadth, credit and volatility leaning positive under a risk-on stance; it tracks SPY, so I expect a tie and not a lead, and a SPY close below its 200-day calls for a fresh sell-or-hold decision."
+    },
+    {
+      "symbol": "VRSN",
+      "verdict": "hold",
+      "why": "Top-ranked on fundamentals today (F-score 9, CFO $1,091M against net income $826M) with a 0.10 beta, which is what I would buy with SPY this close to its 200-day; I expect it to beat SPY before its estimated 02-04 print."
+    }
+  ]
+}
