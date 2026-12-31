@@ -1,0 +1,185 @@
+{
+  "summary": "VRSN, CARG and DPZ lead on in-sector profitability, F-score and cash flow above net income, but all three rest on fiscal 2025 accounts that are a year old and due to be replaced around February. TPR, AAPL and TTC offer fresher fiscal 2026 numbers. No row carries a pre-computed flag; my main concerns are CLX's stale filing (fiscal year ended 2025-06-30), DORM's cash flow well below net income, and the pending deals recorded for CART and RRC. No active lesson names this role and it has no graded calls, so neither shaped the ranking; the lessons and news memory I was given stop at 2026-11-25.",
+  "rankings": [
+    {
+      "symbol": "VRSN",
+      "rank": 1,
+      "why": "F-score 9 of 9 with every test computable, gp_sector_pct 0.993, gross profitability 1.10, and CFO of $1,091.1M against net income of $825.7M on revenue of $1,656.6M. 252-day vol is 0.287.",
+      "concerns": "Fiscal year ended 2025-12-31, so the accounts are a year old. The gross profitability ratio is helped by a small asset base ($1,325.9M, below annual revenue)."
+    },
+    {
+      "symbol": "CARG",
+      "rank": 2,
+      "why": "Top of its sector on gross profitability (1.27, gp_sector_pct 1.0), F-score 8 of 9, and CFO of $295.3M against net income of $155.9M. ROA, gross margin and asset turnover all improved and leverage did not rise.",
+      "concerns": "Failed current_ratio_improved. Accounts are a year old (2025-12-31). Vol of 0.419 is nearer the 0.458 cutoff than most of this list."
+    },
+    {
+      "symbol": "DPZ",
+      "rank": 3,
+      "why": "Gross profitability 1.15, F-score 8 of 9, and CFO of $792.1M against net income of $601.7M. ROA, gross margin, asset turnover and current ratio all improved.",
+      "concerns": "Failed leverage_not_up. The gp_sector_pct of 1.0 is measured against Consumer Staples because of a wholesale-groceries SIC code, so I rank it on absolute quality and not on the sector rank. Fiscal year ended 2025-12-28."
+    },
+    {
+      "symbol": "TPR",
+      "rank": 4,
+      "why": "Fresher accounts (fiscal year ended 2026-06-27), F-score 8 of 9, gp_sector_pct 0.944, and CFO of $1,978.5M against net income of $1,527.7M on revenue of $8,004.2M. Leverage did not rise.",
+      "concerns": "Failed current_ratio_improved. Vol is 0.418."
+    },
+    {
+      "symbol": "FTDR",
+      "rank": 5,
+      "why": "F-score 9 of 9, gp_sector_pct 0.945, and CFO of $416M against net income of $255M on revenue of $2,093M.",
+      "concerns": "Accounts are a year old (2025-12-31) and vol is 0.422. News memory says an 8-K 5.02 from 2026-11-12 aged out unread and should be read before any proposal."
+    },
+    {
+      "symbol": "AAPL",
+      "rank": 6,
+      "why": "F-score 9 of 9 on recent accounts (fiscal year ended 2026-09-26, known since 2026-11-03), CFO of $145.1B against net income of $132.2B, and vol of 0.254.",
+      "concerns": "gp_sector_pct of 0.891 is lower than the names above it."
+    },
+    {
+      "symbol": "TTC",
+      "rank": 7,
+      "why": "The most recent fiscal year on the menu (ended 2026-10-31, known since 2026-12-16) and the lowest vol (0.240). F-score 8 of 9, gp_sector_pct 0.913, and CFO of $716.5M against net income of $385.9M.",
+      "concerns": "Failed current_ratio_improved. It does not appear in the news memory I was given, so there is no event history for it there."
+    },
+    {
+      "symbol": "SAM",
+      "rank": 8,
+      "why": "gp_sector_pct 0.958, F-score 8 of 9, and CFO of $270.2M against net income of $108.5M. Leverage did not rise and gross margin improved.",
+      "concerns": "Failed current_ratio_improved. Net income is thin against revenue of $1,965.0M. Fiscal year ended 2025-12-27, before the founder-CEO handover of 2026-11-23, so these accounts say nothing about the new CEO."
+    },
+    {
+      "symbol": "IDXX",
+      "rank": 9,
+      "why": "gp_sector_pct 0.938, F-score 8 of 9, and net income of $1,059.5M on revenue of $4,303.7M, backed by CFO of $1,181.8M. Leverage did not rise.",
+      "concerns": "Failed current_ratio_improved. CFO exceeds net income by a narrower margin than at most names above. Accounts are a year old (2025-12-31)."
+    },
+    {
+      "symbol": "NYT",
+      "rank": 10,
+      "why": "F-score 9 of 9, CFO of $584.5M against net income of $344.0M on revenue of $2,824.9M, and vol of 0.333.",
+      "concerns": "gp_sector_pct of 0.875 is the lowest in this top ten. Accounts are a year old (2025-12-31)."
+    }
+  ],
+  "red_flags": [
+    {
+      "symbol": "CLX",
+      "flag": "Fiscal year shown ended 2025-06-30 (known since 2025-08-08), 18 months ago. A June 2026 year should already have been reported, so the input looks to be missing the latest 10-K. The F-score of 7 and gp_sector_pct of 0.803 should not be relied on until that is checked. It also failed leverage_not_up and current_ratio_improved.",
+      "severity": "high"
+    },
+    {
+      "symbol": "DORM",
+      "flag": "Accruals: CFO of $113.6M is well below net income of $204.2M, the widest shortfall on the menu. The F-score of 8 hides this because it is the only failed test.",
+      "severity": "high"
+    },
+    {
+      "symbol": "CART",
+      "flag": "News memory records an agreed $65 acquisition by DoorDash with a DOJ review open as of 2026-11-25. If the deal is still pending, the $56.35 close trades on deal risk and not on these fundamentals. Current status is not in my inputs. It is also labelled Industrials, which looks wrong for a grocery-delivery platform.",
+      "severity": "high"
+    },
+    {
+      "symbol": "RRC",
+      "flag": "News memory records a pending all-stock acquisition by EQT as of 2026-11-25. If still pending, the price should follow the deal terms and EQT's stock more than Range's own accounts. Current status is not in my inputs. It also failed leverage_not_up and gross_margin_improved.",
+      "severity": "high"
+    },
+    {
+      "symbol": "ADBE",
+      "flag": "Fiscal year shown ended 2025-11-28, more than a year ago. The next fiscal year should already have closed, and last year's figures became known on 2026-01-15, so a replacement 10-K is probably close. It also failed leverage_not_up and current_ratio_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "KR",
+      "flag": "Net income of $1,016M against CFO of $7,311M on revenue of $147.6B, with roa_improved failed. Cash flow is strong, but a gap this large suggests sizeable non-cash charges (my inference); the input does not say what they were.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CVS",
+      "flag": "Net income of $1,768M on revenue of $402.1B, against CFO of $10,639M. Failed roa_improved and no_dilution. News memory also lists two proposed federal Medicare Advantage rules as of 2026-11-25.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "UNFI",
+      "flag": "Net income of $84M on revenue of $31,152M leaves almost no room for error, and it failed no_dilution and current_ratio_improved.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "CALX",
+      "flag": "Net income of $17.9M on revenue of $1,000.0M. The gp_sector_pct of 1.0 and F-score of 8 overstate how much profit reaches the bottom line, although CFO of $135.0M is healthier.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GRDN",
+      "flag": "Only 8 of 9 F-score tests were computable: no_dilution had no data and scored 0, so dilution is unknown.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "GPOR",
+      "flag": "Failed both leverage_not_up and no_dilution on fiscal 2025 accounts.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "ULS",
+      "flag": "Failed no_dilution and roa_improved.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MLI",
+      "flag": "CFO of $755.4M is slightly below net income of $765.2M (failed cfo_exceeds_net_income).",
+      "severity": "low"
+    },
+    {
+      "symbol": "GRMN",
+      "flag": "CFO of $1,633.4M is slightly below net income of $1,663.9M (failed cfo_exceeds_net_income), its only failed test.",
+      "severity": "low"
+    },
+    {
+      "symbol": "DPZ",
+      "flag": "Sector label looks wrong: a pizza franchisor filed as Consumer Staples under a wholesale-groceries SIC code, so its sector percentile compares it with the wrong peers. It also failed leverage_not_up.",
+      "severity": "medium"
+    },
+    {
+      "symbol": "MSCI",
+      "flag": "Labelled Industrials, but it is a financial index and data business. It also failed leverage_not_up, its only failed test.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MCO",
+      "flag": "Labelled Industrials, but it is a credit-rating and financial-data business. It also failed leverage_not_up, the same failure as MSCI.",
+      "severity": "low"
+    },
+    {
+      "symbol": "FAST",
+      "flag": "Labelled Consumer Discretionary (retail building materials), but it is an industrial distributor, so its sector percentile is measured against retailers.",
+      "severity": "low"
+    },
+    {
+      "symbol": "MSM",
+      "flag": "Labelled Consumer Discretionary, but it is an industrial distributor. The F-score is 9 of 9; the caveat is about its 0.820 sector percentile, not its accounts.",
+      "severity": "low"
+    },
+    {
+      "symbol": "AYI",
+      "flag": "Labelled Technology, but its SIC description is electric lighting and wiring equipment, so its 0.828 sector percentile is measured against software and hardware companies.",
+      "severity": "low"
+    }
+  ],
+  "holdings_notes": [
+    {
+      "symbol": "BND",
+      "note": "A bond fund, so it can never appear on a stock screen of company accounts. Its absence is not a sell signal and there are no fundamentals to review. The news memory I was given (to 2026-11-25) records it as sold on 2026-11-16, so any current position is a later re-entry whose thesis I have not seen."
+    },
+    {
+      "symbol": "IEF",
+      "note": "A Treasury fund, outside the stock screen by design, so its absence is not a sell signal. News memory records it as sold on 2026-11-13, so any current position is a later re-entry. Judge it on the Market Analyst's rates view and its stored thesis."
+    },
+    {
+      "symbol": "VNQ",
+      "note": "A real-estate fund, outside the stock screen by design, so its absence is not a sell signal. News memory records it as sold on 2026-11-13, so any current position is a later re-entry. Check that its stored thesis gives a current reason to own it."
+    },
+    {
+      "symbol": "VOO",
+      "note": "A broad US index fund, outside the stock screen by design, so its absence is not a sell signal. News memory records it as sold on 2026-11-20, so any current position is a later re-entry. It probably already holds several large menu names such as AAPL and WMT, so buying those separately would add to the overlap."
+    }
+  ]
+}

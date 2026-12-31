@@ -1,0 +1,30 @@
+{
+  "stance": "risk-off",
+  "confidence": 0.4,
+  "summary": "Low-conviction risk-off. SPY closed 12-30 at 729.61, 0.6% below its 200-day average of 733.99, and small caps, long bonds and gold are falling while the dollar rises. Volatility and credit are calm, so this argues for small sizes and patience, not for selling sound holdings. SPY is close enough to its 200-day that one good session could turn the regime filter on.",
+  "reasons": [
+    "SPY is 0.6% below its 200-day average (729.61 vs 733.99) and down 4.02% over 63 days. Its 21-day return is -0.13% and its 5-day return is +0.12%, so it has stalled under the line rather than recovered.",
+    "Small caps are the weakest US equity group: IWM is -1.18% over 5 days, -3.68% over 21 days and 5.9% below its 200-day.",
+    "Financial conditions are tightening: UUP is +0.94% over 5 days and +2.85% over 21 days, while TLT is -0.89% and -2.09%, which means long yields are rising.",
+    "Cyclical groups are weak over 21 days: Materials -4.45%, Financials -2.15%, Consumer Discretionary -1.94%. QQQ's +1.92% over 21 days has faded to +0.07% over 5 days, and it is still 2.65% below its 200-day.",
+    "Against the call: VIXY is -4.68% over 5 days and -13.45% over 21 days (part of the 21-day fall is normal decay), HYG is +0.37% over 21 days, and RSP is 2.78% above its 200-day and +0.40% over 5 days. There is no credit stress, and the average stock is in better shape than the index. This is the main reason confidence is low.",
+    "Neutral was considered because SPY has barely moved over 5 or 21 days. SPY's 20-day realized vol of 20.52%, against 15.85% over 252 days, makes a 5-session move larger than 1% more likely than not, so I chose a direction.",
+    "Track record: 13 right and 9 wrong (59.1%), against 54.5% for always risk-off. That is a thin edge from 22 calls. The listed grades run only through the 11-18 call and come from a falling market, so they are weak support for risk-off today. No active lesson names the Market Analyst, and none shaped this call."
+  ],
+  "sector_tilts": {
+    "favor": ["Real Estate", "Energy", "Health Care"],
+    "avoid": ["Materials", "Technology", "Financials"]
+  },
+  "asset_class_view": {
+    "equity_etfs": "Mixed to weak. VOO (0.58% below its 200-day) and VTI (0.61% below) are flat over 21 days. VNQ is the most attractive: +1.84% over 21 days, +8.11% over 63 days, 2.66% above its 200-day, with the lowest equity-sleeve vol at 14.6%; rising long yields are its main risk. QQQ is +1.92% over 21 days but -9.32% over 63 days. VXUS (-1.21% over 21 days) and VWO (-3.69%, 8.13% below its 200-day) look risky while the dollar rises; prefer US over international.",
+    "bonds_gold": "Prefer short or core bonds to long duration. BND is the steadiest choice (-0.28% over 21 days, 0.3% below its 200-day, vol 4.2%), then IEF (-0.49%, 0.62% below). TLT is losing ground (-2.09% over 21 days, 2.66% below its 200-day); over the last 5 days it fell 0.89% while SPY rose 0.12%. Gold is not acting as a haven: GLD is -2.99% over 21 days, -15.39% over 63 days and 17.06% below its 200-day, with 30% vol.",
+    "crypto": "Avoid. BTC is -38.53% over 63 days and 26.65% below its 200-day, though its 21-day return has steadied at -0.95%. ETH has bounced 5.6% over 21 days but is still 21.57% below its 200-day, with 62% vol."
+  },
+  "watch": [
+    "SPY closing above its 200-day average (733.99 as of 12-30) with RSP still rising would move the stance toward risk-on.",
+    "IWM's 5-day return turning positive while UUP slips would remove two of the main reasons for risk-off.",
+    "HYG's 21-day return turning negative or VIXY rising over 5 days would raise confidence in risk-off.",
+    "TLT falling further below its 200-day would hurt duration and the Real Estate tilt together.",
+    "Year-end sessions are often thinly traded, so treat the latest 5-day moves with some caution."
+  ]
+}

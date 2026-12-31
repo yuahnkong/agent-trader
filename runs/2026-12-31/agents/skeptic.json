@@ -1,0 +1,47 @@
+{
+  "summary": "There are no proposals, and making no buys was right: the filter allows only BND, GLD, IEF and TLT, and none has a case today. The weak spot is the holds argued in the Proposer's summary, above all the IEF/BND sleeve, which is kept mostly to stay invested; no challenge here is fatal, because I checked every stored market clause against market.json (L7) and none has tripped.",
+  "challenges": [
+    {
+      "proposal_id": "STAND-ASIDE",
+      "case_against": "Standing aside on buys was not the wrong call: SPY is 0.6% below its 200-day, GLD is 17.06% below its own, TLT is wash-sale blocked, and IEF, BND and VNQ already total about 11.9% against a 12% ceiling. The case against is that the empty list also means no sales, and it leaves the named first sell candidates (IEF and BND) and two thin positions (FTDR, INCY) to be settled by the next price move. The Proposer's lack of negative news is also weak evidence: the News Analyst's memory has a gap from 11-26 to about 12-23, and INCY's Phase 3 TRuE-HS result from 12-21 is still unknown. The Proposer discloses both, and a missing result is not a failure, so this supports watching INCY rather than selling it. The objection is minor because no stop or clause has tripped, no held name has an estimated print inside 5 trading days, and a 10% market drop is modelled to cost only $19.79 on $614.99 of equity.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "I already accept no buys. I would drop the rest if the PM gives its own reason for holding IEF and BND, beyond the invested percentage."
+    },
+    {
+      "proposal_id": "HOLD-IEF",
+      "case_against": "This is the weakest hold. The stored thesis names IEF a first sell candidate and says it is not a hedge. The Proposer's main new support is that the Market Analyst now ranks BND steadiest and IEF second, but that ranking is only among bonds and gold; the same note shows IEF at -0.24% over 5 days and -0.49% over 21 days, 0.62% below its 200-day, with long yields rising. The exit clause is unmet only because SPY's 5-day return is +0.12%, so a small slip in SPY sells the sleeve, possibly nearer IEF's $89.00 stop (1.7% away). The other support is staying invested: the 80-90% goal cited does not appear in the inputs or agent notes I read, and holding a fund to fill a percentage is not a thesis. IEF also shares its rate risk with VNQ. The case is limited: the position is $29.38 with 5.3% volatility, the unrealized loss is $0.61, and a sale would add to idle cash and block rebuying IEF for 30 days while the filter allows only four funds. I am not predicting that IEF lags SPY, so this is not tagged direction.",
+      "severity": "serious",
+      "about": "sizing",
+      "what_would_change_my_mind": "A stated role for IEF that cash does not already fill, or IEF's 5-day and 21-day returns turning positive. If SPY's 5-day return is negative at the next run with IEF's still negative, both funds should be sold as the clause says."
+    },
+    {
+      "proposal_id": "HOLD-BND",
+      "case_against": "BND is held on the same argument as IEF and exits with it, so it adds a second line to one rate bet. It is -0.28% over 21 days and 0.3% below its 200-day, and its thesis says the role it was bought for on 12-21 has lapsed. At $15.92 (2.6% of equity) it is too small to matter to returns, and it uses room under the 12% rate-group ceiling. If the PM wants to reduce the sleeve without closing it, BND is the cheaper half to sell, with an unrealized loss of only $0.07. The case is weak on risk: BND has the lowest volatility of any sleeve (4.2%), its stop is 2.8% away, and holding it costs almost nothing. But the stored text says the two exit together, so selling only BND would need that text changed.",
+      "severity": "minor",
+      "about": "sizing",
+      "what_would_change_my_mind": "The PM stating what BND does that IEF and cash do not, or the Market Analyst calling core bonds attractive outright and not just steadiest among bonds and gold."
+    },
+    {
+      "proposal_id": "HOLD-VOO",
+      "case_against": "VOO is the largest position (9.96% of equity, $61.27) and carries about $6.06 of the $19.79 modelled loss in a 10% market drop, roughly 31%. It is held under a risk-off stance with the filter off, days after being bought 1.01% above the line that has now broken. Its only exit is $640, 4.8% lower, which would put SPY roughly 5% below its 200-day before anything is sold. Counted with AAPL, as the thesis asks, US large-cap exposure is about 15.6%. The rebuy-block argument is also thinner than it sounds: the thesis bars adding until SPY is 2% above its 200-day, about 748.67 or 2.6% higher, so the block mainly costs the chance to restore the existing position. The Proposer did not say whether a half sale was considered. The case for holding is still reasonable: the thesis accepted in advance that VOO might stay held with the filter off, the stance has only 0.4 confidence and advises against selling sound holdings, and SPY could regain the line in one session. VOO tracks SPY, so this is about how much market exposure to carry, not about lagging it.",
+      "severity": "serious",
+      "about": "sizing",
+      "what_would_change_my_mind": "SPY closing back above its 200-day (733.99 as of 12-30) with RSP still rising, or the PM explaining why the full position is preferred to half under a risk-off stance."
+    },
+    {
+      "proposal_id": "HOLD-FTDR",
+      "case_against": "FTDR is down 8.5% since the 12-03 fill and sits 1.7% above its $85.55 stop. At 0.422 annual volatility an ordinary day is about 2.7%, so one normal down day trips it. SPY was about flat over 21 days, so the fall looks mostly specific to the stock, and no agent has explained it. The 11-12 8-K 5.02 was never read, so an officer change remains unknown, and the F-score of 9 rests on accounts from fiscal 2025. The Proposer only says it is near but not tripped. The case is limited because nothing negative is documented, the position is 3% of equity, and waiting for the stop risks only about $0.30 more unless the price gaps. Selling just above a stop also discards the rule that was set in advance.",
+      "severity": "minor",
+      "about": "direction",
+      "what_would_change_my_mind": "A documented benign explanation for the December fall and the 5.02 filing, or FTDR recovering well clear of $85.55."
+    },
+    {
+      "proposal_id": "HOLD-MTCH",
+      "case_against": "MTCH was rebought on 12-30 without anyone knowing why the account sold it on 12-07. The Proposer looked, did not find the reason, and leaves the item open, so the hold rests on an unanswered question. It reports XLC as 3.51% above its 200-day but omits that XLC fell 1.49% over 5 days while SPY rose 0.12%, and that Communication is not on today's favored list. By business, Communication is about 12.3% of equity with CARG and NYT, because the packet files MTCH under Technology (L3). MTCH's 0.763 beta is the highest of the single stocks held. The case is weak as a reason to sell today: the thesis says it does not rest on the sector tilt, XLC is still +5.13% over 21 days, no clause has tripped, and the position is one day old and 2.8% of equity.",
+      "severity": "minor",
+      "about": "data",
+      "what_would_change_my_mind": "The 12-07 decision record showing a reason that no longer applies. The PM should look it up, and also restate the $38.90 stop from the $42.44 fill (about 8.3% under it), as the stored text promised."
+    }
+  ]
+}
